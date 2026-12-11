@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 
 A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
@@ -30,6 +30,9 @@ sequential on a fixed light map plate. No external JavaScript libraries are used
 [rcvda_neet title="none"]         — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.1 =
+Masthead no longer renders its own title by default, so the page title stands alone (pass a title attribute to show one); the lede runs full width; and each chart's source line links to its DfE / ONS-Nomis release.
 
 = 0.1.0 =
 Initial release. KPI tiles, ten inline-SVG charts and the GSS-keyed need choropleth with the provider

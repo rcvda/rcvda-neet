@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       RCVDA NEET & Re-engagement
  * Description:       Living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities, via the [rcvda_neet] shortcode. KPI tiles, hand-built SVG charts (NEET+NK rate, trend, by age, by sex, risk, claimant rate and count, KS4 destinations, disadvantage, absence) and a GSS-keyed choropleth of need with the provider provision overlay and a need-vs-provision table — read live from the public open-data repo over the jsDelivr CDN, with automatic fallback to a bundled copy. Data lives in rcvda/tees-valley-neet.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Author:            RCVDA
  * License:           GPL-2.0-or-later
  * Text Domain:       rcvda-neet
@@ -13,7 +13,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'RCVDA_NEET_VER', '0.1.0' );
+define( 'RCVDA_NEET_VER', '0.1.1' );
 define( 'RCVDA_NEET_URL', plugin_dir_url( __FILE__ ) );
 define( 'RCVDA_NEET_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -87,7 +87,7 @@ add_action( 'init', 'rcvda_neet_register_assets' );
  *          copies bundled inside the plugin if the CDN is unreachable. "bundled":
  *          use only the bundled copies — self-contained, zero external request.
  * ref    — git branch or release tag for live data (default: filterable "main").
- * title  — heading shown in the dashboard masthead (default "Tees Valley NEET & re-engagement"; "none" suppresses the heading).
+ * title  — heading shown in the dashboard masthead. Default is none: the dashboard renders no title of its own, so the WordPress page title stands alone. Pass a value to show a masthead heading (e.g. when embedding on a page with no heading of its own).
  */
 function rcvda_neet_shortcode( $atts ) {
 	$atts = shortcode_atts(
@@ -122,11 +122,9 @@ function rcvda_neet_shortcode( $atts ) {
 		$gsrc = $bundled_geo;  $gfb = '';
 	}
 
-	$title = $atts['title'];
-	if ( 'none' === strtolower( trim( $title ) ) ) {
+	$title = trim( $atts['title'] );
+	if ( 'none' === strtolower( $title ) ) {
 		$title = '';
-	} elseif ( '' === $title ) {
-		$title = 'Tees Valley NEET & re-engagement';
 	}
 	$area = ( $set && isset( $set['label'] ) ) ? $set['label'] : 'Tees Valley';
 

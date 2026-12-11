@@ -160,7 +160,15 @@ function loadJSON(src,fb){
 
 /* ====== RENDER ====== */
 function kpi(k,v,n){return '<div class="kpi"><div class="k">'+k+'</div><div class="v">'+v+'</div><div class="n">'+n+'</div></div>';}
-function panel(id,title,sub,src){return '<div class="panel"><h3>'+title+'</h3><p class="sub">'+sub+'</p><div class="chart-host" id="'+id+'"></div><p class="src">Source: '+src+'</p></div>';}
+var SRCLINKS=[
+  ["DfE Key Stage 4 destination measures 2024/25","https://explore-education-statistics.service.gov.uk/find-statistics/key-stage-4-destination-measures/2024-25"],
+  ["DfE school census &amp; pupil absence 2024/25","https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england/2024-25"],
+  ["DfE pupil absence in schools","https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england/2024-25"],
+  ["DfE Participation &amp; NEET","https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority/2025-26"],
+  ["ONS Claimant Count via Nomis","https://www.nomisweb.co.uk/"]
+];
+function linkSrc(s){for(var i=0;i<SRCLINKS.length;i++){var n=SRCLINKS[i][0],u=SRCLINKS[i][1];if(s.indexOf(n)>=0){s=s.split(n).join('<a href="'+u+'" target="_blank" rel="noopener">'+n+'</a>');}}return s;}
+function panel(id,title,sub,src){return '<div class="panel"><h3>'+title+'</h3><p class="sub">'+sub+'</p><div class="chart-host" id="'+id+'"></div><p class="src">Source: '+linkSrc(src)+'</p></div>';}
 
 function renderCoverage(host,D){
   var cl=D.claimant,prov=D.provision||{providers:[]};
@@ -181,7 +189,7 @@ function render(host,D,geo){
   var ne=D.neet,cl=D.claimant,sc=D.schools;
   var trend=(ne.by_year.STO[ne.by_year.STO.length-1]-ne.by_year.STO[0]).toFixed(1);
   host.innerHTML=
-    '<h1>'+(host.getAttribute("data-title")||"Tees Valley NEET dashboard")+'</h1>'+
+    (host.getAttribute("data-title")?'<h1>'+host.getAttribute("data-title")+'</h1>':'')+
     '<p class="lede">A living view of 16–18 and 18–24 NEET across the five boroughs, computed from the held data (DfE participation &amp; NEET '+ne.period+'; ONS/Nomis claimant count '+cl.period+'). Figures refresh as the source releases do.</p>'+
     '<div class="kpis">'+
       kpi("Highest 16–18 NEET+NK",ne.rate.STO+"%","Stockton · England "+ne.eng+"%")+
@@ -213,7 +221,7 @@ function render(host,D,geo){
       '<div class="panel wide"><h3>Provision against need</h3><p class="sub">Borough shading = 16–24 claimant rate (need), floor = England ('+cl.eng_16_24+'%). Markers show each provider’s programmes, split NEET / at-risk / both; size by programme count.</p>'+
         '<div class="mapwrap"><div class="chart-host" id="c-map"></div></div>'+
         '<div class="legend" id="map-leg"></div>'+
-        '<p class="src">Source: ONS Claimant Count via Nomis + ONS population, '+cl.period+'; provision from the FE+ deck (programme counts, not learner numbers). Boundaries ONS LAD (GSS-keyed).</p></div>'+
+        '<p class="src">Source: '+linkSrc('ONS Claimant Count via Nomis + ONS population, '+cl.period+'; provision from the FE+ deck (programme counts, not learner numbers). Boundaries ONS LAD (GSS-keyed).')+'</p></div>'+
       '<div class="panel wide"><h3>Need vs provision</h3><div id="c-cov"></div></div>'+
     '</div>';
 

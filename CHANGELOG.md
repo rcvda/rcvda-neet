@@ -1,5 +1,10 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 0.1.1
+- Masthead renders no title of its own by default (the WordPress page title stands alone); pass a `title` attribute to show a masthead heading.
+- Lede runs full width.
+- Each chart's source line links to its canonical DfE / ONS-Nomis release.
+
 ## 0.1.0
 Initial release.
 
