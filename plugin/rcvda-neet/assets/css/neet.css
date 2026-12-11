@@ -53,6 +53,32 @@ html[data-theme="dark"] .rcvda-neet{--gl-bg:#15233c;--gl-ink:#e8eef6;--gl-bd:#33
 .rcvda-neet .gl-pop .gl-t{display:block;font-weight:800;margin-bottom:4px}
 .rcvda-neet .gl-pop .gl-src{display:block;margin-top:7px;font-size:11px}
 .rcvda-neet .gl-pop .gl-src a{color:var(--gl-link);text-decoration:underline}
+.rcvda-neet .band{display:flex;align-items:center;gap:10px;margin:28px 0 4px}
+.rcvda-neet .band h3{font-size:18px;font-weight:800;color:var(--n-ink);display:flex;align-items:center;gap:8px;margin:0}
+.rcvda-neet .band h3 .vic{color:var(--gl-link);flex:0 0 auto}
+.rcvda-neet .band .rule{flex:1;height:1px;background:var(--n-line)}
+.rcvda-neet .borkey .borchip{font:inherit;font-size:12px;font-weight:600;line-height:1;padding:5px 10px;border-radius:9px;cursor:pointer;background:transparent;color:var(--n-ink);border:1px solid var(--n-line);display:inline-flex;align-items:center;gap:6px}
+.rcvda-neet .borkey .borchip i{width:11px;height:11px;border-radius:3px;flex:0 0 auto}
+.rcvda-neet .borkey .borchip:hover{border-color:var(--n-muted)}
+.rcvda-neet .borkey .borchip.is-active{background:var(--n-ink);color:var(--n-panel);border-color:var(--n-ink)}
+.rcvda-neet .borkey .borchip:focus-visible{outline:2px solid var(--gl-link);outline-offset:1px}
+.rcvda-neet .legend .legitem{font:inherit;font-size:12px;color:var(--n-muted);background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:2px 3px;border-radius:5px}
+.rcvda-neet .legend .legitem:hover{text-decoration:underline}
+.rcvda-neet .legend .legitem.is-off{opacity:.4;text-decoration:line-through}
+.rcvda-neet .legend .legitem:focus-visible{outline:2px solid var(--gl-link);outline-offset:1px}
+.rcvda-neet .glosswrap{background:var(--n-panel);border:1px solid var(--n-line);border-radius:14px;padding:14px 18px;margin-top:4px}
+.rcvda-neet .gloss{columns:2;column-gap:34px;margin:0;font-size:13px}
+.rcvda-neet .gloss dt{font-weight:700;color:var(--n-ink);margin-top:9px;break-after:avoid}
+.rcvda-neet .gloss dt:first-child{margin-top:0}
+.rcvda-neet .gloss dd{margin:2px 0 0;color:var(--n-muted);line-height:1.45;break-inside:avoid}
+.rcvda-neet .gloss .gl-abbr{font-weight:400;color:var(--n-muted)}
+.rcvda-neet .gloss .gl-src{font-size:11px;margin-left:3px}
+.rcvda-neet .gloss .gl-src a{color:var(--gl-link);text-decoration:underline}
+@media(max-width:700px){.rcvda-neet .gloss{columns:1}}
+.rcvda-neet .foot{display:flex;gap:10px;align-items:flex-start;margin-top:22px;padding-top:14px;border-top:1px solid var(--n-line);font-size:12px;color:var(--n-muted);line-height:1.5}
+.rcvda-neet .foot .vic{color:var(--n-muted);flex:0 0 auto;margin-top:1px}
+.rcvda-neet .foot b{color:var(--n-ink)}
+.rcvda-neet .foot a{color:var(--gl-link);text-decoration:underline}
 .rcvda-neet .maprow{display:grid;grid-template-columns:1fr;gap:14px}
 .rcvda-neet .mapwrap{background:var(--n-map-bg);border:1px solid var(--n-line);border-radius:14px;padding:6px}
 .rcvda-neet .glab{display:flex;justify-content:space-between;font-size:10px;color:var(--n-muted);font-variant-numeric:tabular-nums;margin-top:3px;max-width:150px}

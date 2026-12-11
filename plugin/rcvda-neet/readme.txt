@@ -31,6 +31,9 @@ sequential on a fixed light map plate. No external JavaScript libraries are used
 
 == Changelog ==
 
+= 0.1.4 =
+Section bands with icons; the borough key now filters the whole dashboard by authority; clickable legend toggles; a glossary panel and a data-source/licence footer; charts reflow on resize.
+
 = 0.1.1 =
 Masthead no longer renders its own title by default, so the page title stands alone (pass a title attribute to show one); the lede runs full width; and each chart's source line links to its DfE / ONS-Nomis release.
 
