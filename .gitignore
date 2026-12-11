@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+
+# build output — CI rebuilds dist/ on every release, so nothing here is tracked
+dist/

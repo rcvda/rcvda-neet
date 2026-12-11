@@ -1,0 +1,6 @@
+This project is licensed under the GNU General Public License v2.0 or later
+(GPL-2.0-or-later), consistent with WordPress. See https://www.gnu.org/licenses/gpl-2.0.html
+
+Bundled and live data are published separately in the rcvda/tees-valley-neet repository;
+see that repository for data provenance and licensing. The underlying DfE and ONS source
+data are available under the Open Government Licence v3.0.

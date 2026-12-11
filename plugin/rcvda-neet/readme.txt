@@ -1,0 +1,38 @@
+=== RCVDA NEET & Re-engagement ===
+Contributors: RCVDA
+Requires at least: 6.0
+Tested up to: 6.6
+Stable tag: 0.1.0
+License: GPLv2 or later
+
+A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
+
+== Description ==
+Renders the Tees Valley NEET / re-engagement picture via the [rcvda_neet] shortcode: KPI tiles,
+hand-built SVG charts (16–17 NEET+NK rate and trend, by age and sex, a composite-risk scatter, the
+18–24 claimant rate and count, KS4 destinations, structural disadvantage and absence) and a
+GSS-keyed choropleth of need (16–24 claimant rate) with the re-engagement provision overlay —
+providers shown as programme donuts split NEET / at-risk / both — and a need-vs-provision table.
+
+Data is read live from the public open-data repo rcvda/tees-valley-neet over the jsDelivr CDN, with a
+bundled copy inside the plugin as an automatic fallback. New DfE participation/NEET and ONS claimant
+releases are folded into that repo, so the dashboard stays current with no change to the site.
+
+Borough identity colours come from rcvda-core's shared Tees Valley colour tokens (so the scale is
+consistent estate-wide and tracks dark mode); non-identity series use the UK Government Analysis
+Function accessible palette, and the need choropleth uses a single-hue Analysis-Function grey
+sequential on a fixed light map plate. No external JavaScript libraries are used.
+
+== Shortcode ==
+[rcvda_neet]                      — the Tees Valley dashboard, live
+[rcvda_neet source="bundled"]     — self-contained from the bundled copy (no external request)
+[rcvda_neet ref="v0.1.0"]         — pin live data to a specific git ref
+[rcvda_neet title="none"]         — suppress the masthead heading
+
+== Changelog ==
+
+= 0.1.0 =
+Initial release. KPI tiles, ten inline-SVG charts and the GSS-keyed need choropleth with the provider
+provision overlay and need-vs-provision table, read live from rcvda/tees-valley-neet with a bundled
+fallback. Analysis-Function palette for non-identity series; single-hue AF grey sequential for the
+need fill.

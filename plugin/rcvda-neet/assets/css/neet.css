@@ -1,0 +1,51 @@
+/* RCVDA NEET dashboard — styles. Token-driven: consumes rcvda-base's --wp--preset--color--*
+   where present (so it tracks the estate's dark mode), with DESIGN.md fallbacks for standalone. */
+.rcvda-neet{
+  --n-ink: var(--wp--preset--color--contrast, #0e1f40);
+  --n-muted: var(--wp--preset--color--muted, #5a6b86);
+  --n-line: #d9e0ea;
+  --n-panel: #ffffff;
+  --n-bg: #eef1f5;
+  --n-map-bg: #e4e9ef;
+  --n-tip-bg: #0e1f40; --n-tip-ink: #ffffff;
+  --n-accent: var(--wp--preset--color--brand, #0e1f40);
+  color: var(--n-ink);
+  font-family: "Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased; line-height:1.4;
+}
+[data-theme="dark"] .rcvda-neet{
+  --n-ink:#e8eef6; --n-muted:#aebfd6; --n-line:#2a3647; --n-panel:#111b2b; --n-bg:#0a1322;
+  --n-map-bg:#0b121c; --n-tip-bg:#e8eef6; --n-tip-ink:#0a1322;
+}
+.rcvda-neet *{box-sizing:border-box}
+.rcvda-neet .shd{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--n-muted);margin:28px 2px 12px;font-weight:700}
+.rcvda-neet h1{font-family:"Nunito","Atkinson Hyperlegible Next",sans-serif;font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+.rcvda-neet .lede{color:var(--n-muted);font-size:14px;max-width:70ch;margin:0 0 14px}
+.rcvda-neet .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:4px 0}
+.rcvda-neet .kpi{background:var(--n-panel);border:1px solid var(--n-line);border-radius:12px;padding:12px 15px}
+.rcvda-neet .kpi .k{font-size:11px;color:var(--n-muted);text-transform:uppercase;letter-spacing:.04em}
+.rcvda-neet .kpi .v{font-size:25px;font-weight:700;letter-spacing:-.02em;margin-top:3px}
+.rcvda-neet .kpi .n{font-size:11.5px;color:var(--n-muted);margin-top:2px}
+.rcvda-neet .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px}
+.rcvda-neet .panel{background:var(--n-panel);border:1px solid var(--n-line);border-radius:14px;padding:14px 16px}
+.rcvda-neet .panel.wide{grid-column:1/-1}
+.rcvda-neet .panel h3{margin:0 0 2px;font-size:15px}
+.rcvda-neet .panel .sub{color:var(--n-muted);font-size:12.5px;margin:0 0 10px;line-height:1.4}
+.rcvda-neet .panel .src{font-size:11px;color:var(--n-muted);margin:10px 0 0;line-height:1.35;border-top:1px solid var(--n-line);padding-top:8px}
+.rcvda-neet .chart{width:100%;height:auto;display:block}
+.rcvda-neet .legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:9px;font-size:11.5px;color:var(--n-muted)}
+.rcvda-neet .legend span{display:inline-flex;align-items:center;gap:6px}
+.rcvda-neet .legend i{width:11px;height:11px;border-radius:3px;flex:0 0 auto}
+.rcvda-neet .maprow{display:grid;grid-template-columns:1fr;gap:14px}
+.rcvda-neet .mapwrap{background:var(--n-map-bg);border:1px solid var(--n-line);border-radius:14px;padding:6px}
+.rcvda-neet .glab{display:flex;justify-content:space-between;font-size:10px;color:var(--n-muted);font-variant-numeric:tabular-nums;margin-top:3px;max-width:150px}
+.rcvda-neet .gbar{display:block;width:150px;height:12px;border-radius:4px;border:1px solid rgba(128,128,128,.4)}
+.rcvda-neet .ntip{position:fixed;pointer-events:none;z-index:50;background:var(--n-tip-bg);color:var(--n-tip-ink);
+  border:1px solid var(--n-line);border-radius:8px;padding:6px 9px;font-size:12px;opacity:0;transition:opacity .08s;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.rcvda-neet .covtbl{width:100%;border-collapse:collapse;font-size:13px}
+.rcvda-neet .covtbl th,.rcvda-neet .covtbl td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--n-line);font-variant-numeric:tabular-nums}
+.rcvda-neet .covtbl th{color:var(--n-muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+.rcvda-neet .covtbl td:first-child,.rcvda-neet .covtbl th:first-child{text-align:left}
+.rcvda-neet .covtbl .bn{display:flex;align-items:center;gap:8px;font-weight:600}
+.rcvda-neet .covtbl .bn i{width:10px;height:14px;border-radius:3px}
+.rcvda-neet .loading{color:var(--n-muted);font-size:13px;padding:20px}
