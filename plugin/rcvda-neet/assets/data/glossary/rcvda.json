@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "lens": "rcvda",
+    "title": "RCVDA glossary (dashboard subset — fallback)"
+  },
+  "entries": [
+    {
+      "id": "neet",
+      "term": "NEET",
+      "abbr": "NEET",
+      "full_term": "Not in Education, Employment or Training",
+      "aliases": [
+        "NEET"
+      ],
+      "definition": "A young person not in education, employment or training. The headline Tees Valley measure is the Department for Education’s estimate for academic-age 16 and 17 year olds, compiled from local-authority tracking under the Education and Skills Act 2008; because some activity is unrecorded, it is usually reported with “not known” as NEET or not known.",
+      "source": "DfE — Participation in education, training and NEET age 16 to 17 by local authority",
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority"
+    },
+    {
+      "id": "activity-not-known",
+      "term": "Activity not known",
+      "abbr": "NK",
+      "full_term": "Activity not known (16–17)",
+      "aliases": [
+        "Activity not known",
+        "not known",
+        "NK"
+      ],
+      "definition": "16 and 17 year olds whose current activity is not known to the local authority. Authorities vary in how well they track this group, so “not known” proportions can affect the estimated proportion who are NEET; the Department for Education reports the two together as NEET or not known.",
+      "source": "DfE — Participation in education, training and NEET age 16 to 17 by local authority",
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority"
+    },
+    {
+      "id": "fsm-ever",
+      "term": "FSM-ever",
+      "abbr": "FSM6",
+      "full_term": "Ever eligible for free school meals (last 6 years)",
+      "aliases": [
+        "FSM-ever",
+        "FSM6",
+        "free school meals"
+      ],
+      "definition": "Pupils known to have been eligible for free school meals at any time during the previous six years (including those currently eligible) — the standard broad measure of disadvantage in school data, wider than current free-school-meals eligibility.",
+      "source": "DfE — Schools, pupils and their characteristics",
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics"
+    },
+    {
+      "id": "persistent-absence",
+      "term": "Persistent absence",
+      "abbr": "PA",
+      "full_term": "Persistent absence",
+      "aliases": [
+        "Persistent absence"
+      ],
+      "definition": "A pupil enrolment whose overall absence equates to 10% or more of their possible sessions (one session is half a day). The Department for Education monitors absence with three measures — overall, persistent and severe.",
+      "source": "DfE — Pupil absence in schools in England",
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england"
+    },
+    {
+      "id": "sustained-destination",
+      "term": "Sustained destination",
+      "abbr": "",
+      "full_term": "Sustained destination (KS4)",
+      "aliases": [
+        "Sustained destination",
+        "KS4 destinations",
+        "KS4 destination measures"
+      ],
+      "definition": "A pupil counted as having a destination where they had at least six months’ recorded activity in education, an apprenticeship or employment in the year after completing key stage 4; the key stage 4 destination measures report these.",
+      "source": "DfE — Key stage 4 destination measures",
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/key-stage-4-destination-measures"
+    },
+    {
+      "id": "participation-education-training",
+      "term": "Participation",
+      "abbr": "",
+      "full_term": "Participation in education and training",
+      "aliases": [
+        "Participation",
+        "participation in education"
+      ],
+      "definition": "Being in education or training after 16 — the counterpart to the NEET measure. Under the Education and Skills Act 2008, 16 and 17 year olds in England are under a duty to participate in education or training.",
+      "source": "DfE — Participation in education, training and NEET age 16 to 17 by local authority",
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority"
+    },
+    {
+      "id": "key-stage-4",
+      "term": "Key stage 4",
+      "abbr": "KS4",
+      "full_term": "Key stage 4",
+      "aliases": [
+        "Key stage 4",
+        "KS4"
+      ],
+      "definition": "The final phase of secondary education in England — years 10 and 11, typically ages 14 to 16 — ending with General Certificate of Secondary Education (GCSE) examinations.",
+      "source": "gov.uk — The national curriculum",
+      "source_url": "https://www.gov.uk/national-curriculum"
+    },
+    {
+      "id": "ons-claimant-count",
+      "term": "ONS Claimant Count",
+      "abbr": "",
+      "full_term": "Claimant Count (ONS)",
+      "aliases": [
+        "ONS Claimant Count",
+        "Claimant Count"
+      ],
+      "definition": "The Office for National Statistics and Department for Work and Pensions monthly count of people claiming unemployment-related benefits.",
+      "source": "ONS — Claimant Count",
+      "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment"
+    }
+  ]
+}

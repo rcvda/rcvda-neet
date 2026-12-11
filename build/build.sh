@@ -22,6 +22,11 @@ refresh() { # <relative-path> <validator-grep>
 refresh "neet-data.json" '"claimant"'
 refresh "geo/tv-boroughs.geojson" "LAD26CD"
 
+GLOSS_DST="$PLUG/assets/data/glossary/rcvda.json"
+GLOSS_SIB="$ROOT/../rcvda-glossary/build/rcvda/glossary.json"
+mkdir -p "$(dirname "$GLOSS_DST")"
+if [ -f "$GLOSS_SIB" ] && grep -q '"entries"' "$GLOSS_SIB"; then cp "$GLOSS_SIB" "$GLOSS_DST"; echo "glossary from sibling rcvda-glossary"; elif [ -f "$GLOSS_DST" ]; then echo "glossary: keeping bundled copy"; else echo "WARNING: no glossary bundled and no sibling rcvda-glossary found"; fi
+
 mkdir -p "$ROOT/dist"
 ( cd "$ROOT/plugin" && rm -f "$ROOT/dist/rcvda-neet.zip" && zip -rq "$ROOT/dist/rcvda-neet.zip" rcvda-neet )
 echo "Build complete: dist/rcvda-neet.zip"

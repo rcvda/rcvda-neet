@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       RCVDA NEET & Re-engagement
  * Description:       Living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities, via the [rcvda_neet] shortcode. KPI tiles, hand-built SVG charts (NEET+NK rate, trend, by age, by sex, risk, claimant rate and count, KS4 destinations, disadvantage, absence) and a GSS-keyed choropleth of need with the provider provision overlay and a need-vs-provision table — read live from the public open-data repo over the jsDelivr CDN, with automatic fallback to a bundled copy. Data lives in rcvda/tees-valley-neet.
- * Version:           0.1.1
+ * Version:           0.1.2
  * Author:            RCVDA
  * License:           GPL-2.0-or-later
  * Text Domain:       rcvda-neet
@@ -13,7 +13,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'RCVDA_NEET_VER', '0.1.1' );
+define( 'RCVDA_NEET_VER', '0.1.2' );
 define( 'RCVDA_NEET_URL', plugin_dir_url( __FILE__ ) );
 define( 'RCVDA_NEET_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -109,17 +109,21 @@ function rcvda_neet_shortcode( $atts ) {
 	$set      = isset( $datasets[ $data ] ) ? $datasets[ $data ] : null;
 	$source   = ( 'bundled' === strtolower( $atts['source'] ) ) ? 'bundled' : 'live';
 
-	$bundled_data = RCVDA_NEET_URL . 'assets/data/neet-data.json';
-	$bundled_geo  = RCVDA_NEET_URL . 'assets/data/geo/tv-boroughs.geojson';
+	$bundled_data  = RCVDA_NEET_URL . 'assets/data/neet-data.json';
+	$bundled_geo   = RCVDA_NEET_URL . 'assets/data/geo/tv-boroughs.geojson';
+	$bundled_gloss = RCVDA_NEET_URL . 'assets/data/glossary/rcvda.json';
 
 	if ( $set && 'live' === $source ) {
 		$src  = rcvda_neet_cdn_url( $set['repo'], $set['data'], $atts['ref'] );
 		$fb   = $bundled_data;
 		$gsrc = rcvda_neet_cdn_url( $set['repo'], $set['geo'], $atts['ref'] );
 		$gfb  = $bundled_geo;
+		$glsrc = rcvda_neet_cdn_url( 'rcvda/rcvda-glossary', 'build/rcvda/glossary.json', 'main' );
+		$glfb  = $bundled_gloss;
 	} else {
 		$src  = $bundled_data; $fb  = '';
 		$gsrc = $bundled_geo;  $gfb = '';
+		$glsrc = $bundled_gloss; $glfb = '';
 	}
 
 	$title = trim( $atts['title'] );
@@ -133,12 +137,14 @@ function rcvda_neet_shortcode( $atts ) {
 	$id = 'rcvda-neet-' . $n;
 
 	return sprintf(
-		'<div class="rcvda-neet" id="%s" data-src="%s" data-fallback="%s" data-geo="%s" data-geo-fallback="%s" data-title="%s" data-area="%s"></div>',
+		'<div class="rcvda-neet" id="%s" data-src="%s" data-fallback="%s" data-geo="%s" data-geo-fallback="%s" data-gloss="%s" data-gloss-fallback="%s" data-title="%s" data-area="%s"></div>',
 		esc_attr( $id ),
 		esc_url( $src ),
 		esc_url( $fb ),
 		esc_url( $gsrc ),
 		esc_url( $gfb ),
+		esc_url( $glsrc ),
+		esc_url( $glfb ),
 		esc_attr( $title ),
 		esc_attr( $area )
 	);
