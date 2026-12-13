@@ -1,5 +1,7 @@
 # RCVDA NEET & Re-engagement
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157596.svg)](https://doi.org/10.5281/zenodo.25157596)
+
 A WordPress plugin that renders RCVDA's **NEET & re-engagement** living dashboard for the five Tees
 Valley authorities — 16–24 NEET, youth claimant demand and the re-engagement provision against it —
 via the `[rcvda_neet]` shortcode. Built for the Building Our Futures site and the NEET Task Force.
