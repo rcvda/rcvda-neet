@@ -1,9 +1,4725 @@
 {
   "meta": {
     "lens": "rcvda",
-    "title": "RCVDA glossary (dashboard subset — fallback)"
+    "title": "RCVDA organisation-wide glossary",
+    "register": "authoritative",
+    "group_order": {
+      "Organisations": [
+        "Locally",
+        "Tees Valley",
+        "North East",
+        "Nationally"
+      ],
+      "Terms": [
+        "VCSE",
+        "Local Authorities",
+        "Criminal Justice",
+        "DWP",
+        "NHS & Public Health",
+        "Safeguarding",
+        "Mental health & capacity law",
+        "Sport",
+        "Business",
+        "Government",
+        "Miscellaneous",
+        "Statistics & data sources",
+        "Employment & skills"
+      ]
+    }
   },
   "entries": [
+    {
+      "id": "cqc",
+      "term": "CQC",
+      "abbr": "CQC",
+      "full_term": "Care Quality Commission",
+      "aliases": [
+        "CQC",
+        "Care Quality Commission"
+      ],
+      "type": "organisation",
+      "definition": "The independent regulator of health and adult social care in England.",
+      "source": "Health and Social Care Act 2008 (established the Care Quality Commission)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2008/14/contents",
+      "org_ref": "findthatcharity org ID GB-GOR-PB251",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB251",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "dhsc",
+      "term": "DHSC",
+      "abbr": "DHSC",
+      "full_term": "Department of Health and Social Care",
+      "aliases": [
+        "DHSC",
+        "DH",
+        "Department of Health"
+      ],
+      "type": "acronym",
+      "definition": "The UK government department responsible for health and adult social care policy in England.",
+      "source": "GOV.UK — Department of Health and Social Care.",
+      "source_url": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
+      "org_ref": "findthatcharity org ID GB-GOR-D12",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D12",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Government"
+      ]
+    },
+    {
+      "id": "dluhc",
+      "term": "DLUHC",
+      "abbr": "DLUHC",
+      "full_term": "Department for Levelling Up, Housing and Communities",
+      "aliases": [
+        "DLUHC"
+      ],
+      "type": "acronym",
+      "definition": "UK government department from 2021-2024, succeeded by the Ministry of Housing, Communities and Local Government (MHCLG). Co-funder with The National Lottery Community Fund of the Changing Futures Programme.",
+      "source": "GOV.UK — Department for Levelling Up, Housing and Communities (renamed the Ministry of Housing, Communities and Local Government in 2024).",
+      "source_url": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government",
+      "org_ref": "findthatcharity org ID GB-GOVUK-department-for-levelling-up-housing-and-communities",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-department-for-levelling-up-housing-and-communities",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Government"
+      ]
+    },
+    {
+      "id": "dph",
+      "term": "DPH",
+      "abbr": "DPH",
+      "full_term": "Director of Public Health",
+      "aliases": [
+        "DPH"
+      ],
+      "type": "statutory",
+      "definition": "The senior officer each local authority must appoint (jointly with the Secretary of State) to lead its public health functions.",
+      "source": "National Health Service Act 2006, s.73A",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2006/41/section/73A",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Local Authorities"
+      ]
+    },
+    {
+      "id": "dwp",
+      "term": "DWP",
+      "abbr": "DWP",
+      "full_term": "Department for Work and Pensions",
+      "aliases": [
+        "DWP",
+        "Department for Work and Pensions"
+      ],
+      "type": "organisation",
+      "definition": "The UK government department responsible for welfare, pensions and employment support.",
+      "source": "GOV.UK — Department for Work and Pensions.",
+      "source_url": "https://www.gov.uk/government/organisations/department-for-work-pensions",
+      "org_ref": "findthatcharity org ID GB-GOR-D10",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D10",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Government"
+      ]
+    },
+    {
+      "id": "icb",
+      "term": "ICB",
+      "abbr": "ICB",
+      "full_term": "Integrated Care Board",
+      "aliases": [
+        "ICB"
+      ],
+      "type": "organisation",
+      "definition": "The statutory NHS body that plans and commissions health services for a defined area.",
+      "source": "Health and Care Act 2022 (ICBs, Part 1)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2022/31/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "icp",
+      "term": "ICP",
+      "abbr": "ICP",
+      "full_term": "Integrated Care Partnership",
+      "aliases": [
+        "ICP",
+        "Integrated Care Partnership"
+      ],
+      "type": "substantive",
+      "definition": "The statutory joint committee of an integrated care system that agrees a health-and-care strategy for the area, bringing the NHS and local partners together.",
+      "source": "Health and Care Act 2022 (integrated care partnerships)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2022/31/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "idva",
+      "term": "IDVA",
+      "abbr": "IDVA",
+      "full_term": "Independent Domestic Violence Advocate / Advisor",
+      "aliases": [
+        "IDVA"
+      ],
+      "type": "substantive",
+      "definition": "A specialist domestic-abuse support worker for survivors at high risk of harm.",
+      "source": "SafeLives.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "ips",
+      "term": "IPS",
+      "abbr": "IPS",
+      "full_term": "Individual Placement and Support",
+      "aliases": [
+        "IPS"
+      ],
+      "type": "substantive",
+      "definition": "An employment model in which specialists are embedded in mental-health teams; the strongest-evidenced employment intervention for adults with severe mental illness.",
+      "source": "Evidence-based supported employment (Centre for Mental Health).",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "DWP"
+      ]
+    },
+    {
+      "id": "jsna",
+      "term": "JSNA",
+      "abbr": "JSNA",
+      "full_term": "Joint Strategic Needs Assessment",
+      "aliases": [
+        "JSNA"
+      ],
+      "type": "statutory",
+      "definition": "The statutory assessment of the current and future health and care needs of a local population, prepared for each area by the responsible local authority and its partner integrated care board — discharged locally through the Health and Wellbeing Board.",
+      "source": "Local Government and Public Involvement in Health Act 2007, s.116",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2007/28/section/116",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Local Authorities"
+      ]
+    },
+    {
+      "id": "marac",
+      "term": "MARAC",
+      "abbr": "MARAC",
+      "full_term": "Multi-Agency Risk Assessment Conference",
+      "aliases": [
+        "MARAC"
+      ],
+      "type": "substantive",
+      "definition": "The multi-agency forum for managing the highest-risk domestic abuse cases.",
+      "source": "SafeLives — What is a MARAC? (SafeLives stewards the national MARAC model and holds the definition)",
+      "source_url": "https://safelives.org.uk/about-domestic-abuse/domestic-abuse-response-in-the-uk/what-is-a-marac/",
+      "org_ref": "findthatcharity org ID GB-CHC-1106864 (SafeLives)",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1106864",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "middlesbrough-council",
+      "term": "Middlesbrough Council",
+      "abbr": null,
+      "full_term": "Middlesbrough Council",
+      "aliases": [
+        "Middlesbrough Council",
+        "MBC",
+        "Middlesbrough Borough Council"
+      ],
+      "type": "organisation",
+      "definition": "The unitary local authority for the Middlesbrough area.",
+      "source": null,
+      "source_url": null,
+      "org_ref": "findthatcharity org ID GB-LAE-MDB",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-MDB",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "nhs",
+      "term": "NHS",
+      "abbr": "NHS",
+      "full_term": "National Health Service",
+      "aliases": [
+        "NHS"
+      ],
+      "type": "organisation",
+      "definition": "The publicly funded health system, created by the National Health Service Act 1946 (operational 5 July 1948) and now governed by the consolidating National Health Service Act 2006.",
+      "source": "National Health Service Act 1946 (established the NHS; now consolidated in the NHS Act 2006)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1946/81/contents/enacted",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "nihr",
+      "term": "NIHR",
+      "abbr": "NIHR",
+      "full_term": "National Institute for Health and Care Research",
+      "aliases": [
+        "NIHR"
+      ],
+      "type": "organisation",
+      "definition": "The national funder of the Health Determinants Research Collaboration (HDRC) infrastructure.",
+      "source": null,
+      "source_url": null,
+      "org_ref": "findthatcharity org ID XI-ROR-0187kwz08",
+      "org_ref_url": "https://findthatcharity.uk/orgid/XI-ROR-0187kwz08",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "rcvda",
+      "term": "RCVDA",
+      "abbr": "RCVDA",
+      "full_term": "Redcar and Cleveland Voluntary Development Agency",
+      "aliases": [
+        "RCVDA"
+      ],
+      "type": "organisation",
+      "definition": "The local infrastructure charity supporting voluntary and community groups across Redcar & Cleveland.",
+      "source": null,
+      "source_url": null,
+      "org_ref": "findthatcharity org ID GB-CHC-1135959",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1135959",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Locally"
+      ]
+    },
+    {
+      "id": "redcar-and-cleveland-borough-council",
+      "term": "Redcar and Cleveland Borough Council",
+      "abbr": "RCBC",
+      "full_term": "Redcar and Cleveland Borough Council",
+      "aliases": [
+        "Redcar and Cleveland Borough Council",
+        "Redcar & Cleveland Borough Council",
+        "RCBC"
+      ],
+      "type": "organisation",
+      "definition": "The unitary local authority for the Redcar and Cleveland area.",
+      "source": null,
+      "source_url": null,
+      "org_ref": "findthatcharity org ID GB-LAE-RCC",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-RCC",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Locally"
+      ]
+    },
+    {
+      "id": "rsap",
+      "term": "RSAP",
+      "abbr": "RSAP",
+      "full_term": "Rough Sleeping Accommodation Programme",
+      "aliases": [
+        "RSAP"
+      ],
+      "type": "substantive",
+      "definition": "A Ministry of Housing, Communities and Local Government capital programme funding move-on accommodation for people who sleep rough or are at risk of doing so; a predecessor to later rough-sleeping programmes.",
+      "source": "GOV.UK (MHCLG) — Rough Sleeping Accommodation Programme 2021-24",
+      "source_url": "https://www.gov.uk/government/publications/rough-sleeping-accommodation-programme-2021-24",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Local Authorities"
+      ]
+    },
+    {
+      "id": "stockton-on-tees-borough-council",
+      "term": "Stockton-on-Tees Borough Council",
+      "abbr": null,
+      "full_term": "Stockton-on-Tees Borough Council",
+      "aliases": [
+        "Stockton-on-Tees Borough Council",
+        "Stockton Council",
+        "SBC"
+      ],
+      "type": "organisation",
+      "definition": "The unitary local authority for the Stockton-on-Tees area, in the Tees Valley.",
+      "source": null,
+      "source_url": null,
+      "org_ref": "findthatcharity org ID GB-LAE-STT",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-STT",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "tewv",
+      "term": "TEWV",
+      "abbr": "TEWV",
+      "full_term": "Tees, Esk and Wear Valleys NHS Foundation Trust",
+      "aliases": [
+        "TEWV"
+      ],
+      "type": "organisation",
+      "definition": "The specialist mental-health and learning-disability trust serving the Tees Valley.",
+      "source": "National Health Service Act 2006, s.30 (NHS foundation trusts; originally the Health and Social Care (Community Health and Standards) Act 2003)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2006/41/section/30",
+      "org_ref": "findthatcharity org ID GB-NHS-RX3",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-NHS-RX3",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "tsab",
+      "term": "TSAB",
+      "abbr": "TSAB",
+      "full_term": "Teeswide Safeguarding Adults Board",
+      "aliases": [
+        "TSAB",
+        "Teeswide Safeguarding Adults Board"
+      ],
+      "type": "organisation",
+      "definition": "The multi-agency statutory board that coordinates adult safeguarding across the Tees area.",
+      "source": "Care Act 2014, s.43 (Safeguarding Adults Boards)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/23/section/43",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "tvca",
+      "term": "TVCA",
+      "abbr": "TVCA",
+      "full_term": "Tees Valley Combined Authority",
+      "aliases": [
+        "TVCA",
+        "Tees Valley Combined Authority"
+      ],
+      "type": "organisation",
+      "definition": "The sub-regional combined authority covering the five Tees Valley boroughs (Middlesbrough, Redcar & Cleveland, Stockton-on-Tees, Hartlepool and Darlington), led by the Tees Valley Mayor.",
+      "source": "Tees Valley Combined Authority Order 2016 (SI 2016/449), under the Local Democracy, Economic Development and Construction Act 2009",
+      "source_url": "https://www.legislation.gov.uk/uksi/2016/449/contents/made",
+      "org_ref": "findthatcharity org ID GB-LAE-TVCA",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-TVCA",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "vcfse",
+      "term": "VCFSE",
+      "abbr": "VCFSE",
+      "full_term": "Voluntary, Community, Faith and Social Enterprise",
+      "aliases": [
+        "VCFSE",
+        "VCSE",
+        "voluntary, community and social enterprise",
+        "voluntary, community, faith and social enterprise",
+        "Voluntary, Community and Social Enterprise"
+      ],
+      "type": "acronym",
+      "definition": "Voluntary, Community, Faith and Social Enterprise — the collective term for charities, community groups, faith organisations and social enterprises.",
+      "source": "Sector-standard term.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "darlington-borough-council",
+      "term": "Darlington Borough Council",
+      "abbr": null,
+      "full_term": "Darlington Borough Council",
+      "aliases": [
+        "Darlington Borough Council"
+      ],
+      "type": "organisation",
+      "definition": "The unitary local authority for the Borough of Darlington in the Tees Valley.",
+      "source": "Darlington Borough Council",
+      "source_url": "https://www.darlington.gov.uk",
+      "org_ref": "findthatcharity org ID GB-LAE-DAL",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-DAL",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "hartlepool-borough-council",
+      "term": "Hartlepool Borough Council",
+      "abbr": null,
+      "full_term": "Hartlepool Borough Council",
+      "aliases": [
+        "Hartlepool Borough Council"
+      ],
+      "type": "organisation",
+      "definition": "The unitary local authority for the Borough of Hartlepool in the Tees Valley.",
+      "source": "Hartlepool Borough Council",
+      "source_url": "https://www.hartlepool.gov.uk",
+      "org_ref": "findthatcharity org ID GB-LAE-HPL",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-HPL",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "sustrans",
+      "term": "Sustrans",
+      "abbr": null,
+      "full_term": "Sustrans",
+      "aliases": [
+        "Sustrans",
+        "Sustainable Transport",
+        "Walk Wheel Cycle Trust"
+      ],
+      "type": "organisation",
+      "definition": "The sustainable-transport charity and custodian of the National Cycle Network; 'Sustrans' is short for 'sustainable transport'.",
+      "source": "Sustrans",
+      "source_url": "https://www.sustrans.org.uk",
+      "org_ref": "findthatcharity org ID GB-CHC-326550",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-326550",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "tees-valley-rural-action",
+      "term": "Tees Valley Rural Action",
+      "abbr": "TVRA",
+      "full_term": "Tees Valley Rural Action",
+      "aliases": [
+        "TVRA",
+        "Tees Valley Rural Action"
+      ],
+      "type": "organisation",
+      "definition": "The rural community council for the Tees Valley, supporting rural communities and voluntary organisations.",
+      "source": "Tees Valley Rural Action",
+      "source_url": null,
+      "org_ref": "findthatcharity org ID GB-CHC-1080282",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1080282",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "vonne",
+      "term": "VONNE",
+      "abbr": "VONNE",
+      "full_term": "Voluntary Organisations Network North East",
+      "aliases": [
+        "VONNE",
+        "Voluntary Organisations Network North East"
+      ],
+      "type": "organisation",
+      "definition": "The regional infrastructure body representing and supporting the voluntary, community and social enterprise sector across the North East.",
+      "source": "VONNE",
+      "source_url": "https://www.vonne.org.uk",
+      "org_ref": "findthatcharity org ID GB-CHC-1084083",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1084083",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "North East"
+      ]
+    },
+    {
+      "id": "navca",
+      "term": "NAVCA",
+      "abbr": "NAVCA",
+      "full_term": "National Association for Voluntary and Community Action",
+      "aliases": [
+        "NAVCA",
+        "National Association for Voluntary and Community Action"
+      ],
+      "type": "organisation",
+      "definition": "The national membership body for local infrastructure organisations supporting the voluntary and community sector in England.",
+      "source": "NAVCA",
+      "source_url": "https://www.navca.org.uk",
+      "org_ref": "findthatcharity org ID GB-CHC-1001635",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1001635",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "neas",
+      "term": "North East Ambulance Service",
+      "abbr": "NEAS",
+      "full_term": "North East Ambulance Service",
+      "aliases": [
+        "NEAS",
+        "North East Ambulance Service"
+      ],
+      "type": "organisation",
+      "definition": "The NHS foundation trust providing 999 emergency and patient-transport ambulance services across the North East.",
+      "source": "North East Ambulance Service NHS Foundation Trust",
+      "source_url": "https://www.neas.nhs.uk",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "nhs-england",
+      "term": "NHS England",
+      "abbr": "NHSE",
+      "full_term": "National Health Service England",
+      "aliases": [
+        "NHSE",
+        "National Health Service England"
+      ],
+      "type": "organisation",
+      "definition": "The national body that led the NHS in England and oversaw commissioning; its functions are being brought back into the Department of Health and Social Care following the March 2025 decision to abolish it.",
+      "source": "GOV.UK — NHS England",
+      "source_url": "https://www.gov.uk/government/organisations/nhs-england",
+      "org_ref": "findthatcharity org ID GB-GOR-PB481",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB481",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "ccg",
+      "term": "Clinical Commissioning Group",
+      "abbr": "CCG",
+      "full_term": "Clinical Commissioning Group",
+      "aliases": [
+        "CCG",
+        "Clinical Commissioning Group"
+      ],
+      "type": "organisation",
+      "definition": "The NHS bodies that commissioned most local health services from 2013; abolished in July 2022 and replaced by Integrated Care Boards (ICBs).",
+      "source": "Health and Social Care Act 2012",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2012/7/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "crown-prosecution-service",
+      "term": "Crown Prosecution Service",
+      "abbr": "CPS",
+      "full_term": "Crown Prosecution Service",
+      "aliases": [
+        "CPS",
+        "Crown Prosecution Service"
+      ],
+      "type": "organisation",
+      "definition": "The principal public agency for conducting criminal prosecutions in England and Wales, established under the Prosecution of Offences Act 1985.",
+      "source": "Prosecution of Offences Act 1985",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1985/23/contents",
+      "org_ref": "findthatcharity org ID GB-GOR-D101",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D101",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "lawn-tennis-association",
+      "term": "Lawn Tennis Association",
+      "abbr": "LTA",
+      "full_term": "Lawn Tennis Association",
+      "aliases": [
+        "LTA",
+        "Lawn Tennis Association"
+      ],
+      "type": "organisation",
+      "definition": "The national governing body for tennis in Great Britain.",
+      "source": "Lawn Tennis Association",
+      "source_url": "https://www.lta.org.uk",
+      "org_ref": "Companies House GB-COH-07459469",
+      "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/07459469",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Sport"
+      ]
+    },
+    {
+      "id": "department-for-education",
+      "term": "Department for Education",
+      "abbr": "DfE",
+      "full_term": "Department for Education",
+      "aliases": [
+        "DfE",
+        "DoE",
+        "Department for Education",
+        "Department of Education"
+      ],
+      "type": "organisation",
+      "definition": "The UK government department responsible for education and children's services in England.",
+      "source": "GOV.UK — Department for Education",
+      "source_url": "https://www.gov.uk/government/organisations/department-for-education",
+      "org_ref": "findthatcharity org ID GB-GOR-D6",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D6",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Government"
+      ]
+    },
+    {
+      "id": "children-and-young-people",
+      "term": "Children and Young People",
+      "abbr": "CYP",
+      "full_term": "Children and Young People",
+      "aliases": [
+        "CYP",
+        "Children and Young People"
+      ],
+      "type": "substantive",
+      "definition": "Collective term for children and young people, commonly used in health, education and social-care services.",
+      "source": "Common sector usage.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "esg",
+      "term": "Environmental, Social and Governance",
+      "abbr": "ESG",
+      "full_term": "Environmental, Social and Governance",
+      "aliases": [
+        "ESG",
+        "Environmental, Social and Governance"
+      ],
+      "type": "substantive",
+      "definition": "A framework of environmental, social and governance criteria used to assess an organisation's wider impact and responsible practice.",
+      "source": "Common sector usage.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "local-infrastructure-organisation",
+      "term": "Local Infrastructure Organisation",
+      "abbr": "LIO",
+      "full_term": "Local Infrastructure Organisation",
+      "aliases": [
+        "LIO",
+        "Local Infrastructure Organisation"
+      ],
+      "type": "substantive",
+      "definition": "A body that supports, develops and represents the local voluntary and community sector (for example a council for voluntary service); RCVDA is the LIO for Redcar & Cleveland.",
+      "source": "NAVCA — local infrastructure definition.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "voluntary-and-community-sector",
+      "term": "Voluntary and Community Sector",
+      "abbr": "VCS",
+      "full_term": "Voluntary and Community Sector",
+      "aliases": [
+        "VCS",
+        "Voluntary and Community Sector"
+      ],
+      "type": "substantive",
+      "definition": "Charities, community groups and other not-for-profit organisations; the narrower predecessor term to VCSE (which also includes social enterprise).",
+      "source": "Common sector usage.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "community-asset-transfer",
+      "term": "Community Asset Transfer",
+      "abbr": "CAT",
+      "full_term": "Community Asset Transfer",
+      "aliases": [
+        "CAT",
+        "Community Asset Transfer"
+      ],
+      "type": "substantive",
+      "definition": "The transfer of land or buildings from public ownership (usually a local authority) to a community or voluntary organisation, at less than market value, to secure community benefit.",
+      "source": "Localism Act 2011 (community rights framework)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2011/20/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [
+        "CAT"
+      ],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "smarter",
+      "term": "SMARTER objectives",
+      "abbr": "SMARTER",
+      "full_term": "Specific, Meaningful, Achievable, Relevant, Time-bound, Evaluate, Re-adjust",
+      "aliases": [
+        "SMARTER",
+        "Specific, Meaningful, Achievable, Relevant, Time-bound, Evaluate, Re-adjust"
+      ],
+      "type": "method",
+      "definition": "A goal-setting mnemonic extending the SMART objectives framework with 'Evaluate' and 'Re-adjust' stages.",
+      "source": "Objective-setting framework (extension of SMART).",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "thrive-values",
+      "term": "THRIVE (values)",
+      "abbr": "THRIVE",
+      "full_term": "Timely, Helpful, Respectful, Innovative, Values-based and Efficient",
+      "aliases": [
+        "THRIVE",
+        "Timely, Helpful, Respectful, Innovative, Values-based and Efficient"
+      ],
+      "type": "substantive",
+      "definition": "A values mnemonic describing how services aim to work. Distinct from the local Thrive Partnership.",
+      "source": "RCVDA / partnership values statement.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "registered-social-landlord",
+      "term": "Registered Social Landlord",
+      "abbr": "RSL",
+      "full_term": "Registered Social Landlord",
+      "aliases": [
+        "RSL",
+        "Registered Social Landlord"
+      ],
+      "type": "substantive",
+      "definition": "A non-profit provider of social housing (typically a housing association) registered with, and regulated by, the social housing regulator.",
+      "source": "Housing and Regeneration Act 2008",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2008/17/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Local Authorities"
+      ]
+    },
+    {
+      "id": "severe-weather-emergency-protocol",
+      "term": "Severe Weather Emergency Protocol",
+      "abbr": "SWEP",
+      "full_term": "Severe Weather Emergency Protocol",
+      "aliases": [
+        "SWEP",
+        "Severe Weather Emergency Protocol"
+      ],
+      "type": "substantive",
+      "definition": "Local arrangements to provide emergency accommodation for people sleeping rough during severe weather; a discretionary, non-statutory response prompted by cold-weather and other severe-weather thresholds.",
+      "source": "MHCLG — Supporting vulnerable people before and during cold weather: guidance for those providing services to rough sleepers",
+      "source_url": "https://www.gov.uk/guidance/supporting-vulnerable-people-before-and-during-cold-weather-for-those-providing-services-to-rough-sleepers",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Local Authorities"
+      ]
+    },
+    {
+      "id": "national-severe-weather-warning-service",
+      "term": "National Severe Weather Warning Service",
+      "abbr": "NSWWS",
+      "full_term": "National Severe Weather Warning Service",
+      "aliases": [
+        "NSWWS",
+        "National Severe Weather Warning Service",
+        "Met Office weather warnings"
+      ],
+      "type": "substantive",
+      "definition": "The Met Office service that issues impact-based warnings of severe weather across the UK, colour-coded Yellow, Amber or Red according to how likely the weather is and how severe its impacts could be; it covers hazards such as wind, rain, snow, ice, fog, thunderstorms, lightning and extreme heat.",
+      "source": "Met Office — Weather warnings guide",
+      "source_url": "https://weather.metoffice.gov.uk/guides/warnings",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Government"
+      ]
+    },
+    {
+      "id": "weather-health-alerts",
+      "term": "Weather-Health Alerts",
+      "abbr": "WHA",
+      "full_term": "Weather-Health Alerts",
+      "aliases": [
+        "WHA",
+        "Weather-Health Alerts",
+        "Weather-Health Alerting System",
+        "weather health alert"
+      ],
+      "type": "substantive",
+      "definition": "A joint service from the UK Health Security Agency and the Met Office that warns health and care services, and the public, when hot or cold weather is likely to affect people's health; it issues Heat-Health Alerts and Cold-Health Alerts at green, yellow, amber or red levels for each region of England.",
+      "source": "UK Health Security Agency — Weather-Health Alerting System",
+      "source_url": "https://www.gov.uk/guidance/weather-health-alerting-system",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "cold-health-alert",
+      "term": "Cold-Health Alert",
+      "abbr": "CHA",
+      "full_term": "Cold-Health Alert",
+      "aliases": [
+        "CHA",
+        "Cold-Health Alert",
+        "Cold Health Alert"
+      ],
+      "type": "substantive",
+      "definition": "An alert in the [[Weather-Health Alerts]] service warning that cold weather is likely to affect people's health, issued by the UK Health Security Agency and the Met Office at green, yellow, amber or red levels for each region of England.",
+      "source": "UK Health Security Agency — Weather-Health Alerting System",
+      "source_url": "https://www.gov.uk/guidance/weather-health-alerting-system",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "heat-health-alert",
+      "term": "Heat-Health Alert",
+      "abbr": "HHA",
+      "full_term": "Heat-Health Alert",
+      "aliases": [
+        "HHA",
+        "Heat-Health Alert",
+        "Heat Health Alert"
+      ],
+      "type": "substantive",
+      "definition": "An alert in the [[Weather-Health Alerts]] service warning that hot weather is likely to affect people's health, issued by the UK Health Security Agency and the Met Office at green, yellow, amber or red levels for each region of England.",
+      "source": "UK Health Security Agency — Weather-Health Alerting System",
+      "source_url": "https://www.gov.uk/guidance/weather-health-alerting-system",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "adverse-weather-and-health-plan",
+      "term": "Adverse Weather and Health Plan",
+      "abbr": "AWHP",
+      "full_term": "Adverse Weather and Health Plan",
+      "aliases": [
+        "AWHP",
+        "Adverse Weather and Health Plan",
+        "Cold Weather Plan",
+        "Heatwave Plan"
+      ],
+      "type": "substantive",
+      "definition": "The UK Health Security Agency's national plan for protecting health from the effects of hot weather, cold weather and other adverse weather in England.",
+      "source": "UK Health Security Agency — Adverse Weather and Health Plan (2026 to 2027)",
+      "source_url": "https://assets.publishing.service.gov.uk/media/69cbbd2b024cdf09254f3f57/Adverse_Weather_and_Health_Plan_2026_2027.pdf",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "tati",
+      "term": "Team around the individual",
+      "abbr": "TATI",
+      "full_term": "Team around the individual",
+      "aliases": [
+        "TATI",
+        "Team around the individual"
+      ],
+      "type": "method",
+      "definition": "A coordinated, person-centred approach bringing the relevant workers around one individual to plan and deliver joined-up support.",
+      "source": "Practice model (multi-agency).",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Local Authorities"
+      ]
+    },
+    {
+      "id": "town-centre-management",
+      "term": "Town Centre Management",
+      "abbr": "TCM",
+      "full_term": "Town Centre Management",
+      "aliases": [
+        "TCM",
+        "Town Centre Management"
+      ],
+      "type": "substantive",
+      "definition": "The coordinated management of a town centre's environment, economy and activity, usually as a partnership between the local authority, businesses and other stakeholders.",
+      "source": "Common sector usage.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Local Authorities"
+      ]
+    },
+    {
+      "id": "vawg",
+      "term": "Violence Against Women and Girls",
+      "abbr": "VAWG",
+      "full_term": "Violence Against Women and Girls",
+      "aliases": [
+        "VAWG",
+        "Violence Against Women and Girls"
+      ],
+      "type": "substantive",
+      "definition": "An umbrella term for a range of abuses disproportionately affecting women and girls, including domestic abuse, sexual violence, stalking and so-called honour-based abuse.",
+      "source": "Home Office — Tackling Violence Against Women and Girls Strategy (2021).",
+      "source_url": "https://www.gov.uk/government/publications/tackling-violence-against-women-and-girls-strategy",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Criminal Justice"
+      ]
+    },
+    {
+      "id": "jcp-district",
+      "term": "Jobcentre Plus District",
+      "abbr": "JCP District",
+      "full_term": "Jobcentre Plus District",
+      "aliases": [
+        "JCP District",
+        "Jobcentre Plus District"
+      ],
+      "type": "substantive",
+      "definition": "A geographical management area of Jobcentre Plus, the part of the Department for Work and Pensions that delivers working-age benefits and employment support.",
+      "source": "Department for Work and Pensions — Jobcentre Plus.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "DWP"
+      ]
+    },
+    {
+      "id": "lcwra",
+      "term": "Limited Capability for Work and Work-Related Activity",
+      "abbr": "LCWRA",
+      "full_term": "Limited Capability for Work and Work-Related Activity",
+      "aliases": [
+        "LCWRA",
+        "Limited Capability for Work and Work-Related Activity"
+      ],
+      "type": "statutory",
+      "definition": "A Universal Credit determination that a claimant's health condition or disability so limits them that they are not expected to work or prepare for work, attracting an additional UC element.",
+      "source": "Welfare Reform Act 2012; Universal Credit Regulations 2013",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2012/5/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "DWP"
+      ]
+    },
+    {
+      "id": "pip",
+      "term": "Personal Independence Payment",
+      "abbr": "PIP",
+      "full_term": "Personal Independence Payment",
+      "aliases": [
+        "PIP",
+        "Personal Independence Payment"
+      ],
+      "type": "statutory",
+      "definition": "A non-means-tested benefit that helps with the extra costs of a long-term health condition or disability; it replaced Disability Living Allowance for working-age adults.",
+      "source": "Welfare Reform Act 2012, Part 4",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2012/5/part/4",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "DWP"
+      ]
+    },
+    {
+      "id": "seqf",
+      "term": "Supported Employment Quality Framework",
+      "abbr": "SEQF",
+      "full_term": "Supported Employment Quality Framework",
+      "aliases": [
+        "SEQF",
+        "Supported Employment Quality Framework"
+      ],
+      "type": "method",
+      "definition": "A quality standard for supported-employment services helping disabled people and those with health conditions into work.",
+      "source": "British Association for Supported Employment (BASE).",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "DWP"
+      ]
+    },
+    {
+      "id": "universal-credit",
+      "term": "Universal Credit",
+      "abbr": "UC",
+      "full_term": "Universal Credit",
+      "aliases": [
+        "UC",
+        "Universal Credit"
+      ],
+      "type": "statutory",
+      "definition": "The single means-tested working-age benefit that replaces six legacy benefits including Housing Benefit, Income Support and tax credits.",
+      "source": "Welfare Reform Act 2012, Part 1",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2012/5/part/1",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "DWP"
+      ]
+    },
+    {
+      "id": "community-psychiatric-nurse",
+      "term": "Community Psychiatric Nurse",
+      "abbr": "CPN",
+      "full_term": "Community Psychiatric Nurse",
+      "aliases": [
+        "CPN",
+        "Community Psychiatric Nurse"
+      ],
+      "type": "substantive",
+      "definition": "A registered mental-health nurse who supports people with mental-health needs in the community; now more often titled community mental-health nurse.",
+      "source": "NHS mental-health nursing role.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "cyp-iapt",
+      "term": "Children and Young People’s IAPT",
+      "abbr": "CYP IAPT",
+      "full_term": "Children and Young People’s Improving Access to Psychological Therapies programme",
+      "aliases": [
+        "CYP IAPT",
+        "Children and Young People’s Improving Access to Psychological Therapies programme"
+      ],
+      "type": "substantive",
+      "definition": "An NHS England programme to transform children and young people's mental-health services by embedding evidence-based psychological therapies and outcome monitoring.",
+      "source": "NHS England — CYP IAPT programme.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "camhs",
+      "term": "Child and Adolescent Mental Health Services",
+      "abbr": "CAMHS",
+      "full_term": "Child and Adolescent Mental Health Services",
+      "aliases": [
+        "CAMHS",
+        "Child and Adolescent Mental Health Services"
+      ],
+      "type": "substantive",
+      "definition": "NHS services that assess and treat children and young people with emotional, behavioural or mental-health difficulties.",
+      "source": "NHS — CAMHS.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "did-not-attend",
+      "term": "Did Not Attend",
+      "abbr": "DNA",
+      "full_term": "Did Not Attend",
+      "aliases": [
+        "DNA",
+        "Did Not Attend"
+      ],
+      "type": "substantive",
+      "definition": "An administrative code recording that a patient missed a booked appointment without notice; increasingly reframed as 'was not brought' for children.",
+      "source": "NHS administrative usage.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "health-in-all-policies",
+      "term": "Health in All Policies",
+      "abbr": "HiAP",
+      "full_term": "Health in All Policies",
+      "aliases": [
+        "HiAP",
+        "Health in All Policies"
+      ],
+      "type": "substantive",
+      "definition": "An approach to public policy that systematically accounts for the health implications of decisions across all sectors, to improve health and reduce inequalities.",
+      "source": "World Health Organization — Health in All Policies.",
+      "source_url": "https://www.who.int/activities/promoting-health-in-all-policies-and-intersectoral-action-capacities",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "health-and-wellbeing-board",
+      "term": "Health and Wellbeing Board",
+      "abbr": "HWB",
+      "full_term": "Health and Wellbeing Board",
+      "aliases": [
+        "HWB",
+        "Health and Wellbeing Board"
+      ],
+      "type": "statutory",
+      "definition": "A statutory local-authority committee bringing together the NHS, public health, adult social care and children's services to improve health and wellbeing and reduce inequalities.",
+      "source": "Health and Social Care Act 2012, s.194",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2012/7/section/194",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "health-and-wellbeing-executive",
+      "term": "Health and Wellbeing Executive",
+      "abbr": "HWBE",
+      "full_term": "Health and Wellbeing Executive",
+      "aliases": [
+        "HWBE",
+        "Health and Wellbeing Executive"
+      ],
+      "type": "substantive",
+      "definition": "A local executive group supporting the delivery of a Health and Wellbeing Board's priorities.",
+      "source": "Local governance term.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "care-programme-approach",
+      "term": "Care Programme Approach",
+      "abbr": "CPA",
+      "full_term": "Care Programme Approach",
+      "aliases": [
+        "CPA",
+        "Care Programme Approach"
+      ],
+      "type": "substantive",
+      "definition": "The framework used to assess, plan and coordinate care for people with more complex mental-health needs; now largely superseded by the Community Mental Health Framework.",
+      "source": "Department of Health — Care Programme Approach.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "community-safety-partnership",
+      "term": "Community Safety Partnership",
+      "abbr": "CSP",
+      "full_term": "Community Safety Partnership",
+      "aliases": [
+        "CSP",
+        "Community Safety Partnership"
+      ],
+      "type": "statutory",
+      "definition": "A statutory partnership of local 'responsible authorities' (police, local authority, fire, health and probation) that works to reduce crime, disorder and antisocial behaviour.",
+      "source": "Crime and Disorder Act 1998, ss.5–7",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1998/37/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "duty-to-co-operate",
+      "term": "Duty to Co-operate",
+      "abbr": "DTC",
+      "full_term": "Duty to Co-operate",
+      "aliases": [
+        "DTC",
+        "Duty to Co-operate"
+      ],
+      "type": "statutory",
+      "definition": "The statutory duty on relevant partners to co-operate in safeguarding and promoting the wellbeing of adults (and, for children, under separate provisions).",
+      "source": "Care Act 2014, s.6",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/23/section/6",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "imca",
+      "term": "Independent Mental Capacity Advocate",
+      "abbr": "IMCAs",
+      "full_term": "Independent Mental Capacity Advocates",
+      "aliases": [
+        "IMCAs",
+        "Independent Mental Capacity Advocates"
+      ],
+      "type": "statutory",
+      "definition": "A statutory advocate who represents and supports a person who lacks capacity to make certain serious decisions and has no-one else appropriate to consult.",
+      "source": "Mental Capacity Act 2005, ss.35–41",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "kcsie",
+      "term": "Keeping Children Safe in Education",
+      "abbr": "KCSIE",
+      "full_term": "Keeping Children Safe in Education",
+      "aliases": [
+        "KCSIE",
+        "Keeping Children Safe in Education"
+      ],
+      "type": "statutory",
+      "definition": "The Department for Education's statutory safeguarding guidance that schools and colleges in England must have regard to.",
+      "source": "DfE statutory guidance (Education Act 2002, s.175)",
+      "source_url": "https://www.gov.uk/government/publications/keeping-children-safe-in-education--2",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "lscb",
+      "term": "Local Safeguarding Children Board",
+      "abbr": "LSCB",
+      "full_term": "Local Safeguarding Children Board",
+      "aliases": [
+        "LSCB",
+        "Local Safeguarding Children Board"
+      ],
+      "type": "statutory",
+      "definition": "The former statutory body coordinating local safeguarding of children; replaced from 2019 by multi-agency safeguarding arrangements led by three safeguarding partners.",
+      "source": "Children Act 2004, s.13",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2004/31/section/13",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "mappa",
+      "term": "Multi-Agency Public Protection Arrangements",
+      "abbr": "MAPPA",
+      "full_term": "Multi-Agency Public Protection Arrangements",
+      "aliases": [
+        "MAPPA",
+        "Multi-Agency Public Protection Arrangements"
+      ],
+      "type": "statutory",
+      "definition": "The statutory arrangements through which police, probation and prison services jointly assess and manage the risks posed by violent and sexual offenders.",
+      "source": "Criminal Justice Act 2003, ss.325–327",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2003/44/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "mental-capacity-act",
+      "term": "Mental Capacity Act",
+      "abbr": "MCA",
+      "full_term": "Mental Capacity Act 2005",
+      "aliases": [
+        "MCA",
+        "Mental Capacity Act 2005"
+      ],
+      "type": "statutory",
+      "definition": "The Act that provides the legal framework for making decisions on behalf of adults who lack the capacity to make particular decisions for themselves.",
+      "source": "Mental Capacity Act 2005",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mental-health-act",
+      "term": "Mental Health Act",
+      "abbr": "MHA",
+      "full_term": "Mental Health Act 1983",
+      "aliases": [
+        "MHA",
+        "Mental Health Act 1983"
+      ],
+      "type": "statutory",
+      "definition": "The Act governing the assessment, treatment and rights of people with a mental disorder, including detention ('sectioning') in hospital.",
+      "source": "Mental Health Act 1983",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mha-code-of-practice",
+      "term": "Mental Health Act Code of Practice",
+      "abbr": "MHA COP",
+      "full_term": "Mental Health Act Code of Practice",
+      "aliases": [
+        "MHA COP",
+        "Mental Health Act Code of Practice"
+      ],
+      "type": "statutory",
+      "definition": "The statutory guidance on how the Mental Health Act 1983 should be applied, which professionals must have regard to.",
+      "source": "Department of Health (2015), under Mental Health Act 1983, s.118",
+      "source_url": "https://www.gov.uk/government/publications/code-of-practice-mental-health-act-1983",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "sectioning",
+      "term": "Sectioning",
+      "abbr": null,
+      "full_term": "Detention under the Mental Health Act 1983",
+      "aliases": [
+        "Sectioning",
+        "Section",
+        "Sectioned",
+        "detained under the Mental Health Act"
+      ],
+      "type": "legal-term",
+      "definition": "Everyday term for being detained in hospital for assessment or treatment under a section of the Mental Health Act 1983 without the person's consent; the number (for example 'sectioned under s.2') refers to the section of the Act being used.",
+      "source": "Mental Health Act 1983",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mha-section-2",
+      "term": "Section 2 (assessment)",
+      "abbr": null,
+      "full_term": "Section 2 Mental Health Act 1983 — admission for assessment",
+      "aliases": [
+        "Section 2",
+        "s.2",
+        "MHA Section 2",
+        "admission for assessment"
+      ],
+      "type": "legal-term",
+      "definition": "Detention for assessment (and any treatment that follows) for up to 28 days, on the recommendation of two doctors and an Approved Mental Health Professional; it cannot be renewed.",
+      "source": "Mental Health Act 1983, s.2",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/2",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mha-section-3",
+      "term": "Section 3 (treatment)",
+      "abbr": null,
+      "full_term": "Section 3 Mental Health Act 1983 — admission for treatment",
+      "aliases": [
+        "Section 3",
+        "s.3",
+        "MHA Section 3",
+        "admission for treatment"
+      ],
+      "type": "legal-term",
+      "definition": "Detention for treatment of a mental disorder, lasting up to six months initially and renewable, on the recommendation of two doctors and an Approved Mental Health Professional; it entitles the person to free s.117 aftercare on discharge.",
+      "source": "Mental Health Act 1983, s.3",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/3",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mha-section-136",
+      "term": "Section 136",
+      "abbr": null,
+      "full_term": "Section 136 Mental Health Act 1983 — police power to a place of safety",
+      "aliases": [
+        "Section 136",
+        "s.136",
+        "MHA Section 136"
+      ],
+      "type": "legal-term",
+      "definition": "The police power to remove a person who appears to have a mental disorder and to be in immediate need of care or control from a public place to a place of safety so they can be assessed; time-limited to 24 hours (extendable to 36).",
+      "source": "Mental Health Act 1983, s.136",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/136",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mha-section-117",
+      "term": "Section 117 aftercare",
+      "abbr": null,
+      "full_term": "Section 117 Mental Health Act 1983 — aftercare",
+      "aliases": [
+        "Section 117",
+        "s.117",
+        "aftercare"
+      ],
+      "type": "legal-term",
+      "definition": "The joint duty on the NHS and the local authority to provide free aftercare to a person who has been detained for treatment (for example under s.3), for as long as they need it, to reduce the risk of readmission; amended by the Mental Health Act 2025, not yet in force.",
+      "source": "Mental Health Act 1983, s.117",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/117",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mha-section-17-leave",
+      "term": "Section 17 leave",
+      "abbr": null,
+      "full_term": "Section 17 Mental Health Act 1983 — leave of absence",
+      "aliases": [
+        "Section 17 leave",
+        "s.17 leave",
+        "leave of absence"
+      ],
+      "type": "legal-term",
+      "definition": "Authorised leave of absence from hospital for a detained patient, granted by the responsible clinician; it may be for a few hours or longer and can carry conditions.",
+      "source": "Mental Health Act 1983, s.17",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/17",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "amhp",
+      "term": "Approved Mental Health Professional",
+      "abbr": "AMHP",
+      "full_term": "Approved Mental Health Professional",
+      "aliases": [
+        "AMHP",
+        "Approved Mental Health Professional"
+      ],
+      "type": "statutory",
+      "definition": "A social worker or other approved professional (not a doctor) who coordinates a Mental Health Act assessment, decides whether detention is the least restrictive option and makes most applications for detention.",
+      "source": "Mental Health Act 1983, s.114",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/114",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "responsible-clinician",
+      "term": "Responsible Clinician",
+      "abbr": "RC",
+      "full_term": "Responsible Clinician (Approved Clinician)",
+      "aliases": [
+        "Responsible Clinician",
+        "RC",
+        "Approved Clinician",
+        "AC"
+      ],
+      "type": "statutory",
+      "definition": "The approved clinician with overall responsibility for a detained patient's case. An Approved Clinician is a professional (often but not always a psychiatrist) approved to take on certain Mental Health Act roles; the Responsible Clinician is the Approved Clinician in charge of a particular patient.",
+      "source": "Mental Health Act 1983, s.34 (and the MHA Code of Practice)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/34",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "community-treatment-order",
+      "term": "Community Treatment Order",
+      "abbr": "CTO",
+      "full_term": "Community Treatment Order",
+      "aliases": [
+        "CTO",
+        "Community Treatment Order",
+        "supervised community treatment"
+      ],
+      "type": "legal-term",
+      "definition": "An order that lets a patient who has been detained for treatment live in the community under conditions, with the power to recall them to hospital if needed; also called supervised community treatment.",
+      "source": "Mental Health Act 1983, s.17A",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/17A",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "nearest-relative",
+      "term": "Nearest Relative",
+      "abbr": null,
+      "full_term": "Nearest Relative",
+      "aliases": [
+        "Nearest Relative",
+        "nearest relative"
+      ],
+      "type": "legal-term",
+      "definition": "A specific relative, identified by a statutory list in the Mental Health Act, who has certain rights when a person is detained — including being consulted and, in some cases, objecting to detention or applying for discharge. It is distinct from next of kin.",
+      "source": "Mental Health Act 1983, s.26",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/26",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mha-guardianship",
+      "term": "Guardianship",
+      "abbr": null,
+      "full_term": "Guardianship under the Mental Health Act 1983",
+      "aliases": [
+        "Guardianship",
+        "MHA guardianship"
+      ],
+      "type": "legal-term",
+      "definition": "An order appointing a guardian (usually the local authority) with limited powers over where a person lives and their access to services, used to help someone with a mental disorder live safely in the community.",
+      "source": "Mental Health Act 1983, s.7",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/7",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mental-health-tribunal",
+      "term": "Mental Health Tribunal",
+      "abbr": null,
+      "full_term": "First-tier Tribunal (Mental Health)",
+      "aliases": [
+        "Mental Health Tribunal",
+        "First-tier Tribunal (Mental Health)",
+        "MHT"
+      ],
+      "type": "legal-term",
+      "definition": "The independent judicial body that reviews whether a person's detention or community treatment under the Mental Health Act is still justified and can order their discharge; in England it is the First-tier Tribunal (Mental Health).",
+      "source": "Mental Health Act 1983, Part V",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/part/V",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "place-of-safety",
+      "term": "Place of safety",
+      "abbr": null,
+      "full_term": "Place of safety",
+      "aliases": [
+        "Place of safety",
+        "place of safety"
+      ],
+      "type": "legal-term",
+      "definition": "A place — usually a hospital, and only exceptionally a police station — to which someone can be taken for a Mental Health Act assessment under s.135 or s.136.",
+      "source": "Mental Health Act 1983, ss.135-136",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/135",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mental-disorder",
+      "term": "Mental disorder",
+      "abbr": null,
+      "full_term": "Mental disorder (Mental Health Act 1983)",
+      "aliases": [
+        "Mental disorder",
+        "mental disorder"
+      ],
+      "type": "legal-term",
+      "definition": "The Mental Health Act's broad legal definition — any disorder or disability of the mind — which determines who the Act can apply to; dependence on alcohol or drugs alone does not count.",
+      "source": "Mental Health Act 1983, s.1",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/1",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "informal-patient",
+      "term": "Informal patient",
+      "abbr": null,
+      "full_term": "Informal (voluntary) patient",
+      "aliases": [
+        "Informal patient",
+        "voluntary patient",
+        "informal admission"
+      ],
+      "type": "legal-term",
+      "definition": "A person receiving mental-health treatment in hospital who has agreed to be there and is not detained under the Act, and so is generally free to leave; contrasted with a detained (formal or sectioned) patient.",
+      "source": "Mental Health Act 1983, s.131",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/131",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "section-12-doctor",
+      "term": "Section 12 approved doctor",
+      "abbr": null,
+      "full_term": "Section 12 approved doctor",
+      "aliases": [
+        "Section 12 approved doctor",
+        "s.12 doctor",
+        "section 12 doctor"
+      ],
+      "type": "statutory",
+      "definition": "A doctor approved as having special experience in the diagnosis or treatment of mental disorder, whose recommendation is required for detention under the Mental Health Act; at least one of the two doctors in an assessment must be s.12 approved.",
+      "source": "Mental Health Act 1983, s.12",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/12",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mental-capacity",
+      "term": "Mental capacity",
+      "abbr": null,
+      "full_term": "Mental capacity",
+      "aliases": [
+        "Mental capacity",
+        "capacity",
+        "lacks capacity"
+      ],
+      "type": "legal-term",
+      "definition": "Whether a person is able to make a particular decision at the time it needs to be made. A person lacks capacity if an impairment of, or disturbance in, the mind or brain means they cannot understand, retain, use or weigh the relevant information, or communicate their decision. Capacity is assessed decision by decision and is assumed unless shown otherwise.",
+      "source": "Mental Capacity Act 2005, ss.1-3",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "best-interests",
+      "term": "Best interests",
+      "abbr": null,
+      "full_term": "Best interests (Mental Capacity Act 2005)",
+      "aliases": [
+        "Best interests",
+        "best interests"
+      ],
+      "type": "legal-term",
+      "definition": "The principle that any decision or action taken for a person who lacks capacity must be in their best interests, weighing their past and present wishes, feelings, beliefs and values and following a statutory checklist.",
+      "source": "Mental Capacity Act 2005, s.4",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/section/4",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "dols",
+      "term": "Deprivation of Liberty Safeguards",
+      "abbr": "DoLS",
+      "full_term": "Deprivation of Liberty Safeguards",
+      "aliases": [
+        "DoLS",
+        "Deprivation of Liberty Safeguards"
+      ],
+      "type": "statutory",
+      "definition": "The legal process for authorising arrangements that deprive a person who lacks capacity of their liberty in a care home or hospital, to make sure the arrangements are necessary and in their best interests. Due to be replaced by the Liberty Protection Safeguards (LPS) under the Mental Capacity (Amendment) Act 2019, not yet in force.",
+      "source": "Mental Capacity Act 2005, Schedule A1",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/schedule/A1",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "lasting-power-of-attorney",
+      "term": "Lasting Power of Attorney",
+      "abbr": "LPA",
+      "full_term": "Lasting Power of Attorney",
+      "aliases": [
+        "LPA",
+        "Lasting Power of Attorney"
+      ],
+      "type": "legal-term",
+      "definition": "A legal document by which a person, while they still have capacity, appoints one or more attorneys to make decisions on their behalf if they later lose capacity — either for property and financial affairs, or for health and welfare.",
+      "source": "Mental Capacity Act 2005, ss.9-14",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/part/1/crossheading/lasting-powers-of-attorney",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "court-of-protection",
+      "term": "Court of Protection",
+      "abbr": null,
+      "full_term": "Court of Protection",
+      "aliases": [
+        "Court of Protection",
+        "CoP"
+      ],
+      "type": "organisation",
+      "definition": "The specialist court that makes decisions, and appoints deputies, for people who lack the capacity to make particular decisions about their finances or their welfare.",
+      "source": "Mental Capacity Act 2005, s.45",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/section/45",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "cop-deputy",
+      "term": "Deputy",
+      "abbr": null,
+      "full_term": "Deputy (Court of Protection)",
+      "aliases": [
+        "Deputy",
+        "Court of Protection deputy"
+      ],
+      "type": "legal-term",
+      "definition": "A person appointed by the Court of Protection to make ongoing decisions on behalf of someone who lacks capacity, where no attorney has been appointed under a Lasting Power of Attorney.",
+      "source": "Mental Capacity Act 2005, s.16",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/section/16",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "advance-decision",
+      "term": "Advance decision",
+      "abbr": null,
+      "full_term": "Advance decision to refuse treatment",
+      "aliases": [
+        "Advance decision",
+        "advance decision to refuse treatment",
+        "ADRT",
+        "living will",
+        "advance statement"
+      ],
+      "type": "legal-term",
+      "definition": "A decision made by a person while they have capacity to refuse a specified medical treatment in future, which is legally binding if valid and applicable. It differs from an advance statement, which records wishes and preferences but is not legally binding.",
+      "source": "Mental Capacity Act 2005, ss.24-26",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/part/1/crossheading/advance-decisions-to-refuse-treatment",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "mca-code-of-practice",
+      "term": "Mental Capacity Act Code of Practice",
+      "abbr": "MCA COP",
+      "full_term": "Mental Capacity Act Code of Practice",
+      "aliases": [
+        "MCA COP",
+        "Mental Capacity Act Code of Practice"
+      ],
+      "type": "statutory",
+      "definition": "The statutory guidance on how the Mental Capacity Act should be applied, which professionals and paid carers must have regard to.",
+      "source": "Mental Capacity Act 2005, s.42",
+      "source_url": "https://www.gov.uk/government/publications/mental-capacity-act-code-of-practice",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "imha",
+      "term": "Independent Mental Health Advocate",
+      "abbr": "IMHA",
+      "full_term": "Independent Mental Health Advocate",
+      "aliases": [
+        "IMHA",
+        "Independent Mental Health Advocate"
+      ],
+      "type": "statutory",
+      "definition": "A statutory advocate who helps a person detained under the Mental Health Act (or on a community treatment order or guardianship) understand their rights and be heard in decisions about their care.",
+      "source": "Mental Health Act 1983, s.130A",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1983/20/section/130A",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "rpr",
+      "term": "Relevant Person's Representative",
+      "abbr": "RPR",
+      "full_term": "Relevant Person's Representative",
+      "aliases": [
+        "RPR",
+        "Relevant Person's Representative"
+      ],
+      "type": "statutory",
+      "definition": "A person appointed to represent and support someone subject to a Deprivation of Liberty Safeguards authorisation, keeping in contact with them and helping them use their rights to review and challenge it.",
+      "source": "Mental Capacity Act 2005, Schedule A1",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2005/9/schedule/A1",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "advocate",
+      "term": "Advocate",
+      "abbr": null,
+      "full_term": "Advocate (independent advocacy)",
+      "aliases": [
+        "Advocate",
+        "advocacy",
+        "independent advocacy"
+      ],
+      "type": "legal-term",
+      "definition": "Someone independent who supports a person to express their views, understand their options and defend their rights, especially when the person might otherwise struggle to be heard. Some advocacy roles are statutory (such as IMHA, IMCA and Care Act advocates); others are non-statutory.",
+      "source": "Care Act 2014, ss.67-68 (independent advocacy duty)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/23/section/67",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Mental health & capacity law"
+      ]
+    },
+    {
+      "id": "making-safeguarding-personal",
+      "term": "Making Safeguarding Personal",
+      "abbr": "MSP",
+      "full_term": "Making Safeguarding Personal",
+      "aliases": [
+        "MSP",
+        "Making Safeguarding Personal"
+      ],
+      "type": "substantive",
+      "definition": "A person-centred, outcomes-focused approach to adult safeguarding that works with the person to achieve the outcomes they want. Distinct from My Sister's Place (also 'MSP').",
+      "source": "Local Government Association / ADASS — Making Safeguarding Personal; reflected in Care Act 2014 statutory guidance.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "quality-surveillance-group",
+      "term": "Quality Surveillance Group",
+      "abbr": "QSG",
+      "full_term": "Quality Surveillance Group",
+      "aliases": [
+        "QSG",
+        "Quality Surveillance Group"
+      ],
+      "type": "substantive",
+      "definition": "A multi-agency group that shares intelligence and coordinates action on the quality and safety of local health and care services.",
+      "source": "NHS England — Quality Surveillance Group guidance.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "safeguarding-adults-board",
+      "term": "Safeguarding Adults Board",
+      "abbr": "SAB",
+      "full_term": "Safeguarding Adults Board",
+      "aliases": [
+        "SAB",
+        "Safeguarding Adults Board"
+      ],
+      "type": "statutory",
+      "definition": "The statutory multi-agency board that oversees and coordinates adult safeguarding arrangements in a local area.",
+      "source": "Care Act 2014, s.43",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/23/section/43",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": "Locally, the Teeswide Safeguarding Adults Board.",
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "safeguarding-adults-review",
+      "term": "Safeguarding Adults Review",
+      "abbr": "SAR",
+      "full_term": "Safeguarding Adults Review",
+      "aliases": [
+        "SAR",
+        "Safeguarding Adults Review"
+      ],
+      "type": "statutory",
+      "definition": "A statutory review a Safeguarding Adults Board must arrange when an adult with care and support needs dies or is seriously harmed and abuse or neglect is suspected, to identify learning.",
+      "source": "Care Act 2014, s.44",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/23/section/44",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Safeguarding"
+      ]
+    },
+    {
+      "id": "national-governing-body",
+      "term": "National Governing Body",
+      "abbr": "NGB",
+      "full_term": "National Governing Body",
+      "aliases": [
+        "NGB",
+        "National Governing Body"
+      ],
+      "type": "substantive",
+      "definition": "The recognised body responsible for governing and regulating a particular sport nationally.",
+      "source": "Sport sector usage.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Sport"
+      ]
+    },
+    {
+      "id": "psbr",
+      "term": "Professional, Statutory and Regulatory Bodies",
+      "abbr": "PSBR",
+      "full_term": "Professional, Statutory and Regulatory Bodies",
+      "aliases": [
+        "PSBR",
+        "Professional, Statutory and Regulatory Bodies"
+      ],
+      "type": "substantive",
+      "definition": "The bodies that set standards for, accredit or regulate a profession or field of practice.",
+      "source": "Common usage (education / professional accreditation).",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Business"
+      ]
+    },
+    {
+      "id": "therapeutic-communities",
+      "term": "Therapeutic Communities",
+      "abbr": "TC",
+      "full_term": "Therapeutic Communities",
+      "aliases": [
+        "TC",
+        "Therapeutic Communities"
+      ],
+      "type": "substantive",
+      "definition": "A group-based, participative approach to treatment in which the community itself is the primary therapeutic agent, used in mental-health, substance-use and offender settings.",
+      "source": "Royal College of Psychiatrists — Community of Communities.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Miscellaneous"
+      ]
+    },
+    {
+      "id": "community-protection-notice",
+      "term": "Community Protection Notice",
+      "abbr": "CPN",
+      "full_term": "Community Protection Notice",
+      "aliases": [
+        "CPN",
+        "Community Protection Notice"
+      ],
+      "type": "statutory",
+      "definition": "A notice requiring a person or body to stop or take action about behaviour that is unreasonable and has a detrimental effect on the local community's quality of life. Distinct from Community Psychiatric Nurse (also 'CPN').",
+      "source": "Anti-social Behaviour, Crime and Policing Act 2014, s.43",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/12/section/43",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Miscellaneous"
+      ]
+    },
+    {
+      "id": "necs",
+      "term": "NECS",
+      "abbr": "NECS",
+      "full_term": "North of England Commissioning Support",
+      "aliases": [
+        "NECS",
+        "North of England Commissioning Support",
+        "NECS Business Intelligence"
+      ],
+      "type": "organisation",
+      "definition": "An NHS commissioning support unit providing business intelligence, analytics and data services to NHS and public-health bodies across the North East and beyond.",
+      "source": "North of England Commissioning Support (NECS)",
+      "source_url": "https://www.necsu.nhs.uk/",
+      "org_ref": "findthatcharity org ID GB-NHS-0AR",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-NHS-0AR",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "North East"
+      ]
+    },
+    {
+      "id": "ons",
+      "term": "ONS",
+      "abbr": "ONS",
+      "full_term": "Office for National Statistics",
+      "aliases": [
+        "ONS",
+        "Office for National Statistics"
+      ],
+      "type": "organisation",
+      "definition": "The UK's national statistical institute and largest producer of official statistics — population, the census, the economy and the labour market — operating at arm's length under the UK Statistics Authority.",
+      "source": "Office for National Statistics",
+      "source_url": "https://www.ons.gov.uk/",
+      "org_ref": "findthatcharity org ID GB-GOR-D303",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D303",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "census-2021",
+      "term": "Census 2021",
+      "abbr": null,
+      "full_term": "Census 2021 (England and Wales)",
+      "aliases": [
+        "Census 2021",
+        "Census",
+        "NOMIS Census"
+      ],
+      "type": "substantive",
+      "definition": "The Office for National Statistics decennial census of England and Wales, taken on 21 March 2021; the definitive small-area source for population, households and demographics.",
+      "source": "ONS — Census 2021",
+      "source_url": "https://www.ons.gov.uk/census",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "dft",
+      "term": "DfT",
+      "abbr": "DfT",
+      "full_term": "Department for Transport",
+      "aliases": [
+        "DfT",
+        "Department for Transport"
+      ],
+      "type": "organisation",
+      "definition": "The UK government department responsible for transport policy; publishes national transport, road-traffic and road-safety statistics.",
+      "source": "GOV.UK — Department for Transport",
+      "source_url": "https://www.gov.uk/government/organisations/department-for-transport",
+      "org_ref": "findthatcharity org ID GB-GOR-D9",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D9",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "ndtms",
+      "term": "NDTMS",
+      "abbr": "NDTMS",
+      "full_term": "National Drug Treatment Monitoring System",
+      "aliases": [
+        "NDTMS",
+        "National Drug Treatment Monitoring System"
+      ],
+      "type": "substantive",
+      "definition": "The national system, run by the Office for Health Improvement and Disparities (OHID), that collects data on people in drug and alcohol treatment in England.",
+      "source": "OHID — National Drug Treatment Monitoring System (NDTMS)",
+      "source_url": "https://www.ndtms.net/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "aps",
+      "term": "APS",
+      "abbr": "APS",
+      "full_term": "Annual Population Survey",
+      "aliases": [
+        "APS",
+        "Annual Population Survey"
+      ],
+      "type": "substantive",
+      "definition": "A continuous Office for National Statistics household survey providing labour-market, employment and related estimates for local areas.",
+      "source": "ONS — Annual Population Survey (APS)",
+      "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/annualpopulationsurveyapsqmi",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "ascof",
+      "term": "ASCOF",
+      "abbr": "ASCOF",
+      "full_term": "Adult Social Care Outcomes Framework",
+      "aliases": [
+        "ASCOF",
+        "Adult Social Care Outcomes Framework"
+      ],
+      "type": "substantive",
+      "definition": "The national framework of measures of adult social care outcomes in England, published annually by NHS England (formerly NHS Digital).",
+      "source": "NHS England — Adult Social Care Outcomes Framework (ASCOF)",
+      "source_url": "https://digital.nhs.uk/data-and-information/publications/statistical/adult-social-care-outcomes-framework-ascof",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "ordnance-survey",
+      "term": "Ordnance Survey",
+      "abbr": "OS",
+      "full_term": "Ordnance Survey",
+      "aliases": [
+        "Ordnance Survey",
+        "OS"
+      ],
+      "type": "organisation",
+      "definition": "Great Britain's national mapping agency (a government-owned company).",
+      "source": "Ordnance Survey",
+      "source_url": "https://www.ordnancesurvey.co.uk/",
+      "org_ref": "findthatcharity org ID GB-GOR-D38",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D38",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "ghg-emissions-la",
+      "term": "UK local and regional greenhouse gas emissions statistics",
+      "abbr": null,
+      "full_term": "UK local authority and regional greenhouse gas emissions statistics",
+      "aliases": [
+        "Greenhouse gas statistics",
+        "UK local authority and regional greenhouse gas emissions statistics",
+        "local greenhouse gas emissions"
+      ],
+      "type": "substantive",
+      "definition": "National Statistics published by the Department for Energy Security and Net Zero (DESNZ) giving estimated territorial greenhouse gas emissions for each local authority area.",
+      "source": "DESNZ (GOV.UK) — UK local authority and regional greenhouse gas emissions statistics",
+      "source_url": "https://www.gov.uk/government/collections/uk-local-authority-and-regional-greenhouse-gas-emissions-statistics",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "ons-crime-csp",
+      "term": "ONS Crime data (Community Safety Partnership area)",
+      "abbr": null,
+      "full_term": "Crime data by Community Safety Partnership area (ONS)",
+      "aliases": [
+        "ONS Crime data",
+        "Crime data by Community Safety Partnership area"
+      ],
+      "type": "substantive",
+      "definition": "Office for National Statistics recorded-crime statistics published at Community Safety Partnership / local-authority level.",
+      "source": "ONS — Crime in England and Wales",
+      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "sport-england",
+      "term": "Sport England",
+      "abbr": null,
+      "full_term": "Sport England",
+      "aliases": [
+        "Sport England"
+      ],
+      "type": "organisation",
+      "definition": "The national arm's-length body that invests public and National Lottery funding in grassroots sport and physical activity in England.",
+      "source": "Sport England",
+      "source_url": "https://www.sportengland.org/",
+      "org_ref": "findthatcharity org ID GB-GOR-PB190",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB190",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "active-lives-survey",
+      "term": "Active Lives Survey",
+      "abbr": null,
+      "full_term": "Active Lives Survey",
+      "aliases": [
+        "Active Lives Survey",
+        "Active Lives"
+      ],
+      "type": "substantive",
+      "definition": "A national survey of physical-activity levels among adults and children in England.",
+      "source": "Sport England — Active Lives",
+      "source_url": "https://www.sportengland.org/research-and-data/data/active-lives",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "natural-england",
+      "term": "Natural England",
+      "abbr": null,
+      "full_term": "Natural England",
+      "aliases": [
+        "Natural England"
+      ],
+      "type": "organisation",
+      "definition": "The government's statutory adviser for the natural environment in England.",
+      "source": "GOV.UK — Natural England",
+      "source_url": "https://www.gov.uk/government/organisations/natural-england",
+      "org_ref": "findthatcharity org ID GB-GOR-PB202",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB202",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "orr",
+      "term": "ORR",
+      "abbr": "ORR",
+      "full_term": "Office of Rail and Road",
+      "aliases": [
+        "ORR",
+        "Office of Rail and Road"
+      ],
+      "type": "organisation",
+      "definition": "The independent regulator for Britain's railways and monitor of National Highways; publishes rail-usage and station-usage statistics.",
+      "source": "Office of Rail and Road",
+      "source_url": "https://www.orr.gov.uk/",
+      "org_ref": "findthatcharity org ID GB-GOR-D1117",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D1117",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "youth-justice-board",
+      "term": "YJB",
+      "abbr": "YJB",
+      "full_term": "Youth Justice Board for England and Wales",
+      "aliases": [
+        "YJB",
+        "Youth Justice Board",
+        "Youth Justice Board for England and Wales"
+      ],
+      "type": "organisation",
+      "definition": "The arm's-length body that oversees the youth justice system in England and Wales and publishes youth justice statistics.",
+      "source": "GOV.UK — Youth Justice Board for England and Wales",
+      "source_url": "https://www.gov.uk/government/organisations/youth-justice-board-for-england-and-wales",
+      "org_ref": "findthatcharity org ID GB-GOR-PB302",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB302",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "must-tool",
+      "term": "MUST",
+      "abbr": "MUST",
+      "full_term": "Malnutrition Universal Screening Tool",
+      "aliases": [
+        "MUST",
+        "Malnutrition Universal Screening Tool",
+        "MUST Service"
+      ],
+      "type": "substantive",
+      "definition": "The British Association for Parenteral and Enteral Nutrition (BAPEN)'s five-step screening tool to identify adults who are malnourished or at risk of malnutrition and agree a care plan.",
+      "source": "BAPEN — Malnutrition Universal Screening Tool (MUST)",
+      "source_url": "https://www.bapen.org.uk/must-and-self-screening/introducing-must/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [
+        "MUST"
+      ],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "ons-opn",
+      "term": "Opinions and Lifestyle Survey",
+      "abbr": "OPN",
+      "full_term": "Opinions and Lifestyle Survey",
+      "aliases": [
+        "OPN",
+        "Opinions and Lifestyle Survey"
+      ],
+      "type": "substantive",
+      "definition": "The Office for National Statistics rapid omnibus survey of adults in Great Britain, covering opinions, behaviours and wellbeing (e.g. internet access, loneliness).",
+      "source": "ONS — Opinions and Lifestyle Survey (OPN)",
+      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandwellbeing/methodologies/opinionsandlifestylesurveyqmi",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "money-and-pensions-service",
+      "term": "MaPS",
+      "abbr": "MaPS",
+      "full_term": "Money and Pensions Service",
+      "aliases": [
+        "MaPS",
+        "Money and Pensions Service",
+        "Single Financial Guidance Body",
+        "SFGB"
+      ],
+      "type": "organisation",
+      "definition": "An arm's-length body sponsored by the Department for Work and Pensions providing free money and pensions guidance (MoneyHelper).",
+      "source": "Money and Pensions Service",
+      "source_url": "https://maps.org.uk/",
+      "org_ref": "findthatcharity org ID GB-GOR-OT1266",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-OT1266",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "maps-adult-financial-wellbeing-survey",
+      "term": "MaPS Adult Financial Wellbeing Survey",
+      "abbr": null,
+      "full_term": "Adult Financial Wellbeing Survey",
+      "aliases": [
+        "Adult Financial Wellbeing Survey",
+        "MaPS Adult Financial Wellbeing Survey"
+      ],
+      "type": "substantive",
+      "definition": "The Money and Pensions Service national survey of adults' financial wellbeing across the United Kingdom, covering saving, borrowing and financial resilience.",
+      "source": "Money and Pensions Service — Adult Financial Wellbeing Survey",
+      "source_url": "https://maps.org.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "fuel-poverty-statistics",
+      "term": "Fuel poverty statistics",
+      "abbr": null,
+      "full_term": "Fuel poverty statistics (England)",
+      "aliases": [
+        "Fuel poverty statistics"
+      ],
+      "type": "substantive",
+      "definition": "Official statistics on the number and proportion of households in fuel poverty in England, available by local area, published by the Department for Energy Security and Net Zero (DESNZ).",
+      "source": "DESNZ (GOV.UK) — Fuel poverty statistics",
+      "source_url": "https://www.gov.uk/government/collections/fuel-poverty-statistics",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "imlt",
+      "term": "National Illegal Money Lending Team",
+      "abbr": "IMLT",
+      "full_term": "England Illegal Money Lending Team",
+      "aliases": [
+        "IMLT",
+        "National Illegal Money Lending Team",
+        "England Illegal Money Lending Team",
+        "Stop Loan Sharks"
+      ],
+      "type": "organisation",
+      "definition": "The national team (operating as Stop Loan Sharks) that investigates illegal money lending and supports victims of loan sharks in England.",
+      "source": "Stop Loan Sharks — the England Illegal Money Lending Team",
+      "source_url": "https://www.stoploansharks.co.uk/who-we-are/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "plumplot",
+      "term": "Plumplot",
+      "abbr": null,
+      "full_term": "Plumplot",
+      "aliases": [
+        "Plumplot"
+      ],
+      "type": "substantive",
+      "definition": "An independent statistics website that repackages Office for National Statistics and other public data into local-area profiles and charts.",
+      "source": "Plumplot",
+      "source_url": "https://www.plumplot.co.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "environment-agency",
+      "term": "Environment Agency",
+      "abbr": "EA",
+      "full_term": "Environment Agency",
+      "aliases": [
+        "Environment Agency",
+        "EA"
+      ],
+      "type": "organisation",
+      "definition": "The executive non-departmental public body responsible for flood risk, water quality and environmental protection in England.",
+      "source": "GOV.UK — Environment Agency",
+      "source_url": "https://www.gov.uk/government/organisations/environment-agency",
+      "org_ref": "findthatcharity org ID GB-GOR-EA199",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-EA199",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "defra",
+      "term": "Department for Environment, Food & Rural Affairs",
+      "abbr": "Defra",
+      "full_term": "Department for Environment, Food & Rural Affairs",
+      "aliases": [
+        "Defra",
+        "Department for Environment, Food & Rural Affairs",
+        "Department for Environment Food & Rural Affairs"
+      ],
+      "type": "organisation",
+      "definition": "The UK government department responsible for environmental protection, food and farming, and rural affairs.",
+      "source": "GOV.UK — Department for Environment, Food & Rural Affairs",
+      "source_url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs",
+      "org_ref": "findthatcharity org ID GB-GOR-D7",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D7",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "gov-uk",
+      "term": "GOV.UK",
+      "abbr": null,
+      "full_term": "GOV.UK",
+      "aliases": [
+        "GOV.UK",
+        "GOV",
+        "Gov.uk"
+      ],
+      "type": "substantive",
+      "definition": "The single UK government website through which departments publish services, guidance and official statistics.",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "qof",
+      "term": "QOF",
+      "abbr": "QOF",
+      "full_term": "Quality and Outcomes Framework",
+      "aliases": [
+        "QOF",
+        "Quality and Outcomes Framework"
+      ],
+      "type": "substantive",
+      "definition": "The national GP pay-for-performance framework whose data provides recorded prevalence of long-term conditions; published by NHS England (formerly NHS Digital).",
+      "source": "NHS England — Quality and Outcomes Framework (QOF)",
+      "source_url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/general-practice-data-hub/quality-outcomes-framework-qof",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "necs-rtss",
+      "term": "NECS Real Time Surveillance System",
+      "abbr": null,
+      "full_term": "NECS Real Time Surveillance System",
+      "aliases": [
+        "NECS Real Time Surveillance System",
+        "Real Time Surveillance System"
+      ],
+      "type": "substantive",
+      "definition": "A near-real-time / syndromic-surveillance data system operated by North of England Commissioning Support (NECS), used to monitor health indicators and pressures locally.",
+      "source": "North of England Commissioning Support (NECS)",
+      "source_url": "https://www.necsu.nhs.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "ons-conception-statistics",
+      "term": "ONS Conception Statistics",
+      "abbr": null,
+      "full_term": "Conception statistics, England and Wales (ONS)",
+      "aliases": [
+        "ONS Conception Statistics",
+        "Conception Statistics"
+      ],
+      "type": "substantive",
+      "definition": "Office for National Statistics annual statistics on conceptions (including under-18 conceptions) for England and Wales, available by local area.",
+      "source": "ONS — Conception statistics, England and Wales",
+      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "centre-for-thriving-places",
+      "term": "Centre for Thriving Places",
+      "abbr": null,
+      "full_term": "Centre for Thriving Places",
+      "aliases": [
+        "Centre for Thriving Places",
+        "Happy City"
+      ],
+      "type": "organisation",
+      "definition": "A not-for-profit organisation, formerly Happy City, that develops place-based wellbeing measures and supports local areas to improve wellbeing.",
+      "source": "Centre for Thriving Places",
+      "source_url": "https://www.centreforthrivingplaces.org/",
+      "org_ref": "findthatcharity org ID GB-CHC-1143037",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1143037",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "thriving-places-index",
+      "term": "Thriving Places Index",
+      "abbr": "TPI",
+      "full_term": "Thriving Places Index",
+      "aliases": [
+        "Thriving Places Index",
+        "TPI"
+      ],
+      "type": "substantive",
+      "definition": "A place-based wellbeing measure that scores local areas on the conditions for wellbeing, sustainability and equality.",
+      "source": "Centre for Thriving Places — Thriving Places Index",
+      "source_url": "https://www.centreforthrivingplaces.org/thriving-places-index/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "college-of-policing",
+      "term": "College of Policing",
+      "abbr": null,
+      "full_term": "College of Policing",
+      "aliases": [
+        "College of Policing"
+      ],
+      "type": "organisation",
+      "definition": "The professional body for policing in England and Wales, setting standards, guidance and training for the police service.",
+      "source": "College of Policing",
+      "source_url": "https://www.college.police.uk/",
+      "org_ref": "findthatcharity org ID GB-GOVUK-college-of-policing",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-college-of-policing",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "crime-reduction-toolkit",
+      "term": "Crime Reduction Toolkit",
+      "abbr": null,
+      "full_term": "Crime Reduction Toolkit",
+      "aliases": [
+        "Crime Reduction Toolkit"
+      ],
+      "type": "substantive",
+      "definition": "An evidence resource that summarises what works to reduce crime, rating interventions by the strength and direction of the underlying evidence.",
+      "source": "College of Policing — Crime Reduction Toolkit",
+      "source_url": "https://www.college.police.uk/research/crime-reduction-toolkit",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "audit-commission",
+      "term": "Audit Commission",
+      "abbr": null,
+      "full_term": "Audit Commission",
+      "aliases": [
+        "Audit Commission"
+      ],
+      "type": "organisation",
+      "definition": "The former public-spending watchdog for local government and the NHS in England, abolished on 31 March 2015.",
+      "source": "GOV.UK (archived) — Audit Commission",
+      "source_url": "https://www.gov.uk/government/organisations/audit-commission",
+      "org_ref": "findthatcharity org ID GB-GOR-PC343",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PC343",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "ons-claimant-count",
+      "term": "ONS Claimant Count",
+      "abbr": null,
+      "full_term": "Claimant Count (ONS)",
+      "aliases": [
+        "ONS Claimant Count",
+        "Claimant Count"
+      ],
+      "type": "substantive",
+      "definition": "The Office for National Statistics and Department for Work and Pensions monthly count of people claiming unemployment-related benefits.",
+      "source": "ONS — Claimant Count",
+      "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "curv",
+      "term": "CURV",
+      "abbr": "CURV",
+      "full_term": "Cleveland Unit for the Reduction of Violence",
+      "aliases": [
+        "CURV",
+        "Cleveland Unit for the Reduction of Violence"
+      ],
+      "type": "organisation",
+      "definition": "Cleveland's Violence Reduction Unit, hosted by the Office of the Police and Crime Commissioner, taking a public-health, multi-agency approach to reducing serious violence.",
+      "source": "Cleveland Police and Crime Commissioner — CURV",
+      "source_url": "https://www.cleveland.pcc.police.uk/curv/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "cleveland-serious-violence-sna",
+      "term": "Cleveland Serious Violence Strategic Needs Assessment",
+      "abbr": null,
+      "full_term": "Cleveland Serious Violence Strategic Needs Assessment",
+      "aliases": [
+        "CURV Strategic Needs Assessment",
+        "CURV SNA",
+        "Cleveland Serious Violence SNA",
+        "Cleveland Serious Violence Strategic Needs Assessment"
+      ],
+      "type": "substantive",
+      "definition": "The assessment of serious violence across the Cleveland area, produced to inform the local serious-violence strategy under the Serious Violence Duty.",
+      "source": "CURV — Cleveland Serious Violence Strategic Needs Assessment",
+      "source_url": "https://www.cleveland.pcc.police.uk/curv/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "citizens-advice",
+      "term": "Citizens Advice",
+      "abbr": "CAB",
+      "full_term": "Citizens Advice",
+      "aliases": [
+        "CAB",
+        "Citizens Advice",
+        "Citizens Advice Bureau"
+      ],
+      "type": "organisation",
+      "definition": "A national network of independent local charities offering free, confidential and impartial advice on money, benefits, housing, employment and legal matters; known historically as the Citizens Advice Bureau (CAB).",
+      "source": "Citizens Advice",
+      "source_url": "https://www.citizensadvice.org.uk/",
+      "org_ref": "findthatcharity org ID GB-CHC-279057",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-279057",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "middlesbrough-citizens-advice",
+      "term": "Middlesbrough Citizens Advice",
+      "abbr": null,
+      "full_term": "Middlesbrough Citizens Advice",
+      "aliases": [
+        "Middlesbrough CAB",
+        "Middlesbrough Citizens Advice",
+        "Citizens Advice Middlesbrough"
+      ],
+      "type": "organisation",
+      "definition": "The local Citizens Advice office providing free, independent advice (debt, benefits, housing) in Middlesbrough.",
+      "source": "Middlesbrough Citizens Advice",
+      "source_url": "https://www.mcab.org.uk/",
+      "org_ref": "findthatcharity org ID GB-CHC-1096071",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1096071",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Locally"
+      ]
+    },
+    {
+      "id": "citizens-advice-drc",
+      "term": "Citizens Advice Darlington, Redcar and Cleveland",
+      "abbr": null,
+      "full_term": "Citizens Advice Darlington, Redcar and Cleveland",
+      "aliases": [
+        "R&C CAB",
+        "Redcar & Cleveland CAB",
+        "Redcar & Cleveland Citizens Advice",
+        "R&C Citizens Advice Bureau",
+        "Citizens Advice Darlington, Redcar and Cleveland"
+      ],
+      "type": "organisation",
+      "definition": "The local Citizens Advice office providing free, independent advice across Darlington, Redcar and Cleveland.",
+      "source": "Citizens Advice Darlington, Redcar and Cleveland",
+      "source_url": "https://www.citizensadvicedrc.org.uk/",
+      "org_ref": "findthatcharity org ID GB-CHC-1112414",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1112414",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Tees Valley"
+      ]
+    },
+    {
+      "id": "pe-scholar",
+      "term": "PE Scholar",
+      "abbr": null,
+      "full_term": "PE Scholar",
+      "aliases": [
+        "PE Scholar"
+      ],
+      "type": "organisation",
+      "definition": "A physical-education teaching-resources provider.",
+      "source": "PE Scholar",
+      "source_url": "https://www.pescholar.com/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "poppi",
+      "term": "POPPI",
+      "abbr": "POPPI",
+      "full_term": "Projecting Older People Population Information",
+      "aliases": [
+        "POPPI",
+        "Projecting Older People Population Information"
+      ],
+      "type": "substantive",
+      "definition": "An Institute of Public Care tool that projects the population of older people and related needs for local areas.",
+      "source": "Institute of Public Care — POPPI",
+      "source_url": "https://www.poppi.org.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "ne-road-safety-tadu",
+      "term": "NE Regional Road Safety Resource / TADU",
+      "abbr": "TADU",
+      "full_term": "North East Regional Road Safety Resource / Traffic and Accident Data Unit",
+      "aliases": [
+        "TADU",
+        "NE Regional Road Safety Resource",
+        "North East Regional Road Safety Resource",
+        "Traffic and Accident Data Unit"
+      ],
+      "type": "organisation",
+      "definition": "The North East regional road-safety data resource and Traffic and Accident Data Unit, providing road-collision and casualty data for the region.",
+      "source": "North East Regional Road Safety Resource / TADU",
+      "source_url": "",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "North East"
+      ]
+    },
+    {
+      "id": "who",
+      "term": "WHO",
+      "abbr": "WHO",
+      "full_term": "World Health Organization",
+      "aliases": [
+        "WHO",
+        "World Health Organization",
+        "World Health Organisation"
+      ],
+      "type": "organisation",
+      "definition": "The United Nations specialised agency for international public health.",
+      "source": "World Health Organization",
+      "source_url": "https://www.who.int/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [
+        "WHO"
+      ],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "lg-inform",
+      "term": "LG Inform",
+      "abbr": null,
+      "full_term": "LG Inform / LG Inform Plus",
+      "aliases": [
+        "LG Inform",
+        "LGInform",
+        "LG Inform Plus",
+        "LGInform Plus"
+      ],
+      "type": "substantive",
+      "definition": "The Local Government Association's free (LG Inform) and subscription (LG Inform Plus) data-benchmarking service, presenting local-authority performance and area data.",
+      "source": "LGA — LG Inform",
+      "source_url": "https://lginform.local.gov.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "yos-cms",
+      "term": "YOS Case Management System",
+      "abbr": null,
+      "full_term": "Youth Offending Service Case Management System",
+      "aliases": [
+        "YOS Case Management System",
+        "YOS Case Management"
+      ],
+      "type": "substantive",
+      "definition": "The local Youth Offending Service's case-management record of young people in the youth justice system.",
+      "source": "Local Youth Offending Service (Middlesbrough / Redcar & Cleveland)",
+      "source_url": "",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "alzheimers-association-usa",
+      "term": "Alzheimer's Association",
+      "abbr": null,
+      "full_term": "Alzheimer's Association (United States)",
+      "aliases": [
+        "Alzheimer's Association",
+        "Alzheimers Association"
+      ],
+      "type": "organisation",
+      "definition": "The United States non-profit for Alzheimer's care, support and research.",
+      "source": "Alzheimer's Association",
+      "source_url": "https://www.alz.org/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "lga",
+      "term": "LGA",
+      "abbr": "LGA",
+      "full_term": "Local Government Association",
+      "aliases": [
+        "LGA",
+        "Local Government Association"
+      ],
+      "type": "organisation",
+      "definition": "The national membership body for councils in England and Wales; publishes local-area data (LG Inform) and sector policy.",
+      "source": "Local Government Association",
+      "source_url": "https://www.local.gov.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "strategic-housing-market-assessment",
+      "term": "Strategic Housing Market Assessment",
+      "abbr": "SHMA",
+      "full_term": "Strategic Housing Market Assessment",
+      "aliases": [
+        "SHMA",
+        "Strategic Housing Market Assessment"
+      ],
+      "type": "substantive",
+      "definition": "A local evidence study of housing need and demand across a housing-market area, used to inform housing and planning policy and Local Plans.",
+      "source": "Strategic Housing Market Assessment",
+      "source_url": "",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "bma",
+      "term": "BMA",
+      "abbr": "BMA",
+      "full_term": "British Medical Association",
+      "aliases": [
+        "BMA",
+        "British Medical Association"
+      ],
+      "type": "organisation",
+      "definition": "The professional association and registered trade union for doctors in the UK.",
+      "source": "British Medical Association",
+      "source_url": "https://www.bma.org.uk/",
+      "org_ref": "Companies House GB-COH-00008848",
+      "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/00008848",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "institute-of-public-care",
+      "term": "Institute of Public Care",
+      "abbr": "IPC",
+      "full_term": "Institute of Public Care",
+      "aliases": [
+        "IPC",
+        "Institute of Public Care"
+      ],
+      "type": "organisation",
+      "definition": "A specialist health and social care research, consultancy and analysis unit based at Oxford Brookes University.",
+      "source": "Institute of Public Care, Oxford Brookes University",
+      "source_url": "https://ipc.brookes.ac.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "bapen",
+      "term": "BAPEN",
+      "abbr": "BAPEN",
+      "full_term": "British Association for Parenteral and Enteral Nutrition",
+      "aliases": [
+        "BAPEN",
+        "British Association for Parenteral and Enteral Nutrition"
+      ],
+      "type": "organisation",
+      "definition": "A multi-professional association and registered charity concerned with the recognition, prevention and treatment of malnutrition and with nutritional care.",
+      "source": "British Association for Parenteral and Enteral Nutrition (BAPEN)",
+      "source_url": "https://www.bapen.org.uk/",
+      "org_ref": "findthatcharity org ID GB-CHC-1186719",
+      "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1186719",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
+      ]
+    },
+    {
+      "id": "unemployment",
+      "term": "Unemployment",
+      "abbr": null,
+      "full_term": "Unemployment",
+      "aliases": [
+        "Unemployment"
+      ],
+      "type": "substantive",
+      "definition": "On the internationally standard International Labour Organization (ILO) measure — the survey measure the Office for National Statistics produces from the Labour Force Survey and Annual Population Survey — people aged 16 and over who are out of work, have actively sought work in the past four weeks, and are available to start within two weeks. It is a survey estimate, distinct from the benefits-based [[ONS Claimant Count]].",
+      "source": "ONS — A guide to labour market statistics",
+      "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/aguidetolabourmarketstatistics",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": "A survey estimate with wide margins for small areas that cannot identify individual non-claiming jobseekers, so local employment and skills delivery does not use it — work is driven by the [[ONS Claimant Count]] and by economic-inactivity rates.",
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "economically-inactive",
+      "term": "Economically Inactive",
+      "abbr": null,
+      "full_term": "Economic inactivity",
+      "aliases": [
+        "Economically Inactive",
+        "Economic inactivity",
+        "Economically inactive"
+      ],
+      "type": "substantive",
+      "definition": "In Office for National Statistics labour-market statistics, people aged 16 to 64 who are neither in employment nor unemployed — out of work and either not seeking work or not available to start — for example students, people looking after family or home, the long-term sick, and the retired.",
+      "source": "ONS — A guide to labour market statistics",
+      "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/aguidetolabourmarketstatistics",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": "The measure local employment and skills work targets in practice — the [[Local Skills Improvement Plan]] is charged with reducing it. Because a non-claiming jobseeker cannot be identified locally, out-of-work people absent from the [[ONS Claimant Count]] are in practice treated here rather than as unemployed, even though the survey-based [[Unemployment]] measure would formally class an active, available jobseeker as unemployed regardless of claiming.",
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "local-skills-improvement-plan",
+      "term": "Local Skills Improvement Plan",
+      "abbr": "LSIP",
+      "full_term": "Local Skills Improvement Plan",
+      "aliases": [
+        "LSIP",
+        "Local Skills Improvement Plan"
+      ],
+      "type": "statutory",
+      "definition": "A statutory, employer-led plan setting out the current and future skills and workforce needs of a local area to shape post-16 technical education and training, placed on a statutory footing by the Skills and Post-16 Education Act 2022.",
+      "source": "Skills and Post-16 Education Act 2022 (Part 1, Chapter 1)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2022/21/part/1/chapter/1",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "north-east-england-chamber-of-commerce",
+      "term": "North East England Chamber of Commerce",
+      "abbr": "NECC",
+      "full_term": "North East England Chamber of Commerce",
+      "aliases": [
+        "NECC",
+        "North East Chamber of Commerce",
+        "North East England Chamber of Commerce"
+      ],
+      "type": "organisation",
+      "definition": "The accredited chamber of commerce representing businesses across North East England.",
+      "source": "North East England Chamber of Commerce",
+      "source_url": "https://www.necc.co.uk/",
+      "org_ref": "Companies House GB-COH-02938084",
+      "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/02938084",
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "North East"
+      ]
+    },
+    {
+      "id": "free-school-meals",
+      "term": "Free school meals",
+      "abbr": "FSM",
+      "full_term": "Free school meals",
+      "aliases": [
+        "Free school meals",
+        "FSM",
+        "school dinners"
+      ],
+      "type": "statutory",
+      "definition": "Meals provided free at school. In England, pupils are eligible if their household receives Universal Credit (from September 2026, with no earnings threshold) or certain other qualifying benefits; all infant pupils (Reception to Year 2) in state-funded schools also receive free meals.",
+      "source": "GOV.UK — Apply for free school meals",
+      "source_url": "https://www.gov.uk/apply-free-school-meals",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "primary-care",
+      "term": "Primary care",
+      "abbr": null,
+      "full_term": "Primary care",
+      "aliases": [
+        "Primary care",
+        "Primary healthcare"
+      ],
+      "type": "substantive",
+      "definition": "The first level of NHS care, provided in the community rather than in hospital and usually a person's first point of contact for a health need — general practice, community pharmacy, dental and optometry (eye) services.",
+      "source": "National Health Service Act 2006 (primary care services — primary medical (Part 4), dental (Part 5), ophthalmic (Part 6) and pharmaceutical (Part 7) services)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2006/41/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "secondary-care",
+      "term": "Secondary care",
+      "abbr": null,
+      "full_term": "Secondary care",
+      "aliases": [
+        "Secondary care",
+        "Secondary healthcare"
+      ],
+      "type": "substantive",
+      "definition": "Specialist health care, usually delivered in or from a hospital and normally reached by referral from [[Primary care]]; it covers both planned (elective) treatment and emergency care.",
+      "source": "National Health Service Act 2006, s.3 (Integrated Care Board duty to arrange hospital and other health services), as amended by the Health and Care Act 2022",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2006/41/section/3",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "acute-care",
+      "term": "Acute care",
+      "abbr": null,
+      "full_term": "Acute care",
+      "aliases": [
+        "Acute care",
+        "Acute hospital care"
+      ],
+      "type": "substantive",
+      "definition": "Short-term treatment for a serious injury, a sudden or severe episode of illness, an urgent medical condition, or recovery from surgery — typically delivered in hospital.",
+      "source": "National Health Service Act 2006, s.25 (NHS trusts) — the framework for the acute (hospital) trusts that deliver acute care",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2006/41/section/25",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "ssmtrg",
+      "term": "SSMTRG",
+      "abbr": "SSMTRG",
+      "full_term": "Supplementary Substance Misuse Treatment and Recovery Grant",
+      "aliases": [
+        "SSMTRG",
+        "Supplementary Substance Misuse Treatment and Recovery Grant",
+        "Supplemental Substance Misuse Treatment and Recovery Grant",
+        "Public Health Supplementary Substance Misuse Treatment and Recovery Grant"
+      ],
+      "type": "statutory",
+      "definition": "A ring-fenced central-government grant to local authorities that supplements the drug and alcohol treatment element of the Public Health Grant, funding additional substance-misuse treatment and recovery capacity.",
+      "source": "Office for Health Improvement and Disparities / Department of Health and Social Care — Supplementary Substance Misuse Treatment and Recovery Grant determination",
+      "source_url": "",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "NHS & Public Health"
+      ]
+    },
+    {
+      "id": "registered-charity",
+      "term": "Registered Charity",
+      "abbr": null,
+      "full_term": "Registered Charity",
+      "aliases": [
+        "Registered Charity",
+        "Registered Charities",
+        "registered charity"
+      ],
+      "type": "legal-term",
+      "definition": "An organisation established for exclusively charitable purposes for the public benefit, entered on the register maintained by the Charity Commission for England & Wales under the Charities Act 2011 (registration is generally required above £5,000 income). It may take several legal forms — a Charitable Incorporated Organisation, a Charitable Company, a Charitable Trust or an Unincorporated Association.",
+      "source": "Charities Act 2011",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2011/25/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "charitable-incorporated-organisation",
+      "term": "Charitable Incorporated Organisation",
+      "abbr": "CIO",
+      "full_term": "Charitable Incorporated Organisation",
+      "aliases": [
+        "CIO",
+        "CIOs",
+        "Charitable Incorporated Organisation",
+        "Charitable Incorporated Organisations"
+      ],
+      "type": "legal-term",
+      "definition": "An incorporated legal form available only to charities (Charities Act 2011, Part 11), registered with the Charity Commission alone — not Companies House — giving trustees limited liability without company registration. Two constitutions exist: a Foundation (the trustees are the only voting members) and an Association (a wider voting membership).",
+      "source": "Charities Act 2011, Part 11",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2011/25/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "charitable-company",
+      "term": "Charitable Company",
+      "abbr": null,
+      "full_term": "Charitable Company",
+      "aliases": [
+        "Charitable Company",
+        "charitable company",
+        "charitable company limited by guarantee"
+      ],
+      "type": "legal-term",
+      "definition": "A charity incorporated as a company limited by guarantee (Companies Act 2006) that is also registered with the Charity Commission, so it is registered at both Companies House and the Commission. The older incorporated form, now often superseded by the Charitable Incorporated Organisation.",
+      "source": "Companies Act 2006; Charities Act 2011",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2006/46/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "community-interest-company",
+      "term": "Community Interest Company",
+      "abbr": "CIC",
+      "full_term": "Community Interest Company",
+      "aliases": [
+        "CIC",
+        "CICs",
+        "Community Interest Company",
+        "Community Interest Companies"
+      ],
+      "type": "legal-term",
+      "definition": "A limited company trading for community benefit rather than private profit, with a statutory asset lock, created by the Companies (Audit, Investigations and Community Enterprise) Act 2004 and regulated by the Office of the Regulator of Community Interest Companies. It is not a charity, and may be limited by guarantee or by shares.",
+      "source": "Companies (Audit, Investigations and Community Enterprise) Act 2004",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2004/27/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "registered-society",
+      "term": "Registered Society",
+      "abbr": null,
+      "full_term": "Registered Society",
+      "aliases": [
+        "Registered Society",
+        "Registered Societies",
+        "registered society",
+        "Industrial and Provident Society"
+      ],
+      "type": "legal-term",
+      "definition": "A society registered with the Financial Conduct Authority (FCA) under the Co-operative and Community Benefit Societies Act 2014, as either a Co-operative Society or a Community Benefit Society. Credit Unions, Friendly Societies and Working Men's Clubs are Registered Society forms with their own governing statutes. Formerly \"Industrial and Provident Societies\".",
+      "source": "Co-operative and Community Benefit Societies Act 2014",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/14/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "co-operative-society",
+      "term": "Co-operative Society",
+      "abbr": null,
+      "full_term": "Co-operative Society",
+      "aliases": [
+        "Co-operative Society",
+        "Cooperative Society",
+        "co-operative society",
+        "co-op"
+      ],
+      "type": "legal-term",
+      "definition": "A Registered Society run for the mutual benefit of its members, who use its services, under the Co-operative and Community Benefit Societies Act 2014. Any surplus is returned to members (for example as a dividend) rather than held for the wider community, and it carries no statutory asset lock by default.",
+      "source": "Co-operative and Community Benefit Societies Act 2014",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/14/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "community-benefit-society",
+      "term": "Community Benefit Society",
+      "abbr": null,
+      "full_term": "Community Benefit Society",
+      "aliases": [
+        "Community Benefit Society",
+        "bencom",
+        "community benefit society"
+      ],
+      "type": "legal-term",
+      "definition": "A Registered Society carrying on business for the benefit of the wider community rather than its own members, under the Co-operative and Community Benefit Societies Act 2014. It may adopt a statutory asset lock, permanently dedicating its assets to community purposes. Also known as a \"bencom\".",
+      "source": "Co-operative and Community Benefit Societies Act 2014",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/14/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "credit-union",
+      "term": "Credit Union",
+      "abbr": null,
+      "full_term": "Credit Union",
+      "aliases": [
+        "Credit Union",
+        "Credit Unions",
+        "credit union"
+      ],
+      "type": "legal-term",
+      "definition": "A member-owned financial Co-operative providing savings and affordable loans to members who share a defined common bond, registered under the Credit Unions Act 1979 and regulated by the Financial Conduct Authority (FCA) and the Prudential Regulation Authority (PRA).",
+      "source": "Credit Unions Act 1979",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1979/34/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "friendly-society",
+      "term": "Friendly Society",
+      "abbr": null,
+      "full_term": "Friendly Society",
+      "aliases": [
+        "Friendly Society",
+        "Friendly Societies",
+        "friendly society"
+      ],
+      "type": "legal-term",
+      "definition": "A mutual association providing its members with financial protection such as insurance, savings or benefits during sickness, retirement or bereavement. Newer societies incorporate under the Friendly Societies Act 1992; older registered societies fall under the Friendly Societies Act 1974.",
+      "source": "Friendly Societies Act 1992; Friendly Societies Act 1974",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1992/40/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "working-mens-club",
+      "term": "Working Men's Club",
+      "abbr": null,
+      "full_term": "Working Men's Club",
+      "aliases": [
+        "Working Men's Club",
+        "Working Men's Clubs",
+        "working men's club"
+      ],
+      "type": "legal-term",
+      "definition": "A members' social club, historically for working people, typically registered as a Registered Society under the Co-operative and Community Benefit Societies Act 2014; many are affiliated to the Working Men's Club and Institute Union.",
+      "source": "Co-operative and Community Benefit Societies Act 2014",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/14/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "community-amateur-sports-club",
+      "term": "Community Amateur Sports Club",
+      "abbr": "CASC",
+      "full_term": "Community Amateur Sports Club",
+      "aliases": [
+        "CASC",
+        "CASCs",
+        "Community Amateur Sports Club",
+        "Community Amateur Sports Clubs"
+      ],
+      "type": "legal-term",
+      "definition": "An amateur sports club registered with His Majesty's Revenue & Customs (HMRC) under the Corporation Tax Act 2010 (Part 13, Chapter 9), giving it charity-like tax reliefs. It is a tax status, not a charity — the two are mutually exclusive.",
+      "source": "Corporation Tax Act 2010, Part 13, Chapter 9",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2010/4/contents",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "based-in",
+      "term": "Based-in",
+      "abbr": null,
+      "full_term": "Based-in",
+      "aliases": [
+        "Based-in",
+        "based-in",
+        "based in"
+      ],
+      "type": "method",
+      "definition": "Redcar & Cleveland Voluntary Development Agency's headline way of counting the sector: an organisation is counted in the borough where its registered office or headquarters sits, as distinct from the wider \"operating in\" or area-of-benefit count (organisations based elsewhere that work in the borough), which is kept as a secondary reach measure.",
+      "source": "RCVDA, State of the Sector methodology",
+      "source_url": "https://github.com/rcvda/tees-valley-vcse-sector",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "uk-business-counts-turnover-bands",
+      "term": "UK Business Counts Turnover Bands",
+      "abbr": null,
+      "full_term": "UK Business Counts Turnover Bands",
+      "aliases": [
+        "UK Business Counts Turnover Bands",
+        "UK Business Counts",
+        "turnover bands",
+        "ONS turnover bands"
+      ],
+      "type": "method",
+      "definition": "The turnover size bands (£0–£49k to £50m and over) in the Office for National Statistics (ONS) UK Business Counts dataset (Nomis table NM_199_1), used to set the charity income distribution against the wider local business base. Counts are of enterprises registered for Value Added Tax (VAT) and/or Pay As You Earn (PAYE), rounded to the nearest 5.",
+      "source": "Office for National Statistics, UK Business Counts (Nomis NM_199_1)",
+      "source_url": "https://www.nomisweb.co.uk/datasets/idbrent",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "active-organisation",
+      "term": "Active Organisation",
+      "abbr": null,
+      "full_term": "Active Organisation",
+      "aliases": [
+        "Active Organisation",
+        "active organisation",
+        "active"
+      ],
+      "type": "method",
+      "definition": "An organisation currently on its register — not removed, dissolved or struck off. The dashboard's headline figures describe the active sector.",
+      "source": "RCVDA, State of the Sector methodology",
+      "source_url": "https://github.com/rcvda/tees-valley-vcse-sector",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "gross-value-added",
+      "term": "Gross Value Added",
+      "abbr": "GVA",
+      "full_term": "Gross Value Added",
+      "aliases": [
+        "GVA",
+        "Gross Value Added",
+        "gross value added"
+      ],
+      "type": "method",
+      "definition": "A measure of the value an area's economy generates, published by the Office for National Statistics (balanced, current prices). The dashboard sets the active Registered Charities' total reported income against it as a scale comparison — income is turnover, not value added, so this shows relative scale, not the sector's share of the economy.",
+      "source": "Office for National Statistics",
+      "source_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "sector-turnover",
+      "term": "Sector Turnover",
+      "abbr": null,
+      "full_term": "Sector Turnover",
+      "aliases": [
+        "Sector Turnover",
+        "sector turnover"
+      ],
+      "type": "method",
+      "definition": "The total latest-year income of the active organisations that report one; many small groups report none, so it understates the sector's full activity.",
+      "source": "RCVDA, State of the Sector methodology",
+      "source_url": "https://github.com/rcvda/tees-valley-vcse-sector",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "navca-model",
+      "term": "NAVCA Model",
+      "abbr": null,
+      "full_term": "NAVCA Model",
+      "aliases": [
+        "NAVCA Model",
+        "NAVCA model",
+        "NAVCA 26% model"
+      ],
+      "type": "method",
+      "definition": "A national estimate, from the National Association for Voluntary and Community Action (NAVCA), that Registered Charities make up about 26% of the whole Voluntary, Community, Faith and Social Enterprise (VCFSE) sector — used to project the unregistered community groups that no register captures.",
+      "source": "National Association for Voluntary and Community Action (NAVCA)",
+      "source_url": "https://navca.org.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
     {
       "id": "neet",
       "term": "NEET",
@@ -12,9 +4728,21 @@
       "aliases": [
         "NEET"
       ],
+      "type": "substantive",
       "definition": "A young person not in education, employment or training. The headline Tees Valley measure is the Department for Education’s estimate for academic-age 16 and 17 year olds, compiled from local-authority tracking under the Education and Skills Act 2008; because some activity is unrecorded, it is usually reported with “not known” as NEET or not known.",
       "source": "DfE — Participation in education, training and NEET age 16 to 17 by local authority",
-      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority"
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     },
     {
       "id": "activity-not-known",
@@ -26,9 +4754,24 @@
         "not known",
         "NK"
       ],
+      "type": "substantive",
       "definition": "16 and 17 year olds whose current activity is not known to the local authority. Authorities vary in how well they track this group, so “not known” proportions can affect the estimated proportion who are NEET; the Department for Education reports the two together as NEET or not known.",
       "source": "DfE — Participation in education, training and NEET age 16 to 17 by local authority",
-      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority"
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [
+        "not known",
+        "NK"
+      ],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     },
     {
       "id": "fsm-ever",
@@ -40,48 +4783,98 @@
         "FSM6",
         "free school meals"
       ],
+      "type": "substantive",
       "definition": "Pupils known to have been eligible for free school meals at any time during the previous six years (including those currently eligible) — the standard broad measure of disadvantage in school data, wider than current free-school-meals eligibility.",
       "source": "DfE — Schools, pupils and their characteristics",
-      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics"
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [
+        "free school meals"
+      ],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     },
     {
       "id": "persistent-absence",
       "term": "Persistent absence",
-      "abbr": "PA",
+      "abbr": null,
       "full_term": "Persistent absence",
       "aliases": [
         "Persistent absence"
       ],
+      "type": "substantive",
       "definition": "A pupil enrolment whose overall absence equates to 10% or more of their possible sessions (one session is half a day). The Department for Education monitors absence with three measures — overall, persistent and severe.",
       "source": "DfE — Pupil absence in schools in England",
-      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england"
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     },
     {
       "id": "sustained-destination",
       "term": "Sustained destination",
-      "abbr": "",
+      "abbr": null,
       "full_term": "Sustained destination (KS4)",
       "aliases": [
         "Sustained destination",
         "KS4 destinations",
         "KS4 destination measures"
       ],
+      "type": "substantive",
       "definition": "A pupil counted as having a destination where they had at least six months’ recorded activity in education, an apprenticeship or employment in the year after completing key stage 4; the key stage 4 destination measures report these.",
       "source": "DfE — Key stage 4 destination measures",
-      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/key-stage-4-destination-measures"
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/key-stage-4-destination-measures",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     },
     {
       "id": "participation-education-training",
       "term": "Participation",
-      "abbr": "",
+      "abbr": null,
       "full_term": "Participation in education and training",
       "aliases": [
         "Participation",
         "participation in education"
       ],
+      "type": "substantive",
       "definition": "Being in education or training after 16 — the counterpart to the NEET measure. Under the Education and Skills Act 2008, 16 and 17 year olds in England are under a duty to participate in education or training.",
       "source": "DfE — Participation in education, training and NEET age 16 to 17 by local authority",
-      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority"
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": false,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     },
     {
       "id": "key-stage-4",
@@ -92,22 +4885,224 @@
         "Key stage 4",
         "KS4"
       ],
+      "type": "substantive",
       "definition": "The final phase of secondary education in England — years 10 and 11, typically ages 14 to 16 — ending with General Certificate of Secondary Education (GCSE) examinations.",
       "source": "gov.uk — The national curriculum",
-      "source_url": "https://www.gov.uk/national-curriculum"
+      "source_url": "https://www.gov.uk/national-curriculum",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     },
     {
-      "id": "ons-claimant-count",
-      "term": "ONS Claimant Count",
-      "abbr": "",
-      "full_term": "Claimant Count (ONS)",
+      "id": "suspension",
+      "term": "Suspension",
+      "abbr": null,
+      "full_term": "Suspension",
       "aliases": [
-        "ONS Claimant Count",
-        "Claimant Count"
+        "suspension",
+        "suspensions",
+        "fixed-period exclusion",
+        "fixed term exclusion"
       ],
-      "definition": "The Office for National Statistics and Department for Work and Pensions monthly count of people claiming unemployment-related benefits.",
-      "source": "ONS — Claimant Count",
-      "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment"
+      "type": "statutory",
+      "definition": "The removal of a pupil from school for a fixed number of school days, after which the pupil returns; the measure legislation calls a fixed-period exclusion.",
+      "source": "Education Act 2002, s.51A; DfE statutory guidance, Suspension and permanent exclusion",
+      "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "permanent-exclusion",
+      "term": "Permanent exclusion",
+      "abbr": null,
+      "full_term": "Permanent exclusion",
+      "aliases": [
+        "permanent exclusion",
+        "permanently excluded",
+        "expulsion"
+      ],
+      "type": "statutory",
+      "definition": "The removal of a pupil from a school on a permanent basis, so the pupil may not return; the most serious disciplinary sanction, decided by the headteacher.",
+      "source": "Education Act 2002, s.51A; DfE statutory guidance, Suspension and permanent exclusion",
+      "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "suspension-rate",
+      "term": "Suspension rate",
+      "abbr": null,
+      "full_term": "Suspension rate",
+      "aliases": [
+        "suspension rate"
+      ],
+      "type": "substantive",
+      "definition": "A Department for Education measure: the number of suspensions in a period expressed as a percentage of the number of pupil enrolments. Because a pupil can be suspended more than once, the rate can exceed the share of pupils.",
+      "source": "DfE, Pupil exclusion statistics methodology",
+      "source_url": "https://explore-education-statistics.service.gov.uk/methodology/pupil-exclusion-statistics-methodology",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "one-plus-suspension-rate",
+      "term": "One or more suspension rate",
+      "abbr": null,
+      "full_term": "One or more suspension rate",
+      "aliases": [
+        "one or more suspension rate",
+        "one plus suspension rate",
+        "pupils suspended at least once"
+      ],
+      "type": "substantive",
+      "definition": "A Department for Education measure: the percentage of pupil enrolments that received one or more suspensions in the period. It counts the pupils affected, not the number of suspensions.",
+      "source": "DfE, Pupil exclusion statistics methodology",
+      "source_url": "https://explore-education-statistics.service.gov.uk/methodology/pupil-exclusion-statistics-methodology",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": "One-plus suspension rate",
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "persistent-disruptive-behaviour",
+      "term": "Persistent disruptive behaviour",
+      "abbr": null,
+      "full_term": "Persistent disruptive behaviour",
+      "aliases": [
+        "persistent disruptive behaviour"
+      ],
+      "type": "substantive",
+      "definition": "A recorded reason for suspension or permanent exclusion: behaviour that persistently and seriously disrupts teaching, learning, or the orderly running of the school. It is the most commonly recorded reason for suspension.",
+      "source": "DfE statutory guidance, Suspension and permanent exclusion",
+      "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "special-educational-needs",
+      "term": "Special educational needs",
+      "abbr": "SEN",
+      "full_term": "Special educational needs",
+      "aliases": [
+        "special educational needs",
+        "SEN"
+      ],
+      "type": "statutory",
+      "definition": "A child or young person has special educational needs if they have a learning difficulty or disability that calls for special educational provision to be made for them.",
+      "source": "Children and Families Act 2014, s.20",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/6/section/20",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "ehc-plan",
+      "term": "Education, Health and Care plan",
+      "abbr": "EHC plan",
+      "full_term": "Education, Health and Care plan",
+      "aliases": [
+        "Education, Health and Care plan",
+        "EHC plan",
+        "EHCP",
+        "EHC plans"
+      ],
+      "type": "statutory",
+      "definition": "A legal document, maintained by a local authority, that sets out a child or young person's special educational, health and social care needs and the provision required to meet them.",
+      "source": "Children and Families Act 2014, s.37",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/6/section/37",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "sen-support",
+      "term": "SEN support",
+      "abbr": null,
+      "full_term": "SEN support",
+      "aliases": [
+        "SEN support"
+      ],
+      "type": "substantive",
+      "definition": "Special educational provision made by a mainstream school for a pupil with special educational needs who does not have an Education, Health and Care plan.",
+      "source": "DfE and DoH, Special educational needs and disability code of practice: 0 to 25 years",
+      "source_url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     }
   ]
 }
