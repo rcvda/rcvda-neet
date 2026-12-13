@@ -3,7 +3,7 @@ Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
 Stable tag: 0.1.1
-License: GPLv2 or later
+License: MIT
 
 A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
 

@@ -4,7 +4,7 @@
  * Description:       Living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities, via the [rcvda_neet] shortcode. KPI tiles, hand-built SVG charts (NEET+NK rate, trend, by age, by sex, risk, claimant rate and count, KS4 destinations, disadvantage, absence) and a GSS-keyed choropleth of need with the provider provision overlay and a need-vs-provision table — read live from the public open-data repo over the jsDelivr CDN, with automatic fallback to a bundled copy. Data lives in rcvda/tees-valley-neet.
  * Version:           0.1.4
  * Author:            RCVDA
- * License:           GPL-2.0-or-later
+ * License:           MIT
  * Text Domain:       rcvda-neet
  * Update URI:        https://github.com/rcvda/rcvda-neet
  * Primary Branch:    main
