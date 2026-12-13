@@ -2,18 +2,18 @@
 /**
  * Plugin Name:       RCVDA NEET & Re-engagement
  * Description:       Living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities, via the [rcvda_neet] shortcode. KPI tiles, hand-built SVG charts (NEET+NK rate, trend, by age, by sex, risk, claimant rate and count, KS4 destinations, disadvantage, absence) and a GSS-keyed choropleth of need with the provider provision overlay and a need-vs-provision table — read live from the public open-data repo over the jsDelivr CDN, with automatic fallback to a bundled copy. Data lives in rcvda/tees-valley-neet.
- * Version:           0.1.6
+ * Version:           0.1.7
  * Author:            RCVDA
  * License:           MIT
  * Text Domain:       rcvda-neet
- * Update URI:        https://github.com/rcvda/rcvda-neet
+ * GitHub Plugin URI: rcvda/rcvda-neet
  * Primary Branch:    main
  * Release Asset:     true
  */
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'RCVDA_NEET_VER', '0.1.6' );
+define( 'RCVDA_NEET_VER', '0.1.7' );
 define( 'RCVDA_NEET_URL', plugin_dir_url( __FILE__ ) );
 define( 'RCVDA_NEET_DIR', plugin_dir_path( __FILE__ ) );
 
