@@ -50,4 +50,4 @@ page restricted to the NEET Task Force; the plugin itself is generic.
 
 ## Licence
 
-Code: GPL-2.0-or-later. Data: see `rcvda/tees-valley-neet`; underlying DfE/ONS data under OGL v3.0.
+Code: MIT. Data: see `rcvda/tees-valley-neet`; underlying DfE/ONS data under OGL v3.0.

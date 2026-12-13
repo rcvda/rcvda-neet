@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RCVDA NEET & Re-engagement - WordPress dashboard plugin"
+abstract: "A WordPress plugin rendering RCVDA's NEET & re-engagement dashboard for the five Tees Valley local authorities via the [rcvda_neet] shortcode (KPI tiles, inline-SVG charts, a GSS-keyed need choropleth with re-engagement provision overlay, and a need-vs-provision table), reading its figures live from the rcvda/tees-valley-neet open-data repo."
+type: software
+authors:
+  - family-names: "Neal"
+    given-names: "Peter"
+    orcid: "https://orcid.org/0009-0005-8101-5785"
+    affiliation: "Redcar and Cleveland Voluntary Development Agency (RCVDA)"
+repository-code: "https://github.com/rcvda/rcvda-neet"
+license: MIT
+keywords:
+  - "NEET"
+  - "re-engagement"
+  - "Tees Valley"
+  - "WordPress"
+  - "dashboard"

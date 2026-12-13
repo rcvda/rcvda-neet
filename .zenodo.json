@@ -1,0 +1,12 @@
+{
+  "title": "RCVDA NEET & Re-engagement — WordPress dashboard plugin",
+  "description": "A WordPress plugin that renders RCVDA's NEET & re-engagement dashboard for the five Tees Valley local authorities via the [rcvda_neet] shortcode — KPI tiles, inline-SVG charts, a GSS-keyed need choropleth with a re-engagement provision overlay, and a need-vs-provision table — reading its figures live from the rcvda/tees-valley-neet open-data repo. Built for the Building Our Futures site and the NEET Task Force. Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    { "name": "Neal, Peter", "orcid": "0009-0005-8101-5785", "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)" }
+  ],
+  "keywords": ["NEET", "re-engagement", "Tees Valley", "WordPress", "dashboard", "youth unemployment"],
+  "communities": [ { "identifier": "rcvda" } ]
+}
