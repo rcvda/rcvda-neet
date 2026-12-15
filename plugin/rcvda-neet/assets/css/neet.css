@@ -92,4 +92,9 @@ html[data-theme="dark"] .ntip{background:#e8eef6;color:#0a1322;border-color:rgba
 .rcvda-neet .covtbl td:first-child,.rcvda-neet .covtbl th:first-child{text-align:left}
 .rcvda-neet .covtbl .bn{display:flex;align-items:center;gap:8px;font-weight:600}
 .rcvda-neet .covtbl .bn i{width:10px;height:14px;border-radius:3px}
+.rcvda-neet .covtbl tfoot td{border-top:2px solid #2A3B72;border-bottom:0;font-weight:700;padding-top:9px}
+html[data-theme="dark"] .rcvda-neet .covtbl tfoot td{border-top-color:#5A6BA8}
+.rcvda-neet .covtbl .tvq{font-weight:400;color:var(--n-muted);font-size:11px}
+.rcvda-neet .borkey .borchip.tv.is-active{background:#2A3B72;color:#fff;border-color:#2A3B72}
+html[data-theme="dark"] .rcvda-neet .borkey .borchip.tv.is-active{background:#5A6BA8;color:#10192b;border-color:#5A6BA8}
 .rcvda-neet .loading{color:var(--n-muted);font-size:13px;padding:20px}

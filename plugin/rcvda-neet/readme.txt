@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.1
+Stable tag: 0.1.8
 License: MIT
 
 A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
@@ -31,6 +31,8 @@ sequential on a fixed light map plate. No external JavaScript libraries are used
 
 == Changelog ==
 
+= 0.1.8 =
+Tees Valley whole-area figures across the comparison charts and the need-vs-provision table (navy, per DESIGN.md): a population-weighted rate on the NEET and claimant rate bars and the age/sex breakdowns, an average line on the youth claimant trend, and a total row on the provision table. The borough key's "all" chip is now "Tees Valley". Every percentage now carries its published numerator and denominator ("7.1% / 368 of 5,177 young people"), read from the data payload per the WEB-PLATFORM.md dashboard display rule — the Tees Valley figures are true sum-of-numerators over sum-of-denominators, no longer derived in the browser. Chart titles gain Current/Historic framing; the footer notes each source's refresh cadence. (Schools panels unchanged pending their source rebind.)
 = 0.1.4 =
 Section bands with icons; the borough key now filters the whole dashboard by authority; clickable legend toggles; a glossary panel and a data-source/licence footer; charts reflow on resize.
 

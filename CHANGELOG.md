@@ -1,5 +1,10 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 0.1.8
+- Tees Valley whole-area figures across the comparison charts + provision table (navy): population-weighted rate on the NEET/claimant rate bars and age/sex clusters; an average line on the youth claimant trend; a total row on the need-vs-provision table.
+- Borough key "all" chip relabelled **Tees Valley**; "Stockton" shortened on axes.
+- **Every percentage now carries its published numerator and denominator** (KPIs, tooltips, map, table) per the WEB-PLATFORM.md display rule; denominators (age/sex cohorts, NEET back-series, 18-24 & 16-24 population) added to the data repo; Tees Valley figures are Σnum/Σden, back-out removed.
+- Chart titles carry **Current / Historic** framing; footer notes each source's refresh cadence. Schools panels unchanged pending source rebind.
 ## 0.1.4
 - Section headers now carry an icon + rule (house band style).
 - Borough key doubles as an **authority filter**: click a borough to focus every panel on it (others dim); "All five" clears.

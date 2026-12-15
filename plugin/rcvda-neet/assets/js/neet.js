@@ -34,7 +34,18 @@ function dimB(host,code){var s=selOf(host);return(s&&code!==s)?0.18:1;}
 function cvar(n,fb){var v="";try{v=getComputedStyle(document.documentElement).getPropertyValue(n).trim();}catch(e){}return v||fb;}
 function dark(){var t=document.documentElement.getAttribute("data-theme");if(t)return t==="dark";return !!(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches);}
 function laCol(c){return dark()?LA_HEX_D[c]:cvar(LA_TOKEN[c],LA_HEX[c]);}
+function tvCol(){return dark()?"#5A6BA8":"#2A3B72";} /* Tees Valley whole-area / combined total — DESIGN.md navy; never a single borough */
 function af(i){return (dark()?AF_D:AF_L)[i];}
+/* ---- Tees Valley whole-area aggregates: Σnumerator / Σdenominator from the PUBLISHED counts in the data
+   payload (never derived in the browser by multiplying a rounded rate back out) ---- */
+function tvSum(obj){return BOR.reduce(function(s,b){return s+(+obj[b]||0);},0);}
+function tvSumK(obj,k){return BOR.reduce(function(s,b){return s+(+(obj[b]||[])[k]||0);},0);}
+function tvRateCohort(numObj,denObj){var c=tvSum(numObj),d=tvSum(denObj);return d?Math.round(c/d*1000)/10:null;}
+function tvRateK(numObj,denObj,k){var c=tvSumK(numObj,k),d=tvSumK(denObj,k);return d?Math.round(c/d*1000)/10:null;}
+function tvYearSum(series){return series.yr.map(function(_,i){return BOR.reduce(function(s,b){return s+(+(series[b]||[])[i]||0);},0);});}
+function tvYearAvg(series){return tvYearSum(series).map(function(v){return Math.round(v/BOR.length);});}
+/* house display rule (WEB-PLATFORM.md): every percentage carries its numerator and denominator */
+function pctTip(r,n,dn,unit,avg){var head=r+(avg?"% average":"%");if(n==null)return head;return head+" · "+commas(n)+(dn!=null?" of "+commas(dn):"")+(unit?" "+unit:"");}
 function uiC(host){var cs=getComputedStyle(host);return{ink:cs.getPropertyValue("--n-ink").trim()||"#0e1f40",muted:cs.getPropertyValue("--n-muted").trim()||"#5a6b86",line:cs.getPropertyValue("--n-line").trim()||"#d9e0ea",mapbg:cs.getPropertyValue("--n-map-bg").trim()||"#e4e9ef"};}
 function el(tag,at){var e=document.createElementNS(NS,tag);if(at)for(var k in at)e.setAttribute(k,at[k]);return e;}
 function commas(n){return n==null?"—":Number(n).toLocaleString();}
@@ -55,43 +66,54 @@ function ticks(lo,hi,n){var out=[],step=(hi-lo)/n;for(var i=0;i<=n;i++)out.push(
 
 /* ====== CHARTS ====== (viewBox-scaled; width:100% via CSS) */
 var VBW=360, VBH=232, PADL=34, PADR=12, PADT=12, PADB=34;
-function axes(svg,host,lo,hi,fmt,cats){
+function axes(svg,host,lo,hi,fmt,cats,tvLast){
   var c=uiC(host),pw=VBW-PADL-PADR,ph=VBH-PADT-PADB;
   ticks(lo,hi,4).forEach(function(tv){
     var y=PADT+ph-(tv-lo)/(hi-lo)*ph;
     svg.appendChild(el("line",{x1:PADL,y1:y,x2:VBW-PADR,y2:y,stroke:c.line,"stroke-width":1}));
     var tx=el("text",{x:PADL-5,y:y+3.5,"text-anchor":"end",fill:c.muted,"font-size":9});tx.textContent=fmt(tv);svg.appendChild(tx);
   });
-  if(cats)cats.forEach(function(lab,i){var x=PADL+(i+0.5)/cats.length*pw;var tx=el("text",{x:x,y:VBH-PADB+13,"text-anchor":"middle",fill:c.muted,"font-size":9});tx.textContent=lab;svg.appendChild(tx);});
+  if(cats)cats.forEach(function(lab,i){var isTV=tvLast&&i===cats.length-1;var x=PADL+(i+0.5)/cats.length*pw;var tx=el("text",{x:x,y:VBH-PADB+13,"text-anchor":"middle",fill:isTV?tvCol():c.muted,"font-size":9,"font-weight":isTV?"700":"400"});tx.textContent=lab;svg.appendChild(tx);});
   return{pw:pw,ph:ph,x0:PADL,y0:PADT+ph,yFor:function(v){return PADT+ph-(v-lo)/(hi-lo)*ph;}};
 }
 function newSvg(host){var s=el("svg",{viewBox:"0 0 "+VBW+" "+VBH,class:"chart",role:"img"});host.innerHTML="";host.appendChild(s);return s;}
 
-function barChart(host,o){ /* o:{values[],counts?,ref?{label,val},unit,colorBy} */
-  var s=newSvg(host),hi=niceMax(Math.max.apply(null,o.values.concat(o.ref?[o.ref.val]:[]))),A=axes(s,host,0,hi,function(v){return (Math.round(v*10)/10)+(o.pct?"%":"");},BOR.map(function(b){return NM[b].split(" ")[0];}));
-  var bw=A.pw/BOR.length*0.6;
-  BOR.forEach(function(b,i){
-    var v=o.values[i],x=A.x0+(i+0.5)/BOR.length*A.pw-bw/2,y=A.yFor(v),h=A.y0-y;
-    var r=el("rect",{x:x,y:y,width:bw,height:Math.max(0,h),rx:3,fill:laCol(b),"fill-opacity":dimB(host,b)});
-    var cnt=o.counts?(" · "+commas(o.counts[i])+" "+(o.unit||"")):"";
-    hoverable(r,host,"<b>"+NM[b]+"</b>: "+v+(o.pct?"%":"")+cnt);
+function barChart(host,o){ /* o:{values[],counts?,ref?{label,val},unit,pct,total?:{value,count,label}} */
+  var items=BOR.map(function(b,i){return{code:b,name:NM[b],short:NM[b].split(/[\s-]/)[0],col:laCol(b),v:o.values[i],cnt:o.counts?o.counts[i]:null,dn:o.dens?o.dens[i]:null,tv:false};});
+  var hasTV=!!(o.total&&o.total.value!=null);
+  if(hasTV)items.push({code:"__TV",name:o.total.label||"Tees Valley",short:"Tees Valley",col:tvCol(),v:o.total.value,cnt:(o.total.count!=null?o.total.count:null),dn:(o.total.den!=null?o.total.den:null),tv:true});
+  var s=newSvg(host),hi=niceMax(Math.max.apply(null,items.map(function(it){return it.v;}).concat(o.ref?[o.ref.val]:[]))),A=axes(s,host,0,hi,function(v){return (Math.round(v*10)/10)+(o.pct?"%":"");},items.map(function(it){return it.short;}),hasTV);
+  var bw=A.pw/items.length*0.6;
+  if(hasTV){var c0=uiC(host),dx=A.x0+(BOR.length)/items.length*A.pw;s.appendChild(el("line",{x1:dx,y1:PADT,x2:dx,y2:A.y0,stroke:c0.line,"stroke-width":1,"stroke-dasharray":"2 3"}));}
+  items.forEach(function(it,i){
+    var v=it.v,x=A.x0+(i+0.5)/items.length*A.pw-bw/2,y=A.yFor(v),h=A.y0-y;
+    var r=el("rect",{x:x,y:y,width:bw,height:Math.max(0,h),rx:3,fill:it.col,"fill-opacity":it.tv?1:dimB(host,it.code)});
+    hoverable(r,host,"<b>"+it.name+"</b>: "+pctTip(v,it.cnt,it.dn,o.unit,it.tv));
     s.appendChild(r);
   });
   if(o.ref){var c=uiC(host),yr=A.yFor(o.ref.val);s.appendChild(el("line",{x1:A.x0,y1:yr,x2:VBW-PADR,y2:yr,stroke:c.muted,"stroke-width":1.4,"stroke-dasharray":"5 4"}));
     var tx=el("text",{x:VBW-PADR,y:yr-3,"text-anchor":"end",fill:c.muted,"font-size":9});tx.textContent=o.ref.label;s.appendChild(tx);}
 }
-function groupedBar(host,o){ /* o:{groups:[{label,color,values,counts}], pct, unit, sel} */
-  var hid=hidOf(host),vis=o.groups.filter(function(g){return !hid[g.label];});
-  var all=[];(vis.length?vis:o.groups).forEach(function(g){all=all.concat(g.values);});
-  var s=newSvg(host),hi=niceMax(Math.max.apply(null,all)),A=axes(s,host,0,hi,function(v){return (Math.round(v*10)/10)+(o.pct?"%":"");},BOR.map(function(b){return NM[b].split(" ")[0];}));
-  var gw=A.pw/BOR.length*0.64,bw=gw/(vis.length||1);
-  BOR.forEach(function(b,i){
-    var gx=A.x0+(i+0.5)/BOR.length*A.pw-gw/2;
+function groupedBar(host,o){ /* o:{groups:[{label,color,values,counts}], pct, unit, total?:{values,counts}} */
+  var hid=hidOf(host),visIdx=[];o.groups.forEach(function(g,gi){if(!hid[g.label])visIdx.push(gi);});
+  var vis=visIdx.map(function(gi){return o.groups[gi];});
+  var hasTV=!!(o.total&&o.total.values);
+  var cats=BOR.map(function(b){return{code:b,short:NM[b].split(/[\s-]/)[0],tv:false};});
+  if(hasTV)cats.push({code:"__TV",short:"Tees Valley",tv:true});
+  var all=[];(vis.length?vis:o.groups).forEach(function(g){all=all.concat(g.values);});if(hasTV)all=all.concat(o.total.values);
+  var s=newSvg(host),hi=niceMax(Math.max.apply(null,all)),A=axes(s,host,0,hi,function(v){return (Math.round(v*10)/10)+(o.pct?"%":"");},cats.map(function(ct){return ct.short;}),hasTV);
+  var gw=A.pw/cats.length*0.64,bw=gw/(vis.length||1);
+  if(hasTV){var c0=uiC(host),dx=A.x0+(BOR.length)/cats.length*A.pw;s.appendChild(el("line",{x1:dx,y1:PADT,x2:dx,y2:A.y0,stroke:c0.line,"stroke-width":1,"stroke-dasharray":"2 3"}));}
+  cats.forEach(function(ct,i){
+    var gx=A.x0+(i+0.5)/cats.length*A.pw-gw/2,bi=ct.tv?-1:BOR.indexOf(ct.code);
     vis.forEach(function(g,j){
-      var v=g.values[i],x=gx+j*bw,y=A.yFor(v),h=A.y0-y;
-      var r=el("rect",{x:x,y:y,width:bw-1,height:Math.max(0,h),rx:2,fill:g.color,"fill-opacity":dimB(host,b)});
-      var cnt=g.counts?(" · "+commas(g.counts[i])+" "+(o.unit||"")):"";
-      hoverable(r,host,"<b>"+NM[b]+" — "+g.label+"</b>: "+v+(o.pct?"%":"")+cnt);
+      var gi=visIdx[j];
+      var v=ct.tv?o.total.values[gi]:g.values[bi];
+      var cntv=ct.tv?(o.total.counts?o.total.counts[gi]:null):(g.counts?g.counts[bi]:null);
+      var denv=ct.tv?(o.total.dens?o.total.dens[gi]:null):(g.dens?g.dens[bi]:null);
+      var x=gx+j*bw,y=A.yFor(v),h=A.y0-y;
+      var r=el("rect",{x:x,y:y,width:bw-1,height:Math.max(0,h),rx:2,fill:g.color,"fill-opacity":ct.tv?1:dimB(host,ct.code)});
+      hoverable(r,host,"<b>"+(ct.tv?"Tees Valley":NM[ct.code])+" — "+g.label+"</b>: "+pctTip(v,cntv,denv,o.unit,ct.tv));
       s.appendChild(r);
     });
   });
@@ -107,8 +129,10 @@ function lineChart(host,o){ /* o:{labels, series:[{label,color,values,dash}], pc
   vis.forEach(function(se){
     var _s=selOf(host),op=(_s&&_bn[se.label]&&se.label!==NM[_s])?0.16:1;
     var d="";se.values.forEach(function(v,i){if(v==null)return;var x=A.x0+(i/(o.labels.length-1))*A.pw,y=A.yFor(v);d+=(d?"L":"M")+x.toFixed(1)+" "+y.toFixed(1);});
-    s.appendChild(el("path",{d:d,fill:"none",stroke:se.color,"stroke-width":se.dash?1.4:2,"stroke-dasharray":se.dash||"","stroke-linejoin":"round","stroke-opacity":op}));
-    if(!se.dash)se.values.forEach(function(v,i){if(v==null)return;var x=A.x0+(i/(o.labels.length-1))*A.pw,y=A.yFor(v);var ci=el("circle",{cx:x,cy:y,r:2.6,fill:se.color,"fill-opacity":op});hoverable(ci,host,"<b>"+se.label+"</b> "+o.labels[i]+": "+v+(o.pct?"%":""));s.appendChild(ci);});
+    s.appendChild(el("path",{d:d,fill:"none",stroke:se.color,"stroke-width":se.dash?1.4:(se.wide?2.8:2),"stroke-dasharray":se.dash||"","stroke-linejoin":"round","stroke-opacity":op}));
+    if(!se.dash)se.values.forEach(function(v,i){if(v==null)return;var x=A.x0+(i/(o.labels.length-1))*A.pw,y=A.yFor(v);var ci=el("circle",{cx:x,cy:y,r:2.6,fill:se.color,"fill-opacity":op});
+      var body=se.num?pctTip(v,se.num[i],se.den?se.den[i]:null,se.unit,false):(v+(o.pct?"%":""));
+      hoverable(ci,host,"<b>"+se.label+"</b> "+o.labels[i]+": "+body);s.appendChild(ci);});
   });
   var _x=o.series.filter(function(se){return !_bn[se.label];});
   if(_x.length)legend(host,_x.map(function(se){return{label:se.label,color:se.color};}));
@@ -125,7 +149,7 @@ function scatter(host,o){ /* o:{points:[{code,x,y}], xTitle, xMax} */
   var xt=el("text",{x:PADL+pw/2,y:VBH-3,"text-anchor":"middle",fill:c.muted,"font-size":9});xt.textContent=o.xTitle;s.appendChild(xt);
   o.points.forEach(function(p){var x=PADL+p.x/o.xMax*pw,y=PADT+ph-(p.y-loY)/(hiY-loY)*ph;var _s=selOf(host),dm=(_s&&p.code!==_s);
     var ci=el("circle",{cx:x,cy:y,r:7,fill:laCol(p.code),"fill-opacity":dm?0.16:0.95,stroke:"#fff","stroke-width":1.6,"stroke-opacity":dm?0.3:1});
-    hoverable(ci,host,"<b>"+NM[p.code]+"</b>: "+p.y+"% · risk "+p.x);s.appendChild(ci);});
+    hoverable(ci,host,"<b>"+NM[p.code]+"</b>: "+pctTip(p.y,p.num,p.den,o.unit,false)+" · risk "+p.x);s.appendChild(ci);});
 }
 
 /* ====== SVG CHOROPLETH ====== */
@@ -161,7 +185,7 @@ function choropleth(host,geo,D,sel){
   feats.forEach(function(x){var dm=(sel&&x.code!==sel);
     var v=rate[x.code],t=(v-lo)/(hi-lo),fill=lerp(DRAMP,t),border=laCol(x.code);
     var p=el("path",{d:pathD(x.f.geometry,proj),fill:fill,"fill-opacity":dm?0.3:0.9,stroke:border,"stroke-width":dm?1.2:2.4,"stroke-opacity":dm?0.4:1,"stroke-linejoin":"round"});
-    hoverable(p,host,"<b>"+NM[x.code]+"</b>: "+v+"% of 16–24 claiming · "+commas(cl.demand_16_24_count[x.code]));
+    hoverable(p,host,"<b>"+NM[x.code]+"</b>: "+v+"% claiming · "+commas(cl.demand_16_24_count[x.code])+(cl.pop_16_24?" of "+commas(cl.pop_16_24[x.code])+" aged 16–24":""));
     s.appendChild(p);
   });
   var pos={};prov.providers.forEach(function(pr){pos[pr.name]=proj(pr.lng,pr.lat);});
@@ -191,15 +215,19 @@ function panel(id,title,sub,src){return '<div class="panel"><h3>'+title+'</h3><p
 
 function renderCoverage(host,D){
   var cl=D.claimant,prov=D.provision||{providers:[]};
+  var pop=cl.pop_16_24||{};
   var rows=BOR.map(function(b){
     var dem=cl.demand_16_24_count[b]||0,provs=prov.providers.filter(function(p){return GSS2BOR[p.gss]===b;});
     var progs=provs.reduce(function(s,p){return s+p.programmes.length;},0),per=progs?Math.round(dem/progs):null;
-    return{b:b,dem:dem,rate:cl.demand_16_24_rate[b],progs:progs,per:per};
+    return{b:b,dem:dem,den:pop[b]||null,rate:cl.demand_16_24_rate[b],progs:progs,per:per};
   }).sort(function(a,b){return b.dem-a.dem;});
   var maxGap=Math.max.apply(null,rows.filter(function(r){return r.per!=null;}).map(function(r){return r.per;}).concat([0]));
-  host.innerHTML='<table class="covtbl"><thead><tr><th>Borough</th><th>16–24 rate</th><th>Claimants</th><th>Programmes</th><th>Per programme</th></tr></thead><tbody>'+
+  var totDem=rows.reduce(function(s,r){return s+r.dem;},0),totProg=rows.reduce(function(s,r){return s+r.progs;},0),totPer=totProg?Math.round(totDem/totProg):null,totPop=tvSum(pop),tvRate=totPop?Math.round(totDem/totPop*1000)/10:null;
+  var claim=function(n,dn){return dn?commas(n)+' of '+commas(dn):commas(n);};
+  host.innerHTML='<table class="covtbl"><thead><tr><th>Borough</th><th>16–24 rate</th><th>Claimants of 16–24s</th><th>Programmes</th><th>Per programme</th></tr></thead><tbody>'+
     rows.map(function(r){var wide=(r.per!=null&&r.per===maxGap);
-      return '<tr'+(wide?' style="background:rgba(230,138,0,.13)"':'')+'><td><span class="bn"><i style="background:'+laCol(r.b)+'"></i>'+NM[r.b]+'</span></td><td>'+r.rate+'%</td><td>'+commas(r.dem)+'</td><td>'+r.progs+'</td><td><b>'+(r.per!=null?commas(r.per):"—")+'</b></td></tr>';}).join("")+'</tbody></table>';
+      return '<tr'+(wide?' style="background:rgba(230,138,0,.13)"':'')+'><td><span class="bn"><i style="background:'+laCol(r.b)+'"></i>'+NM[r.b]+'</span></td><td>'+r.rate+'%</td><td>'+claim(r.dem,r.den)+'</td><td>'+r.progs+'</td><td><b>'+(r.per!=null?commas(r.per):"—")+'</b></td></tr>';}).join("")+'</tbody>'+
+    '<tfoot><tr class="tvtot"><td><span class="bn"><i style="background:'+tvCol()+'"></i><span>Tees Valley <small class="tvq">(average rate, total claimants of 16–24 population)</small></span></span></td><td>'+(tvRate!=null?tvRate+"%":"—")+'</td><td>'+claim(totDem,totPop||null)+'</td><td>'+totProg+'</td><td><b>'+(totPer!=null?commas(totPer):"—")+'</b></td></tr></tfoot></table>';
   var byGap=rows.filter(function(r){return r.per!=null;}).sort(function(a,b){return b.per-a.per;});
   if(byGap.length){var p=document.createElement("p");p.className="src";p.style.borderTop="0";p.style.paddingTop="6px";
     p.textContent=NM[byGap[0].b]+" carries the widest gap — about "+commas(byGap[0].per)+" young claimants per programme (programme counts, not learner numbers).";host.appendChild(p);}
@@ -220,33 +248,33 @@ function render(host,D,geo){
     (host.getAttribute("data-title")?'<h1>'+host.getAttribute("data-title")+'</h1>':'')+
     '<p class="lede">A living view of 16–18 and 18–24 NEET across the five boroughs, computed from the held data (DfE participation &amp; NEET '+ne.period+'; ONS/Nomis claimant count '+cl.period+'). Figures refresh as the source releases do.</p>'+
     '<div class="borkey" role="group" aria-label="Focus a borough"><span class="borkey-lab">Boroughs</span>'+
-      '<button type="button" class="borchip'+(host._sel?"":" is-active")+'" data-bor="" aria-pressed="'+(host._sel?"false":"true")+'">All five</button>'+
+      '<button type="button" class="borchip tv'+(host._sel?"":" is-active")+'" data-bor="" aria-pressed="'+(host._sel?"false":"true")+'"><i style="background:'+tvCol()+'"></i>Tees Valley</button>'+
       BOR.map(function(b){var on=host._sel===b;return '<button type="button" class="borchip'+(on?" is-active":"")+'" data-bor="'+b+'" aria-pressed="'+(on?"true":"false")+'"><i style="background:'+laCol(b)+'"></i>'+NM[b]+'</button>';}).join("")+
     '</div>'+
     '<div class="kpis">'+
-      kpi("Highest 16–18 NEET+NK",ne.rate.STO+"%","Stockton · England "+ne.eng+"%")+
+      kpi("Highest 16–18 NEET+NK",ne.rate.STO+"%","Stockton · "+commas(ne.count.STO)+" of "+commas(ne.cohort.STO)+" · England "+ne.eng+"%")+
       kpi("Stockton since "+ne.by_year.yr[0],(trend>=0?"+":"")+trend+"pp","16–18 NEET+NK")+
-      kpi("Highest 18–24 claimant",cl.rate_18_24.STO+"%","Stockton · England "+cl.eng_18_24+"%")+
+      kpi("Highest 18–24 claimant",cl.rate_18_24.STO+"%","Stockton · "+commas(cl.count_18_24.STO)+" of "+commas(cl.pop_18_24?cl.pop_18_24.STO:null)+" · England "+cl.eng_18_24+"%")+
       kpi("Latest NEET release",ne.period,"DfE participation &amp; NEET")+
     '</div>'+
     '<div class="band"><h3>'+vicon("users")+'16–18 NEET</h3><div class="rule"></div></div>'+
     '<div class="grid">'+
-      panel("c-rate","NEET+NK rate, "+ne.period,"Stockton highest; England "+ne.eng+"%. Darlington down sharply on the latest release.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
-      panel("c-year","NEET+NK by year","Calendar years "+ne.by_year.yr[0]+"–"+ne.period+".","DfE Participation &amp; NEET (16–17 by LA)")+
+      panel("c-rate","Current NEET+NK rate, "+ne.period,"Stockton highest; England "+ne.eng+"%. Darlington down sharply on the latest release.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
+      panel("c-year","Historic NEET+NK by year","Calendar years "+ne.by_year.yr[0]+"–"+ne.period+".","DfE Participation &amp; NEET (16–17 by LA)")+
       panel("c-age","By age — 16 vs 17","The 16→17 transition is where NEET climbs.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
       panel("c-sex","By sex","Males more likely to be NEET in every authority.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
       panel("c-risk","Risk vs NEET","Composite disadvantage risk (x) against NEET+NK rate (y).","NEET+NK: DfE Participation &amp; NEET, "+ne.period+"; risk score derived from the deprivation &amp; absence indicators")+
     '</div>'+
     '<div class="band"><h3>'+vicon("briefcase")+'18–24 NEET</h3><div class="rule"></div></div>'+
     '<div class="grid">'+
-      panel("c-cr","18–24 claimant rate, "+cl.period,"Every authority above England ("+cl.eng_18_24+"%) and NE ("+cl.ne_18_24+"%).","ONS Claimant Count via Nomis + ONS population, "+cl.period)+
-      panel("c-cc","Youth claimant count","18–24 claimants, October each year.","ONS Claimant Count via Nomis")+
+      panel("c-cr","Current 18–24 claimant rate, "+cl.period,"Every authority above England ("+cl.eng_18_24+"%) and NE ("+cl.ne_18_24+"%).","ONS Claimant Count via Nomis + ONS population, "+cl.period)+
+      panel("c-cc","Historic youth claimant count","18–24 claimants, October each year.","ONS Claimant Count via Nomis")+
     '</div>'+
     '<div class="band"><h3>'+vicon("book-open")+'16–18 context</h3><div class="rule"></div></div>'+
     '<div class="grid">'+
       panel("c-dest","KS4 destinations","FE college dominates; FE = "+sc.fe_national+"% nationally.","DfE Key Stage 4 destination measures 2024/25")+
       panel("c-fsm","Structural disadvantage","FSM-ever vs persistent absence; England "+sc.eng_fsm+"% / "+sc.eng_absence+"%.","DfE school census &amp; pupil absence 2024/25")+
-      panel("c-abs","Overall absence by year","All five improving and converging.","DfE pupil absence in schools, to 2024/25")+
+      panel("c-abs","Historic overall absence by year","All five improving and converging.","DfE pupil absence in schools, to 2024/25")+
     '</div>'+
     '<div class="band"><h3>'+vicon("map-pin")+'Re-engagement provision</h3><div class="rule"></div></div>'+
     '<div class="maprow">'+
@@ -258,15 +286,15 @@ function render(host,D,geo){
     '</div>'+
     '<div class="band"><h3>'+vicon("library")+'Glossary</h3><div class="rule"></div></div>'+
     '<div class="glosswrap" id="c-gloss"></div>'+
-    '<div class="foot">'+vicon("database",16)+'<div><b>A living dashboard.</b> Figures are read from the open-data repo <a href="https://github.com/rcvda/tees-valley-neet" target="_blank" rel="noopener">rcvda/tees-valley-neet</a> and refresh as new DfE and ONS releases are folded in; terms are defined in the shared <a href="https://github.com/rcvda/rcvda-glossary" target="_blank" rel="noopener">RCVDA glossary</a>. Underlying DfE and ONS data under the Open Government Licence v3.0; compiled by RCVDA (data CC BY 4.0). <b>Cite this data:</b> <a href="https://doi.org/10.5281/zenodo.25157242" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25157242</a>.</div></div>';
+    '<div class="foot">'+vicon("database",16)+'<div><b>A living dashboard.</b> Figures are read from the open-data repo <a href="https://github.com/rcvda/tees-valley-neet" target="_blank" rel="noopener">rcvda/tees-valley-neet</a> and refresh on each source’s own cycle — DfE NEET &amp; participation annually (published early July, from a December–February snapshot); the ONS claimant count monthly — as new releases are folded in; terms are defined in the shared <a href="https://github.com/rcvda/rcvda-glossary" target="_blank" rel="noopener">RCVDA glossary</a>. Underlying DfE and ONS data under the Open Government Licence v3.0; compiled by RCVDA (data CC BY 4.0). <b>Cite this data:</b> <a href="https://doi.org/10.5281/zenodo.25157242" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25157242</a>.</div></div>';
 
-  barChart(host.querySelector("#c-rate"),{values:BOR.map(function(b){return ne.rate[b];}),counts:BOR.map(function(b){return ne.count[b];}),unit:"young people",pct:true,ref:{label:"England "+ne.eng+"%",val:ne.eng}});
-  lineChart(host.querySelector("#c-year"),{labels:ne.by_year.yr,pct:true,series:BOR.map(function(b){return{label:NM[b],color:laCol(b),values:ne.by_year[b]};}).concat([{label:"England",color:uiC(host).muted,values:ne.by_year.ENG,dash:"5 4"}])});
-  groupedBar(host.querySelector("#c-age"),{pct:true,unit:"young people",groups:[{label:"Age 16",color:af(0),values:BOR.map(function(b){return ne.by_age[b][0];}),counts:BOR.map(function(b){return ne.by_age_n[b][0];})},{label:"Age 17",color:af(3),values:BOR.map(function(b){return ne.by_age[b][1];}),counts:BOR.map(function(b){return ne.by_age_n[b][1];})}]});
-  barChart(host.querySelector("#c-cr"),{values:BOR.map(function(b){return cl.rate_18_24[b];}),counts:BOR.map(function(b){return cl.count_18_24[b];}),unit:"claimants",pct:true,ref:{label:"England "+cl.eng_18_24+"%",val:cl.eng_18_24}});
-  lineChart(host.querySelector("#c-cc"),{labels:cl.count_18_24_series.yr,series:BOR.map(function(b){return{label:NM[b],color:laCol(b),values:cl.count_18_24_series[b]};})});
-  groupedBar(host.querySelector("#c-sex"),{pct:true,unit:"young people",groups:[{label:"Male",color:af(1),values:BOR.map(function(b){return ne.by_sex[b][0];}),counts:BOR.map(function(b){return ne.by_sex_n[b][0];})},{label:"Female",color:af(2),values:BOR.map(function(b){return ne.by_sex[b][1];}),counts:BOR.map(function(b){return ne.by_sex_n[b][1];})}]});
-  scatter(host.querySelector("#c-risk"),{xTitle:"Composite risk score",xMax:100,points:BOR.map(function(b){return{code:b,x:ne.risk_score[b],y:ne.rate[b]};})});
+  barChart(host.querySelector("#c-rate"),{values:BOR.map(function(b){return ne.rate[b];}),counts:BOR.map(function(b){return ne.count[b];}),dens:BOR.map(function(b){return ne.cohort[b];}),unit:"young people",pct:true,ref:{label:"England "+ne.eng+"%",val:ne.eng},total:{value:tvRateCohort(ne.count,ne.cohort),count:tvSum(ne.count),den:tvSum(ne.cohort)}});
+  lineChart(host.querySelector("#c-year"),{labels:ne.by_year.yr,pct:true,series:BOR.map(function(b){return{label:NM[b],color:laCol(b),values:ne.by_year[b],num:ne.by_year_num&&ne.by_year_num[b],den:ne.by_year_den&&ne.by_year_den[b],unit:"young people"};}).concat([{label:"England",color:uiC(host).muted,values:ne.by_year.ENG,dash:"5 4",num:ne.eng_by_year_num,den:ne.eng_by_year_den,unit:"young people"}])});
+  groupedBar(host.querySelector("#c-age"),{pct:true,unit:"young people",groups:[{label:"Age 16",color:af(0),values:BOR.map(function(b){return ne.by_age[b][0];}),counts:BOR.map(function(b){return ne.by_age_n[b][0];}),dens:BOR.map(function(b){return ne.by_age_den[b][0];})},{label:"Age 17",color:af(3),values:BOR.map(function(b){return ne.by_age[b][1];}),counts:BOR.map(function(b){return ne.by_age_n[b][1];}),dens:BOR.map(function(b){return ne.by_age_den[b][1];})}],total:{values:[tvRateK(ne.by_age_n,ne.by_age_den,0),tvRateK(ne.by_age_n,ne.by_age_den,1)],counts:[tvSumK(ne.by_age_n,0),tvSumK(ne.by_age_n,1)],dens:[tvSumK(ne.by_age_den,0),tvSumK(ne.by_age_den,1)]}});
+  barChart(host.querySelector("#c-cr"),{values:BOR.map(function(b){return cl.rate_18_24[b];}),counts:BOR.map(function(b){return cl.count_18_24[b];}),dens:BOR.map(function(b){return cl.pop_18_24?cl.pop_18_24[b]:null;}),unit:"aged 18–24",pct:true,ref:{label:"England "+cl.eng_18_24+"%",val:cl.eng_18_24},total:{value:tvRateCohort(cl.count_18_24,cl.pop_18_24||{}),count:tvSum(cl.count_18_24),den:tvSum(cl.pop_18_24||{})}});
+  lineChart(host.querySelector("#c-cc"),{labels:cl.count_18_24_series.yr,series:BOR.map(function(b){return{label:NM[b],color:laCol(b),values:cl.count_18_24_series[b]};}).concat([{label:"Tees Valley avg",color:tvCol(),values:tvYearAvg(cl.count_18_24_series),wide:true}])});
+  groupedBar(host.querySelector("#c-sex"),{pct:true,unit:"young people",groups:[{label:"Male",color:af(1),values:BOR.map(function(b){return ne.by_sex[b][0];}),counts:BOR.map(function(b){return ne.by_sex_n[b][0];}),dens:BOR.map(function(b){return ne.by_sex_den[b][0];})},{label:"Female",color:af(2),values:BOR.map(function(b){return ne.by_sex[b][1];}),counts:BOR.map(function(b){return ne.by_sex_n[b][1];}),dens:BOR.map(function(b){return ne.by_sex_den[b][1];})}],total:{values:[tvRateK(ne.by_sex_n,ne.by_sex_den,0),tvRateK(ne.by_sex_n,ne.by_sex_den,1)],counts:[tvSumK(ne.by_sex_n,0),tvSumK(ne.by_sex_n,1)],dens:[tvSumK(ne.by_sex_den,0),tvSumK(ne.by_sex_den,1)]}});
+  scatter(host.querySelector("#c-risk"),{xTitle:"Composite risk score",xMax:100,unit:"young people",points:BOR.map(function(b){return{code:b,x:ne.risk_score[b],y:ne.rate[b],num:ne.count[b],den:ne.cohort[b]};})});
   groupedBar(host.querySelector("#c-dest"),{pct:true,groups:[{label:"FE college",color:af(0),values:BOR.map(function(b){return sc.ks4_dest[b][0];})},{label:"School sixth form",color:af(5),values:BOR.map(function(b){return sc.ks4_dest[b][1];})},{label:"Not sustained",color:af(4),values:BOR.map(function(b){return sc.ks4_dest[b][2];})}]});
   groupedBar(host.querySelector("#c-fsm"),{pct:true,groups:[{label:"FSM-ever %",color:af(1),values:BOR.map(function(b){return sc.fsm_absence[b][0];})},{label:"Persistent absence %",color:af(3),values:BOR.map(function(b){return sc.fsm_absence[b][1];})}]});
   lineChart(host.querySelector("#c-abs"),{labels:sc.absence_by_year.yr,pct:true,series:BOR.map(function(b){return{label:NM[b],color:laCol(b),values:sc.absence_by_year[b]};})});
