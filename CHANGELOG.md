@@ -1,5 +1,9 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 0.1.9
+- **Schools panels rebound to published sources with numerator + denominator** per the WEB-PLATFORM.md display rule (completing the item deferred in 0.1.8): KS4 destinations (state-funded mainstream, LA cohort, 2023/24), FSM-ever (FSM6) and persistent absence (school census / pupil absence 2024/25), and the overall-absence-by-year trend (sessions missed of sessions possible). Every schools bar, cluster and line dot now shows its count of its base.
+- England comparators corrected to the published figures (FSM6 28%, persistent absence 18%, FE 36%); KS4 panel source year corrected to 2023/24.
+
 ## 0.1.8
 - Tees Valley whole-area figures across the comparison charts + provision table (navy): population-weighted rate on the NEET/claimant rate bars and age/sex clusters; an average line on the youth claimant trend; a total row on the need-vs-provision table.
 - Borough key "all" chip relabelled **Tees Valley**; "Stockton" shortened on axes.

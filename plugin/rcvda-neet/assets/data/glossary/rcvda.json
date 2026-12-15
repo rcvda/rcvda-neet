@@ -4887,10 +4887,10 @@
       ],
       "type": "substantive",
       "definition": "The final phase of secondary education in England — years 10 and 11, typically ages 14 to 16 — ending with General Certificate of Secondary Education (GCSE) examinations.",
-      "source": "gov.uk — The national curriculum",
-      "source_url": "https://www.gov.uk/national-curriculum",
-      "org_ref": null,
-      "org_ref_url": null,
+      "source": "Education Act 2002, Part 6 (ss.76–87) — the National Curriculum and key stages",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2002/32/part/6",
+      "org_ref": "gov.uk — The national curriculum",
+      "org_ref_url": "https://www.gov.uk/national-curriculum",
       "autolink": true,
       "autolink_exclude": [],
       "context_note": null,
@@ -5092,6 +5092,298 @@
       "definition": "Special educational provision made by a mainstream school for a pupil with special educational needs who does not have an Education, Health and Care plan.",
       "source": "DfE and DoH, Special educational needs and disability code of practice: 0 to 25 years",
       "source_url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "alternative-provision",
+      "term": "Alternative provision",
+      "abbr": "AP",
+      "full_term": "Alternative provision",
+      "aliases": [
+        "Alternative provision",
+        "AP",
+        "alternative provision"
+      ],
+      "type": "statutory",
+      "definition": "Education arranged by a local authority or a school for pupils who, because of exclusion, illness or other reasons, would not otherwise receive suitable education — for example in a pupil referral unit, an alternative provision academy, or with an independent provider. In England the duty to arrange it rests with the local authority under section 19 of the Education Act 1996.",
+      "source": "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1996/56/section/19",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "pupil-referral-unit",
+      "term": "Pupil referral unit",
+      "abbr": "PRU",
+      "full_term": "Pupil referral unit",
+      "aliases": [
+        "Pupil referral unit",
+        "PRU",
+        "pupil referral unit"
+      ],
+      "type": "statutory",
+      "definition": "A type of school maintained by a local authority to educate children who cannot attend a mainstream or special school — for example because of exclusion, illness or behavioural need. Pupil referral units are established under section 19 of (and Schedule 1 to) the Education Act 1996 and, as maintained provision, remain under the local authority.",
+      "source": "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere (and Sch. 1)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1996/56/section/19",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "alternative-provision-academy",
+      "term": "Alternative provision academy",
+      "abbr": null,
+      "full_term": "Alternative provision academy",
+      "aliases": [
+        "Alternative provision academy",
+        "AP academy",
+        "alternative provision academy"
+      ],
+      "type": "statutory",
+      "definition": "An academy, independent of the local authority, that mainly provides alternative provision — education for pupils who, because of exclusion, illness or other reasons, would not otherwise receive suitable education. Established under section 1C of the Academies Act 2010; it serves the same purpose as a maintained pupil referral unit but runs under a funding agreement with the Secretary of State rather than under the local authority.",
+      "source": "Academies Act 2010, s.1C — alternative provision Academies",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2010/32/section/1C",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "hospital-education",
+      "term": "Hospital education",
+      "abbr": null,
+      "full_term": "Hospital education",
+      "aliases": [
+        "Hospital education",
+        "hospital education",
+        "hospital school"
+      ],
+      "type": "statutory",
+      "definition": "Education arranged for children and young people who cannot attend school because they are receiving treatment in hospital or are otherwise too unwell to attend — part of the local authority's duty under section 19 of the Education Act 1996 to arrange suitable education for children who are out of school for reasons of health.",
+      "source": "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1996/56/section/19",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "section-251",
+      "term": "Section 251",
+      "abbr": null,
+      "full_term": "Section 251 (Apprenticeships, Skills, Children and Learning Act 2009)",
+      "aliases": [
+        "Section 251",
+        "s.251",
+        "s251",
+        "Section 251 outturn",
+        "Section 251 budget",
+        "s251 outturn"
+      ],
+      "type": "statutory",
+      "definition": "The statutory return through which every English local authority reports its planned (budget) and actual (outturn) education spending to the Department for Education, broken down by service line — including spending on alternative provision, pupil referral units and independent placements. Named after section 251 of the Apprenticeships, Skills, Children and Learning Act 2009, under which the Secretary of State requires the information.",
+      "source": "Apprenticeships, Skills, Children and Learning Act 2009, s.251 — information about planned and actual expenditure",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2009/22/section/251",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "dedicated-schools-grant",
+      "term": "Dedicated Schools Grant",
+      "abbr": "DSG",
+      "full_term": "Dedicated Schools Grant",
+      "aliases": [
+        "Dedicated Schools Grant",
+        "DSG",
+        "dedicated schools grant"
+      ],
+      "type": "statutory",
+      "definition": "The ring-fenced government grant that funds local authorities' schools provision in England, paid in four blocks — schools, central school services, early years, and high needs. The high needs block funds alternative provision and provision for special educational needs. The grant is made under section 14 of the Education Act 2002 and is subject to annual conditions of grant.",
+      "source": "Education Act 2002, s.14 — power to give financial assistance for purposes related to education",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2002/32/section/14",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "high-needs-funding",
+      "term": "High needs funding",
+      "abbr": null,
+      "full_term": "High needs funding",
+      "aliases": [
+        "High needs funding",
+        "high needs funding",
+        "high needs block"
+      ],
+      "type": "substantive",
+      "definition": "The block of the Dedicated Schools Grant that funds provision for children and young people with special educational needs and disabilities, and those in alternative provision — covering place funding, top-up funding, and services the local authority delivers directly. It is allocated to local authorities, who distribute it to schools, colleges and other settings.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "place-funding",
+      "term": "Place funding",
+      "abbr": null,
+      "full_term": "Place funding",
+      "aliases": [
+        "Place funding",
+        "place funding",
+        "base place funding",
+        "place-plus"
+      ],
+      "type": "substantive",
+      "definition": "The fixed element of high needs funding that pays for a commissioned place in a special school, alternative provision setting or college — set nationally at £10,000 per place per year. It funds the place whether or not it is filled; the additional cost of an individual pupil above this is met through top-up funding.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "top-up-funding",
+      "term": "Top-up funding",
+      "abbr": null,
+      "full_term": "Top-up funding",
+      "aliases": [
+        "Top-up funding",
+        "top-up funding",
+        "topup",
+        "top up funding"
+      ],
+      "type": "substantive",
+      "definition": "The per-pupil high needs funding paid by the commissioning local authority to a school, college or alternative provision setting on top of the £10,000 base place, to meet the additional cost of educating an individual child or young person. It follows the pupil, so a placement outside the home authority is funded by the authority that placed them.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "recoupment",
+      "term": "Recoupment",
+      "abbr": null,
+      "full_term": "Recoupment",
+      "aliases": [
+        "Recoupment",
+        "recoupment",
+        "recouped"
+      ],
+      "type": "substantive",
+      "definition": "The mechanism by which the cost of a high needs place follows a pupil between local authority areas — the authority responsible for the pupil meets, or has deducted from its allocation, the place and top-up cost where the pupil is educated in another authority's provision. It lets funding move with the child across borough boundaries.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
+    },
+    {
+      "id": "independent-alternative-provision",
+      "term": "Independent and out-of-area alternative provision",
+      "abbr": null,
+      "full_term": "Independent and out-of-area alternative provision",
+      "aliases": [
+        "Independent alternative provision",
+        "out-of-area alternative provision",
+        "independent AP",
+        "out-of-area AP"
+      ],
+      "type": "substantive",
+      "definition": "Alternative provision commissioned from independent (non-state) providers, or from provision located outside the responsible local authority's area, rather than from a local maintained pupil referral unit or alternative provision academy. Usually individually commissioned and higher-cost, it is funded through place and top-up arrangements and is often used where local capacity or a pupil's needs require it.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
       "org_ref": null,
       "org_ref_url": null,
       "autolink": true,
