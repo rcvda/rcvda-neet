@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.9
+Stable tag: 0.1.10
 License: MIT
 
 A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
@@ -31,6 +31,8 @@ sequential on a fixed light map plate. No external JavaScript libraries are used
 
 == Changelog ==
 
+= 0.1.10 =
+16–18 NEET headline reshaped to show known-to-be-NEET and not-known as components with the combined NEET-or-not-known rate on top (the cross-authority comparator). New panels: 16–17 NEET by SEND (2025); destinations after 16–19 study (post-18, DfE 16–19 destination measures 2023/24) alongside the relabelled Year 11 (KS4) destinations; and 18–24 economic activity (ONS LFS/APS table A06, year to June 2026). Historic NEET trend extended back to 2019. All new figures carry numerator and denominator.
 = 0.1.9 =
 Schools panels rebound to published sources, each percentage now carrying its numerator and denominator per the WEB-PLATFORM.md display rule (completing the item deferred in 0.1.8): KS4 destinations (state-funded mainstream, LA cohort, 2023/24), FSM-ever (FSM6) and persistent absence (school census and pupil absence 2024/25), and the overall-absence-by-year trend (sessions missed of sessions possible). England comparators corrected to the published figures (FSM6 28%, persistent absence 18%, FE 36%); KS4 source year corrected to 2023/24.
 = 0.1.8 =

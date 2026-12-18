@@ -1,5 +1,13 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 0.1.10
+- 16–18 NEET headline reshaped: each borough bar now splits **known to be NEET** and **not known**, with the combined **NEET‑or‑not‑known** rate labelled on top as the comparable cross‑authority figure (TVCA slide‑5 basis).
+- New panel — **16–17 NEET by SEND** (No SEN / SEN support / EHC plan, 2025; 2026 SEN‑support is suppressed for some authorities).
+- New panel — **destinations after 16–19 study** (post‑18; DfE 16‑19 destination measures 2023/24), alongside the relabelled **Year 11 (KS4) destinations**, so the two transition points can't be confused.
+- New panel — **18–24 economic activity** (ONS LFS/APS, table A06, year to June 2026): employment / unemployment / full‑time education, Tees Valley vs England.
+- Historic NEET trend extended back to **2019**.
+- All new figures carry their numerator and denominator per the WEB‑PLATFORM.md display rule; sourced from DfE participation & NEET 2026, DfE 16‑19 destination measures, and ONS APS.
+
 ## 0.1.9
 - **Schools panels rebound to published sources with numerator + denominator** per the WEB-PLATFORM.md display rule (completing the item deferred in 0.1.8): KS4 destinations (state-funded mainstream, LA cohort, 2023/24), FSM-ever (FSM6) and persistent absence (school census / pupil absence 2024/25), and the overall-absence-by-year trend (sessions missed of sessions possible). Every schools bar, cluster and line dot now shows its count of its base.
 - England comparators corrected to the published figures (FSM6 28%, persistent absence 18%, FE 36%); KS4 panel source year corrected to 2023/24.
