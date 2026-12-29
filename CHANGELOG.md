@@ -1,5 +1,8 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 0.1.13
+Structural disadvantage panel: dashed England lines for FSM-ever (28.0%) and persistent absence (18.1%), with pupil counts in the rollover. England figures now held to one decimal place, matching the boroughs. Source lines and charts now start at the same height across each row of panels, as on the suspensions dashboard.
+
 ## 0.1.12
 By-sex panel wording corrected: males are more likely to be NEET or not known in four of the five authorities, and level in Stockton.
 

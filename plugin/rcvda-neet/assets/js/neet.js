@@ -94,17 +94,20 @@ function barChart(host,o){ /* o:{values[],counts?,ref?{label,val},unit,pct,total
   if(o.ref){var c=uiC(host),yr=A.yFor(o.ref.val);s.appendChild(el("line",{x1:A.x0,y1:yr,x2:VBW-PADR,y2:yr,stroke:c.muted,"stroke-width":1.4,"stroke-dasharray":"5 4"}));
     var tx=el("text",{x:VBW-PADR,y:yr-3,"text-anchor":"end",fill:c.muted,"font-size":9});tx.textContent=o.ref.label;s.appendChild(tx);}
 }
-function groupedBar(host,o){ /* o:{groups:[{label,color,values,counts}], pct, unit, total?:{values,counts}} */
+function groupedBar(host,o){ /* o:{groups:[{label,color,values,counts}], pct, unit, total?:{values,counts}, refs?:[{group,name,val,num,den}]} — refs draw a dashed England line per group, labelled in an extra end column */
   var hid=hidOf(host),visIdx=[];o.groups.forEach(function(g,gi){if(!hid[g.label])visIdx.push(gi);});
   var vis=visIdx.map(function(gi){return o.groups[gi];});
   var hasTV=!!(o.total&&o.total.values);
   var cats=BOR.map(function(b){return{code:b,short:NM[b].split(/[\s-]/)[0],tv:false};});
   if(hasTV)cats.push({code:"__TV",short:"Tees Valley",tv:true});
-  var all=[];(vis.length?vis:o.groups).forEach(function(g){all=all.concat(g.values);});if(hasTV)all=all.concat(o.total.values);
+  var refs=(o.refs||[]).filter(function(r){return r.val!=null&&!hid[r.group];});
+  if(refs.length)cats.push({code:"__ENG",short:"England",ref:true});
+  var all=[];(vis.length?vis:o.groups).forEach(function(g){all=all.concat(g.values);});if(hasTV)all=all.concat(o.total.values);all=all.concat(refs.map(function(r){return r.val;}));
   var s=newSvg(host),hi=niceMax(Math.max.apply(null,all)),A=axes(s,host,0,hi,function(v){return (Math.round(v*10)/10)+(o.pct?"%":"");},cats.map(function(ct){return ct.short;}),hasTV);
   var gw=A.pw/cats.length*0.64,bw=gw/(vis.length||1);
   if(hasTV){var c0=uiC(host),dx=A.x0+(BOR.length)/cats.length*A.pw;s.appendChild(el("line",{x1:dx,y1:PADT,x2:dx,y2:A.y0,stroke:c0.line,"stroke-width":1,"stroke-dasharray":"2 3"}));}
   cats.forEach(function(ct,i){
+    if(ct.ref)return;
     var gx=A.x0+(i+0.5)/cats.length*A.pw-gw/2,bi=ct.tv?-1:BOR.indexOf(ct.code);
     vis.forEach(function(g,j){
       var gi=visIdx[j];
@@ -116,6 +119,14 @@ function groupedBar(host,o){ /* o:{groups:[{label,color,values,counts}], pct, un
       hoverable(r,host,"<b>"+(ct.tv?"Tees Valley":NM[ct.code])+" — "+g.label+"</b>: "+pctTip(v,cntv,denv,o.unit,ct.tv));
       s.appendChild(r);
     });
+  });
+  refs.forEach(function(r){
+    var g=o.groups.filter(function(q){return q.label===r.group;})[0],y=A.yFor(r.val),x2=VBW-PADR,c=uiC(host),lx=A.x0+(cats.length-0.5)/cats.length*A.pw;
+    s.appendChild(el("line",{x1:A.x0,y1:y,x2:x2,y2:y,class:"ref-halo","stroke-width":4}));
+    s.appendChild(el("line",{x1:A.x0,y1:y,x2:x2,y2:y,stroke:g.color,"stroke-width":1.8,"stroke-dasharray":"5 3"}));
+    [[r.name,13],[r.val+(o.pct?"%":""),4]].forEach(function(q,k){var t=el("text",{x:lx,y:y-q[1],"text-anchor":"middle",fill:k?c.ink:c.muted,"font-size":9,"font-weight":k?"700":"400"});t.textContent=q[0];s.appendChild(t);});
+    var hit=el("line",{x1:A.x0,y1:y,x2:x2,y2:y,stroke:"transparent","stroke-width":9,"pointer-events":"stroke"});
+    hoverable(hit,host,"<b>England — "+r.group+"</b>: "+pctTip(r.val,r.num,r.den,o.unit,false));s.appendChild(hit);
   });
   legend(host,o.groups.map(function(g){return{label:g.label,color:g.color};}));
 }
@@ -314,7 +325,7 @@ function render(host,D,geo){
     '<div class="grid">'+
       panel("c-dest","Destinations after Year 11 (KS4)","Where 16‑year‑olds go on leaving Year 11. FE college dominates; FE = "+sc.fe_national+"% nationally.","DfE Key Stage 4 destination measures 2023/24")+
       panel("c-dest19","Destinations after 16–19 study","Where young people go on finishing college/sixth form (~age 18). "+sc.dest1619.tv.notrec.toLocaleString()+" across Tees Valley had no sustained destination.","DfE 16–19 destination measures "+sc.dest1619.period)+
-      panel("c-fsm","Structural disadvantage","FSM-ever vs persistent absence; England "+sc.eng_fsm+"% / "+sc.eng_absence+"%.","DfE school census &amp; pupil absence 2024/25")+
+      panel("c-fsm","Structural disadvantage","FSM-ever vs persistent absence. Dashed lines show the England rate for each.","DfE school census &amp; pupil absence 2024/25")+
       panel("c-abs","Historic overall absence by year","All five improving and converging.","DfE pupil absence in schools, to 2024/25")+
     '</div>'+
     '<div class="band"><h3>'+vicon("map-pin")+'Re-engagement provision</h3><div class="rule"></div></div>'+
@@ -340,7 +351,7 @@ function render(host,D,geo){
   scatter(host.querySelector("#c-risk"),{xTitle:"Composite risk score",xMax:100,unit:"young people",points:BOR.map(function(b){return{code:b,x:ne.risk_score[b],y:ne.rate[b],num:ne.count[b],den:ne.cohort[b]};})});
   groupedBar(host.querySelector("#c-dest"),{pct:true,unit:"KS4 leavers",groups:[{label:"FE college",color:af(0),values:BOR.map(function(b){return sc.ks4_dest[b][0];}),counts:BOR.map(function(b){return sc.ks4_num[b][0];}),dens:BOR.map(function(b){return sc.ks4_den[b][0];})},{label:"School sixth form",color:af(5),values:BOR.map(function(b){return sc.ks4_dest[b][1];}),counts:BOR.map(function(b){return sc.ks4_num[b][1];}),dens:BOR.map(function(b){return sc.ks4_den[b][1];})},{label:"Not sustained",color:af(4),values:BOR.map(function(b){return sc.ks4_dest[b][2];}),counts:BOR.map(function(b){return sc.ks4_num[b][2];}),dens:BOR.map(function(b){return sc.ks4_den[b][2];})}]});
   (function(){var d19=sc.dest1619;stackedBar(host.querySelector("#c-dest19"),{unit:"leavers",fixedMax:100,dens:BOR.map(function(b){return d19.borough[b].coh;}),tvDen:d19.tv.coh,segs:[{label:"Sustained education",color:af(0),counts:BOR.map(function(b){return d19.borough[b].edu;}),tvCount:d19.tv.edu},{label:"Apprenticeship",color:af(1),counts:BOR.map(function(b){return d19.borough[b].appr;}),tvCount:d19.tv.appr},{label:"Employment",color:af(2),counts:BOR.map(function(b){return d19.borough[b].emp;}),tvCount:d19.tv.emp},{label:"Not recorded as sustained",color:af(3),counts:BOR.map(function(b){return d19.borough[b].notrec;}),tvCount:d19.tv.notrec},{label:"Activity not captured",color:af(4),counts:BOR.map(function(b){return d19.borough[b].notcap;}),tvCount:d19.tv.notcap}],totalFmt:function(){return "";}});})();
-  groupedBar(host.querySelector("#c-fsm"),{pct:true,unit:"pupils",groups:[{label:"FSM-ever %",color:af(1),values:BOR.map(function(b){return sc.fsm_absence[b][0];}),counts:BOR.map(function(b){return sc.fsm_absence_num[b][0];}),dens:BOR.map(function(b){return sc.fsm_absence_den[b][0];})},{label:"Persistent absence %",color:af(3),values:BOR.map(function(b){return sc.fsm_absence[b][1];}),counts:BOR.map(function(b){return sc.fsm_absence_num[b][1];}),dens:BOR.map(function(b){return sc.fsm_absence_den[b][1];})}]});
+  groupedBar(host.querySelector("#c-fsm"),{pct:true,unit:"pupils",refs:[{group:"FSM-ever %",name:"FSM-ever",val:sc.eng_fsm,num:sc.eng_fsm_num,den:sc.eng_fsm_den},{group:"Persistent absence %",name:"Absence",val:sc.eng_absence,num:sc.eng_absence_num,den:sc.eng_absence_den}],groups:[{label:"FSM-ever %",color:af(1),values:BOR.map(function(b){return sc.fsm_absence[b][0];}),counts:BOR.map(function(b){return sc.fsm_absence_num[b][0];}),dens:BOR.map(function(b){return sc.fsm_absence_den[b][0];})},{label:"Persistent absence %",color:af(3),values:BOR.map(function(b){return sc.fsm_absence[b][1];}),counts:BOR.map(function(b){return sc.fsm_absence_num[b][1];}),dens:BOR.map(function(b){return sc.fsm_absence_den[b][1];})}]});
   lineChart(host.querySelector("#c-abs"),{labels:sc.absence_by_year.yr,pct:true,series:BOR.map(function(b){return{label:NM[b],color:laCol(b),values:sc.absence_by_year[b],num:sc.absence_num&&sc.absence_num[b],den:sc.absence_den&&sc.absence_den[b],unit:"sessions"};})});
   choropleth(host.querySelector("#c-map"),geo,D,host._sel);
   host.querySelector("#map-leg").innerHTML='<span><i style="background:'+TAG.neet.c+'"></i>NEET</span><span><i style="background:'+TAG.atrisk.c+'"></i>At risk</span><span><i style="background:'+TAG.both.c+'"></i>Both</span><span><i style="background:linear-gradient(90deg,'+DRAMP.join(",")+');border-radius:2px"></i>Low → high need</span>';
