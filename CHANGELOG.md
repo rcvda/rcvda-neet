@@ -1,5 +1,8 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 0.1.12
+By-sex panel wording corrected: males are more likely to be NEET or not known in four of the five authorities, and level in Stockton.
+
 ## 0.1.11
 By-sex panel now lists female first and uses the DESIGN.md sex colours: female dark blue, male turquoise.
 

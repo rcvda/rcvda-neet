@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.11
+Stable tag: 0.1.12
 License: MIT
 
 A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
@@ -30,6 +30,9 @@ sequential on a fixed light map plate. No external JavaScript libraries are used
 [rcvda_neet title="none"]         — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.12 =
+By-sex panel wording corrected: males are more likely to be NEET or not known in four of the five authorities, and level in Stockton.
 
 = 0.1.11 =
 By-sex panel now lists female first and uses the DESIGN.md sex colours: female dark blue, male turquoise.

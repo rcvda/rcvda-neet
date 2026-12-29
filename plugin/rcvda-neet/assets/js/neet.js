@@ -300,7 +300,7 @@ function render(host,D,geo){
       panel("c-rate","Current NEET &amp; not known, "+ne.period,"Each bar splits <b>known to be NEET</b> and <b>not known</b>; together they are the NEET‑or‑not‑known rate (labelled on top) — the comparable figure across authorities. England "+ne.eng+"%.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
       panel("c-year","Historic NEET+NK by year","Calendar years "+ne.by_year.yr[0]+"–"+ne.period+".","DfE Participation &amp; NEET (16–17 by LA)")+
       panel("c-age","By age — 16 vs 17","The 16→17 transition is where NEET climbs.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
-      panel("c-sex","By sex","Males more likely to be NEET in every authority.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
+      panel("c-sex","By sex","Males more likely to be NEET or not known in four of the five authorities; level in Stockton.","DfE Participation &amp; NEET (16–17 by LA), "+ne.period)+
       panel("c-send","By SEND, "+ne.by_send.year,"Young people with SEND — especially those with an EHC plan — are far more likely to be NEET or not known.","DfE Participation &amp; NEET (16–17 by LA), "+ne.by_send.year)+
       panel("c-risk","Risk vs NEET","Composite disadvantage risk (x) against NEET+NK rate (y).","NEET+NK: DfE Participation &amp; NEET, "+ne.period+"; risk score derived from the deprivation &amp; absence indicators")+
     '</div>'+
