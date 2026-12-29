@@ -1,5 +1,8 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 0.1.11
+By-sex panel now lists female first and uses the DESIGN.md sex colours: female dark blue, male turquoise.
+
 ## 0.1.10
 - 16–18 NEET headline reshaped: each borough bar now splits **known to be NEET** and **not known**, with the combined **NEET‑or‑not‑known** rate labelled on top as the comparable cross‑authority figure (TVCA slide‑5 basis).
 - New panel — **16–17 NEET by SEND** (No SEN / SEN support / EHC plan, 2025; 2026 SEN‑support is suppressed for some authorities).

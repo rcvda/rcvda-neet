@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.10
+Stable tag: 0.1.11
 License: MIT
 
 A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
@@ -30,6 +30,9 @@ sequential on a fixed light map plate. No external JavaScript libraries are used
 [rcvda_neet title="none"]         — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.11 =
+By-sex panel now lists female first and uses the DESIGN.md sex colours: female dark blue, male turquoise.
 
 = 0.1.10 =
 16–18 NEET headline reshaped to show known-to-be-NEET and not-known as components with the combined NEET-or-not-known rate on top (the cross-authority comparator). New panels: 16–17 NEET by SEND (2025); destinations after 16–19 study (post-18, DfE 16–19 destination measures 2023/24) alongside the relabelled Year 11 (KS4) destinations; and 18–24 economic activity (ONS LFS/APS table A06, year to June 2026). Historic NEET trend extended back to 2019. All new figures carry numerator and denominator.
