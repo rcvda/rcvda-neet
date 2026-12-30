@@ -5395,6 +5395,32 @@
         "Terms",
         "Employment & skills"
       ]
+    },
+    {
+      "id": "16-19-destination-measures",
+      "term": "16-19 destination measures",
+      "abbr": null,
+      "full_term": "16-19 destination measures",
+      "aliases": [
+        "16-19 destination measures",
+        "16-19 destinations",
+        "16-18 destinations"
+      ],
+      "type": "substantive",
+      "definition": "The Department for Education measure of where young people go in the year after finishing 16-to-18 study (end of Year 13, around age 18) in state-funded mainstream schools and colleges — a sustained destination in education, an apprenticeship or employment; not recorded as a sustained destination; or activity not captured. The post-18 counterpart to the key stage 4 (post-Year-11) destination measures.",
+      "source": "DfE — 16-19 destination measures",
+      "source_url": "https://explore-education-statistics.service.gov.uk/find-statistics/16-19-destination-measures",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Employment & skills"
+      ]
     }
   ]
 }
