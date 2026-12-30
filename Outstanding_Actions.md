@@ -43,6 +43,6 @@ sought; the provision data model can carry it when it arrives.
 
 ## N4. Resolve the destination-measures temp extracts (deferred — no download)
 
-**Status:** OUTSTANDING / deferred (logged 29 Dec 2026).
+**Status:** DONE (30 Dec 2026) — the 16-19 Tees Valley extract (_ks5_tv*.csv) was filed into "Data/Department for Education (DfE)/Destination Measures/2024-25 16-19 Destination Measures (Tees Valley extract)/" with a DATA-MANIFEST (DfE EES source URL + SHA-256). The "decide" text below is superseded.
 
 KS4 and 16-19 destination measures are the one dashboard source not in a durable DfE folder, but we already hold the data: a Tees Valley extract of the 16-19 release (~423MB, _ks5_tv*.csv) sits in the OneDrive "Claude outputs" folder; a KS4 extract was in the session workspace (ephemeral, now expired). The figures used are committed in tees-valley-neet/neet-data.json and the TVCA deck is filed as the reference. NO re-download is needed. On an unmetered connection, decide: either (a) move the existing "Claude outputs" 16-19 extract into "Data/Department for Education (DfE)/Destination Measures/" as the durable record (labelled a TV extract, DfE EES source URL in the manifest), or (b) discard it and rely on neet-data.json, pulling the full DfE release only if ever genuinely required.

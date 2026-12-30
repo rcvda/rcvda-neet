@@ -54,6 +54,29 @@
       ]
     },
     {
+      "id": "csew",
+      "term": "CSEW",
+      "abbr": "CSEW",
+      "full_term": "Crime Survey for England and Wales",
+      "aliases": [
+        "CSEW",
+        "Crime Survey for England and Wales",
+        "Crime Survey for England & Wales"
+      ],
+      "type": "substantive",
+      "definition": "The Office for National Statistics (ONS) victimisation survey; nationally representative but not robust at local-authority level.",
+      "source": "Crime Survey for England and Wales (Office for National Statistics) — a National Statistic governed by the Statistics and Registration Service Act 2007",
+      "source_url": "https://www.crimesurvey.co.uk/en/index.html",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
       "id": "dhsc",
       "term": "DHSC",
       "abbr": "DHSC",
@@ -322,6 +345,28 @@
         "Organisations",
         "Tees Valley"
       ]
+    },
+    {
+      "id": "multiple-disadvantage-md",
+      "term": "Multiple disadvantage (MD)",
+      "abbr": "MD",
+      "full_term": "Multiple disadvantage",
+      "aliases": [
+        "multiple disadvantage",
+        "MD"
+      ],
+      "type": "substantive",
+      "definition": "The programme's cohort: in South Tees, adults in contact with two or more of five intersecting areas of complex need — criminal justice, mental health, homelessness, domestic abuse and substance use (the national Changing Futures cohort, per the MHCLG 2020 Prospectus, is three or more). The series adopts this working cohort definition as its primary frame. Hard Edges 'severe and multiple disadvantage (SMD)' is the foundational prevalence comparator.",
+      "source": "South Tees Delivery Plan (Version 2) / MHCLG (2020) Changing Futures Prospectus (working cohort definition); comparator: Bramley et al. (2015) Hard Edges, Lankelly Chase Foundation.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
     },
     {
       "id": "nhs",
@@ -5420,6 +5465,153 @@
       "groups": [
         "Terms",
         "Employment & skills"
+      ]
+    },
+    {
+      "id": "lsoa",
+      "term": "LSOA",
+      "abbr": "LSOA",
+      "full_term": "Lower layer Super Output Area",
+      "aliases": [
+        "LSOA",
+        "LSOAs",
+        "Lower layer Super Output Area",
+        "Lower Super Output Area"
+      ],
+      "type": "substantive",
+      "definition": "A small, stable census geography built by the Office for National Statistics from groups of neighbouring Output Areas, each holding roughly 1,000–3,000 residents (400–1,200 households). These areas are the standard unit for small-area statistics such as deprivation, because their consistent size makes areas comparable.",
+      "source": "Office for National Statistics — Census 2021 geographies (Super Output Areas)",
+      "source_url": "https://www.ons.gov.uk/methodology/geography/ukgeographies/censusgeographies/census2021geographies",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "msoa",
+      "term": "MSOA",
+      "abbr": "MSOA",
+      "full_term": "Middle layer Super Output Area",
+      "aliases": [
+        "MSOA",
+        "MSOAs",
+        "Middle layer Super Output Area",
+        "Middle Super Output Area"
+      ],
+      "type": "substantive",
+      "definition": "A census geography one tier above the Lower layer Super Output Area, built by the Office for National Statistics from groups of those areas, each holding roughly 5,000–15,000 residents (2,000–6,000 households). Used where the Lower layer Super Output Area is too granular — for example in some health and economic statistics.",
+      "source": "Office for National Statistics — Census 2021 geographies (Super Output Areas)",
+      "source_url": "https://www.ons.gov.uk/methodology/geography/ukgeographies/censusgeographies/census2021geographies",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "imd",
+      "term": "IMD",
+      "abbr": "IMD",
+      "full_term": "Index of Multiple Deprivation",
+      "aliases": [
+        "IMD",
+        "Index of Multiple Deprivation",
+        "Indices of Multiple Deprivation",
+        "English Indices of Deprivation"
+      ],
+      "type": "method",
+      "definition": "The English Indices of Deprivation, the official measure of relative deprivation for small areas, produced by the Ministry of Housing, Communities and Local Government. It combines seven weighted domains — income; employment; education, skills and training; health and disability; crime; barriers to housing and services; and living environment — into an overall rank, from which each Lower layer Super Output Area is placed in a decile (1 = the most deprived 10% in England, 10 = the least). The current edition is the English Indices of Deprivation 2025.",
+      "source": "Ministry of Housing, Communities and Local Government — English Indices of Deprivation 2025",
+      "source_url": "https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "gss",
+      "term": "GSS",
+      "abbr": "GSS",
+      "full_term": "Government Statistical Service",
+      "aliases": [
+        "GSS",
+        "GSS code",
+        "GSS codes",
+        "Government Statistical Service",
+        "ONS code"
+      ],
+      "type": "method",
+      "definition": "The standard nine-character codes the Office for National Statistics assigns to every United Kingdom administrative and statistical area (for example E06000003 for Redcar & Cleveland, or E12000001 for the North East region), maintained under the Government Statistical Service. They give each area one stable, unambiguous identifier, so datasets from different sources can be joined reliably even when area names vary.",
+      "source": "Office for National Statistics — Open Geography Portal (standard area codes)",
+      "source_url": "https://geoportal.statistics.gov.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "gdp-deflator",
+      "term": "GDP deflator",
+      "abbr": null,
+      "full_term": "GDP deflator",
+      "aliases": [
+        "GDP deflator",
+        "gross domestic product deflator",
+        "deflator"
+      ],
+      "type": "method",
+      "definition": "The whole-economy price index that HM Treasury and the Office for National Statistics use to convert monetary values between years, stripping out general inflation so amounts from different years compare in the prices of a single base year. Used here to express costs in 2026-27 prices.",
+      "source": "HM Treasury GDP deflators at market prices",
+      "source_url": "https://www.gov.uk/government/collections/gdp-deflators-at-market-prices-and-money-gdp",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "council-of-europe",
+      "term": "Council of Europe",
+      "abbr": null,
+      "full_term": "Council of Europe",
+      "aliases": [
+        "Council of Europe"
+      ],
+      "type": "organisation",
+      "definition": "An organisation of 46 European countries, set up in 1949 to protect human rights, democracy and the rule of law. The UK was a founder member. It is separate from the European Union. It is responsible for the Istanbul Convention on violence against women and domestic violence.",
+      "source": "Council of Europe — key facts",
+      "source_url": "https://www.coe.int/en/web/portal/the-council-of-europe-key-facts",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Organisations",
+        "Nationally"
       ]
     }
   ]
