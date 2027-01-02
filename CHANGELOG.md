@@ -1,5 +1,10 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 2027-01-02 — v0.1.14 — Re-engagement provision locator map; glossary explanations stay on screen
+New — re-engagement provision as a filterable locator map, alongside the existing choropleth panel. A `[rcvda_neet_provision_map]` shortcode renders the provision through the shared `[rcvda_locator]` component (rcvda-core): one marker per provider, coloured by its fixed DESIGN.md borough colour, filterable by borough and by provision type (NEET / at-risk / both), each provider's programmes listed in the popup, and the five boroughs outlined as the context layer. Fed by a new read-only REST route `GET /wp-json/rcvda-neet/v1/provision` that reshapes the `provision` node of neet-data.json into the locator feed, so the figures stay single-sourced on tees-valley-neet (no duplicated feed artifact). The bespoke SVG choropleth panel is unchanged. Provider-level markers reflect the held data (one campus coordinate + programme list per provider); learner/withdrawal data is not held — see Outstanding_Actions N3. (Outstanding_Actions N1.)
+
+Fixed — glossary explanations stay inside the window on phones and near the right-hand edge, and open above the page's floating buttons. The need-and-provision table now fits phone screens, so the page no longer slides sideways. Same fixes as rcvda-suspensions-exclusions v0.3.5.
+
 ## 0.1.13
 Structural disadvantage panel: dashed England lines for FSM-ever (28.0%) and persistent absence (18.1%), with pupil counts in the rollover. England figures now held to one decimal place, matching the boroughs. Source lines and charts now start at the same height across each row of panels, as on the suspensions dashboard.
 

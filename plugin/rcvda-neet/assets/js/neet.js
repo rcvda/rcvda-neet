@@ -273,10 +273,10 @@ function renderCoverage(host,D){
   var maxGap=Math.max.apply(null,rows.filter(function(r){return r.per!=null;}).map(function(r){return r.per;}).concat([0]));
   var totDem=rows.reduce(function(s,r){return s+r.dem;},0),totProg=rows.reduce(function(s,r){return s+r.progs;},0),totPer=totProg?Math.round(totDem/totProg):null,totPop=tvSum(pop),tvRate=totPop?Math.round(totDem/totPop*1000)/10:null;
   var claim=function(n,dn){return dn?commas(n)+' of '+commas(dn):commas(n);};
-  host.innerHTML='<table class="covtbl"><thead><tr><th>Borough</th><th>16–24 rate</th><th>Claimants of 16–24s</th><th>Programmes</th><th>Per programme</th></tr></thead><tbody>'+
+  host.innerHTML='<div class="covwrap"><table class="covtbl"><thead><tr><th>Borough</th><th>16–24 rate</th><th>Claimants of 16–24s</th><th>Pro&shy;grammes</th><th>Per pro&shy;gramme</th></tr></thead><tbody>'+
     rows.map(function(r){var wide=(r.per!=null&&r.per===maxGap);
       return '<tr'+(wide?' style="background:rgba(230,138,0,.13)"':'')+'><td><span class="bn"><i style="background:'+laCol(r.b)+'"></i>'+NM[r.b]+'</span></td><td>'+r.rate+'%</td><td>'+claim(r.dem,r.den)+'</td><td>'+r.progs+'</td><td><b>'+(r.per!=null?commas(r.per):"—")+'</b></td></tr>';}).join("")+'</tbody>'+
-    '<tfoot><tr class="tvtot"><td><span class="bn"><i style="background:'+tvCol()+'"></i><span>Tees Valley <small class="tvq">(average rate, total claimants of 16–24 population)</small></span></span></td><td>'+(tvRate!=null?tvRate+"%":"—")+'</td><td>'+claim(totDem,totPop||null)+'</td><td>'+totProg+'</td><td><b>'+(totPer!=null?commas(totPer):"—")+'</b></td></tr></tfoot></table>';
+    '<tfoot><tr class="tvtot"><td><span class="bn"><i style="background:'+tvCol()+'"></i><span>Tees Valley <small class="tvq">(average rate, total claimants of 16–24 population)</small></span></span></td><td>'+(tvRate!=null?tvRate+"%":"—")+'</td><td>'+claim(totDem,totPop||null)+'</td><td>'+totProg+'</td><td><b>'+(totPer!=null?commas(totPer):"—")+'</b></td></tr></tfoot></table></div>';
   var byGap=rows.filter(function(r){return r.per!=null;}).sort(function(a,b){return b.per-a.per;});
   if(byGap.length){var p=document.createElement("p");p.className="src";p.style.borderTop="0";p.style.paddingTop="6px";
     p.textContent=NM[byGap[0].b]+" carries the widest gap — about "+commas(byGap[0].per)+" young claimants per programme (programme counts, not learner numbers).";host.appendChild(p);}
@@ -377,6 +377,18 @@ function glchip(e,label){
   var src=e.source_url?'<span class="gl-src">Source: <a href="'+gesc(e.source_url)+'" target="_blank" rel="noopener">'+gesc(e.source||e.source_url)+'</a></span>':'';
   return '<span class="gl" tabindex="0">'+gesc(label)+'<span class="gl-pop"><b class="gl-t">'+gesc(e.term)+'</b>'+gesc(e.definition)+src+'</span></span>';
 }
+// Slide an open explanation sideways so it stays inside the window, 8px clear of either edge.
+function keepPopInView(e){
+  var gl=e.target.closest&&e.target.closest(".gl");if(!gl)return;
+  requestAnimationFrame(function(){
+    var pop=gl.querySelector(".gl-pop");if(!pop)return;
+    pop.style.left="";
+    var r=pop.getBoundingClientRect();if(!r.width)return;
+    var shift=Math.min(0,document.documentElement.clientWidth-8-r.right);
+    shift=Math.max(shift,8-r.left);
+    if(shift)pop.style.left=shift+"px";
+  });
+}
 function autoGlossEl(elm){
   var text=elm.textContent,marks=[],usedId={},usedPos=[];
   GMAP.list.forEach(function(it){if(usedId[it.e.id])return;var m=it.re.exec(text);if(!m)return;
@@ -396,6 +408,8 @@ function boot(host){
   var src=host.getAttribute("data-src"),fb=host.getAttribute("data-fallback"),gsrc=host.getAttribute("data-geo"),gfb=host.getAttribute("data-geo-fallback");
   var gls=host.getAttribute("data-gloss"),glfb=host.getAttribute("data-gloss-fallback");
   host.innerHTML='<div class="loading">Loading…</div>';
+  host.addEventListener("mouseover",keepPopInView);
+  host.addEventListener("focusin",keepPopInView);
   host.addEventListener("click",function(e){var b=e.target.closest(".borkey .borchip");if(!b)return;var v=b.getAttribute("data-bor")||null;host._sel=(v&&host._sel!==v)?v:null;if(host._redraw)host._redraw();});
   Promise.all([loadJSON(src,fb),loadJSON(gsrc,gfb)]).then(function(res){
     var D=res[0],geo=res[1];

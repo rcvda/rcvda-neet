@@ -55,8 +55,9 @@ html[data-theme="dark"] .rcvda-neet{--gl-bg:#15233c;--gl-ink:#e8eef6;--gl-bd:#33
 @media (prefers-color-scheme:dark){html:not([data-theme]) .rcvda-neet{--gl-bg:#15233c;--gl-ink:#e8eef6;--gl-bd:#33496c;--gl-sh:rgba(0,0,0,.45);--gl-link:#7aa3d4}}
 .rcvda-neet .gl{border-bottom:1px dotted var(--n-muted);cursor:help;position:relative}
 .rcvda-neet .gl:focus{outline:2px solid var(--gl-link);outline-offset:2px}
-.rcvda-neet .gl-pop{position:absolute;left:0;top:calc(100% + 7px);width:280px;max-width:80vw;z-index:60;background:var(--gl-bg);color:var(--gl-ink);border:1px solid var(--gl-bd);border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px var(--gl-sh);font-size:12px;line-height:1.5;font-weight:400;opacity:0;visibility:hidden;transform:translateY(-3px);transition:opacity .12s,transform .12s;text-align:left;white-space:normal;pointer-events:none}
-.rcvda-neet .gl:hover .gl-pop,.rcvda-neet .gl:focus .gl-pop{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.rcvda-neet .gl-pop{position:absolute;left:0;top:calc(100% + 7px);width:280px;max-width:80vw;z-index:10000;background:var(--gl-bg);color:var(--gl-ink);border:1px solid var(--gl-bd);border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px var(--gl-sh);font-size:12px;line-height:1.5;font-weight:400;display:none;text-align:left;white-space:normal}
+.rcvda-neet .gl:hover .gl-pop,.rcvda-neet .gl:focus .gl-pop,.rcvda-neet .gl:focus-within .gl-pop{display:block;animation:rcvda-neet-gl .12s}
+@keyframes rcvda-neet-gl{from{opacity:0}to{opacity:1}}
 .rcvda-neet .gl-pop .gl-t{display:block;font-weight:800;margin-bottom:4px}
 .rcvda-neet .gl-pop .gl-src{display:block;margin-top:7px;font-size:11px}
 .rcvda-neet .gl-pop .gl-src a{color:var(--gl-link);text-decoration:underline}
@@ -105,3 +106,5 @@ html[data-theme="dark"] .rcvda-neet .covtbl tfoot td{border-top-color:#5A6BA8}
 .rcvda-neet .borkey .borchip.tv.is-active{background:#2A3B72;color:#fff;border-color:#2A3B72}
 html[data-theme="dark"] .rcvda-neet .borkey .borchip.tv.is-active{background:#5A6BA8;color:#10192b;border-color:#5A6BA8}
 .rcvda-neet .loading{color:var(--n-muted);font-size:13px;padding:20px}
+
+@media (max-width:480px){.rcvda-neet .panel{min-width:0}.rcvda-neet .covwrap{overflow-x:auto}.rcvda-neet .covtbl{font-size:12px}.rcvda-neet .covtbl th{text-transform:none;letter-spacing:0}.rcvda-neet .covtbl th,.rcvda-neet .covtbl td{padding-left:3px;padding-right:3px}.rcvda-neet .covtbl .bn{gap:5px}.rcvda-neet .covtbl .bn i{flex:none}}

@@ -5,9 +5,13 @@ plugin's own repo, not the platform-wide tracker). Numbers are local to this fil
 
 **Last updated:** 11 December 2026 — initial release (0.1.0); N1 logged.
 
-## N1. Locator-style re-engagement provision map (deferred) — owner decision taken
+## N1. Locator-style re-engagement provision map — DONE
 
-**Status:** OUTSTANDING / deferred (logged 11 Dec 2026).
+**Status:** DONE — v0.1.14 (30 Dec 2026). Built against the shared `[rcvda_locator]` component.
+
+Decisions taken (Peter, 30 Dec 2026): build now; the locator map sits **alongside** the charts (the bespoke SVG choropleth panel is retained, not replaced); markers are **provider-level** — the provision data holds one campus coordinate and a programme list per provider, so point-level (per delivery site) is not buildable without the college data that is N3's blocked ask. Delivered as a `[rcvda_neet_provision_map]` shortcode (thin wrapper over `[rcvda_locator]`) fed by a new read-only REST route `GET /wp-json/rcvda-neet/v1/provision` that reshapes the `provision` node of neet-data.json into the `{facets,points,credit}` contract — single-sourced, no duplicated feed artifact. Markers coloured by the fixed DESIGN.md borough colour (consumed from rcvda-core `rcvda_borough_scale()`), filterable by borough and by provision type (NEET / at-risk / both, multi-value), programmes in the popup, the five boroughs outlined as context. Add to the dashboard page alongside `[rcvda_neet]`.
+
+**Follow-up not folded in (Peter to decide):** N1 as scoped mentioned a *shaded* 16–24 claimant-need context layer under the markers. That would mean extending the rcvda-core `[rcvda_locator]` to accept a data-driven boundary fill (a choropleth layer), which affects every locator embed — not changed unprompted. Instead the borough-outline backdrop is used, and the retained choropleth panel beside the map still carries the need shading. If the locator itself should carry a need gradient, that is an rcvda-core enhancement to scope separately.
 
 The 0.1.0 dashboard renders the provision as one bespoke SVG choropleth panel (need fill + provider
 programme donuts + need-vs-provision table). The alternative discussed was a **house `[rcvda_locator]`
