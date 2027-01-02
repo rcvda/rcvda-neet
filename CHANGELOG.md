@@ -1,5 +1,8 @@
 # Changelog — RCVDA NEET & Re-engagement
 
+## 2027-01-02 — v0.1.15 — Boroughs panel no longer covers the charts on phones
+On phones the boroughs panel now scrolls away with the page instead of staying fixed over the charts. Tablets and computers are unchanged. Same fix as rcvda-suspensions-exclusions v0.3.6.
+
 ## 2027-01-02 — v0.1.14 — Re-engagement provision locator map; glossary explanations stay on screen
 New — re-engagement provision as a filterable locator map, alongside the existing choropleth panel. A `[rcvda_neet_provision_map]` shortcode renders the provision through the shared `[rcvda_locator]` component (rcvda-core): one marker per provider, coloured by its fixed DESIGN.md borough colour, filterable by borough and by provision type (NEET / at-risk / both), each provider's programmes listed in the popup, and the five boroughs outlined as the context layer. Fed by a new read-only REST route `GET /wp-json/rcvda-neet/v1/provision` that reshapes the `provision` node of neet-data.json into the locator feed, so the figures stay single-sourced on tees-valley-neet (no duplicated feed artifact). The bespoke SVG choropleth panel is unchanged. Provider-level markers reflect the held data (one campus coordinate + programme list per provider); learner/withdrawal data is not held — see Outstanding_Actions N3. (Outstanding_Actions N1.)
 

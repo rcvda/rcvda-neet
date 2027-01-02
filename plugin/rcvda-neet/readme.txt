@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.14
+Stable tag: 0.1.15
 License: MIT
 
 A living dashboard of 16–24 NEET, youth claimant demand and re-engagement provision across the five Tees Valley authorities.
@@ -30,6 +30,9 @@ sequential on a fixed light map plate. No external JavaScript libraries are used
 [rcvda_neet title="none"]         — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.15 =
+On phones the boroughs panel now scrolls away with the page instead of staying fixed over the charts. Tablets and computers are unchanged.
 
 = 0.1.14 =
 Re-engagement provision locator map: a new [rcvda_neet_provision_map] shortcode. Glossary explanations stay inside the window on phones and near the right-hand edge.

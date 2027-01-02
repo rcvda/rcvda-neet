@@ -108,3 +108,4 @@ html[data-theme="dark"] .rcvda-neet .borkey .borchip.tv.is-active{background:#5A
 .rcvda-neet .loading{color:var(--n-muted);font-size:13px;padding:20px}
 
 @media (max-width:480px){.rcvda-neet .panel{min-width:0}.rcvda-neet .covwrap{overflow-x:auto}.rcvda-neet .covtbl{font-size:12px}.rcvda-neet .covtbl th{text-transform:none;letter-spacing:0}.rcvda-neet .covtbl th,.rcvda-neet .covtbl td{padding-left:3px;padding-right:3px}.rcvda-neet .covtbl .bn{gap:5px}.rcvda-neet .covtbl .bn i{flex:none}}
+@media (max-width:600px){.rcvda-neet .borkey{position:static}}
